@@ -5,6 +5,9 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Security
+- Date library security release: `nesbot/carbon` 3.15.2 (CVE-2026-141398 and CVE-2026-140253, medium,
+  published 10 December: formatting and interval parsing took quadratic time on long input), with
+  `symfony/translation` 7.4.26 and two polyfills. The advisories failed the Security workflow on every commit.
 - Symfony security releases: `symfony/http-kernel`, `symfony/routing` and `symfony/mailer` 7.4.24 (CVE-2026-133743,
   CVE-2026-133746, CVE-2026-133754, CVE-2026-133751 and CVE-2026-133755, published 25 November), with their
   dependencies. The advisories failed the Security workflow on main, which every deploy needs green.
