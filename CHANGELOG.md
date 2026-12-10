@@ -50,6 +50,11 @@ All notable changes to this project are documented here. The format follows [Kee
   differs from the pin.
 
 ### Added
+- 51 policy records for the 20 countries whose pages search engines show most, each of which had one or two
+  instruments on record: data protection laws with automated-decision rights, AI bills, and regulator and central
+  bank AI guidance for South Africa, Kenya, Nigeria, Ghana, Egypt, Bangladesh, Pakistan, Nepal, Malaysia, China,
+  Indonesia, Thailand, the Philippines, New Zealand, Brazil, Mexico, Peru, Chile, Russia and Saudi Arabia. All are
+  pending review (method and checklist in `docs/reference/research-2026-12-10.md`).
 - 33 more AI policy records, all pending review: US defence and federal AI guidance (DoD Directive 3000.09, the
   CDAO and DIU responsible AI guides, the NAIC model bulletin, FCC 24-17, the Treasury financial services AI framework),
   California SB 1111, SB 1159 and SB 574, New York digital replica and deepfake laws, Washington, Maine, Minnesota,

@@ -1,0 +1,85 @@
+slug: egypt-personal-data-protection-law-151-2020
+aipt_id: AIPT-POL-0383
+jurisdiction: egypt
+title: Law No. 151 of 2020 on the Protection of Personal Data
+short_title: Egypt Personal Data Protection Law (Law 151 of 2020)
+title_native: null
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it. The Personal
+  Data Protection Center states that the Executive Regulations (Decision No. 816 of 2025) have been issued and that its
+  focus is now practical implementation. The law's own commencement and transition provisions were not seen.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Arab Republic of Egypt (ratified by the President of the Republic)
+summary_plain: >-
+  Egypt's general personal data protection law applies to personal data of natural persons processed electronically,
+  in whole or in part, by any holder, controller or processor. It sets the relationship between data controllers and
+  data subjects, makes processing outside the purposes the data subject authorised an offence, and established the
+  Personal Data Protection Center as regulator. Its Executive Regulations were issued by Decision No. 816 of 2025. No
+  provision specific to automated decisions was confirmed from the extracts.
+scope_summary: >-
+  Holders, controllers and processors of personal data of natural persons processed electronically in Egypt, including
+  organisations training or running AI systems on such data.
+who_it_applies_to: Organisations that hold, control or process personal data electronically in Egypt.
+key_dates_summary: Ratified by the President in July 2020 (exact day not established); Executive Regulations issued by Decision No. 816 of 2025.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  MCIT states the President ratified the law in July 2020 and the Presidency reports publication in the Official
+  Gazette, but no exact day was visible, so date fields are empty. The date of Decision No. 816 of 2025 was not
+  established.
+actors: [deployer, provider, public_authority]
+ai_system_types: [automated_decision_system]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies: [egypt-national-ai-strategy]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Personal Data Protection Center: About'
+  publisher: Personal Data Protection Center (Egypt)
+  url: https://pdpc.gov.eg/about
+  document_date: null
+  document_type: official
+  tier: 1
+- title: MCIT press release on the Personal Data Protection Law (Law No. 151 of 2020)
+  publisher: Ministry of Communications and Information Technology, Egypt
+  url: https://mcit.gov.eg/en/Media_Center/Press_Room/Press_Releases/63220
+  document_date: null
+  document_type: press_release
+  tier: 2
+- title: 'Personal Data Protection Center: Data Subject Consent Guidelines'
+  publisher: Personal Data Protection Center (Egypt)
+  url: https://pdpc.gov.eg/assets/pdf-data/Guidelines/DSConsent.pdf
+  document_date: null
+  document_type: guidance
+  tier: 2
+faq: []
+official_source_url: https://pdpc.gov.eg/about
+source_title: 'Personal Data Protection Center: About'
+source_publisher: Personal Data Protection Center (Egypt)
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

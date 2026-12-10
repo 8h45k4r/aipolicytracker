@@ -1,0 +1,77 @@
+slug: indonesia-ojk-ai-governance-for-indonesian-banks
+aipt_id: AIPT-POL-0399
+jurisdiction: indonesia
+title: Artificial Intelligence Governance for Indonesian Banks
+short_title: OJK AI governance for banks
+title_native: Tata Kelola Kecerdasan Artifisial Perbankan Indonesia
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. OJK describes the
+  document as a minimum reference for banks; it is recorded as non-binding guidance pending review.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Otoritas Jasa Keuangan (OJK, Financial Services Authority of Indonesia)
+summary_plain: >-
+  Guidance from Indonesia's financial services authority on how commercial banks should develop and use AI, including
+  advanced AI systems, responsibly. It takes a whole-life-cycle approach, covering the AI life cycle and the bank's
+  business cycle, so that AI systems operate ethically, safely and in line with regulation. It complements OJK's rules
+  on bank IT, cyber resilience and digital maturity, and draws on international references and the Personal Data
+  Protection Law.
+scope_summary: >-
+  Indonesian commercial banks that develop or use AI systems, across the AI life cycle and the banking business cycle.
+who_it_applies_to: Commercial banks in Indonesia.
+key_dates_summary: '2025-04-29: Launched by OJK with the commercial banking industry associations.'
+adopted_on: null
+published_on: '2025-04-29'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The launch date of 29 April 2025 is from the OJK press release and publication page extracts. No in-force or
+  application date applies to guidance.
+actors: [provider, deployer]
+ai_system_types: []
+sectors: [financial_services]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit]
+related_policies:
+- indonesia-law-27-2022-personal-data-protection
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'OJK: Tata Kelola Kecerdasan Artifisial Perbankan Indonesia'
+  publisher: Otoritas Jasa Keuangan
+  url: https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Tata-Kelola-Kecerdasan-Artifisial-Perbankan-Indonesia.aspx
+  document_date: '2025-04-29'
+  document_type: guidance
+  tier: 2
+- title: 'OJK press release: launch of Tata Kelola Kecerdasan Artifisial Perbankan Indonesia'
+  publisher: Otoritas Jasa Keuangan
+  url: https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Peluncuran-Tata-Kelola-Kecerdasan-Artifisial-Perbankan-Indonesia.aspx
+  document_date: '2025-04-29'
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Tata-Kelola-Kecerdasan-Artifisial-Perbankan-Indonesia.aspx
+source_title: 'OJK: Tata Kelola Kecerdasan Artifisial Perbankan Indonesia'
+source_publisher: Otoritas Jasa Keuangan
+source_document_date: '2025-04-29'
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

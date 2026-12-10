@@ -1,0 +1,77 @@
+slug: new-zealand-opc-ai-and-information-privacy-principles
+aipt_id: AIPT-POL-0409
+jurisdiction: new-zealand
+title: Artificial intelligence and the Information Privacy Principles
+short_title: New Zealand Privacy Commissioner AI guidance
+title_native: null
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The Office says it
+  will update the guidance over time.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Office of the Privacy Commissioner, New Zealand
+summary_plain: >-
+  Guidance from New Zealand's Privacy Commissioner explaining how the 13 information privacy principles of the Privacy
+  Act 2020 apply to AI tools, at every stage from collecting training data to acting on a model's output. For
+  generative AI, the Commissioner expects agencies to get senior leadership approval, carry out a privacy impact
+  assessment before use, be transparent with the people affected and have people review outputs before acting on them.
+  Agencies are also asked to engage with Māori on impacts on their information.
+scope_summary: >-
+  Agencies in New Zealand that build or use AI tools, including generative AI, that involve personal information.
+who_it_applies_to: Public and private sector agencies using AI tools with personal information in New Zealand.
+key_dates_summary: Guidance first issued in May 2023; main guidance page dated September 2023 (days not established).
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The extracts indicate the guidance was first issued in May 2023 and that the main page is dated September 2023; the
+  exact days were not shown, so no date is recorded.
+actors: [deployer, provider, public_authority]
+ai_system_types: [generative_ai]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [generative_ai]
+related_policies:
+- new-zealand-privacy-act-2020
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Office of the Privacy Commissioner: Artificial intelligence (AI)'
+  publisher: Office of the Privacy Commissioner, New Zealand
+  url: https://www.privacy.org.nz/resources-and-learning/a-z-topics/ai/
+  document_date: null
+  document_type: guidance
+  tier: 2
+- title: 'Office of the Privacy Commissioner: Artificial intelligence and the Information Privacy Principles'
+  publisher: Office of the Privacy Commissioner, New Zealand
+  url: https://www.privacy.org.nz/assets/New-order/Resources-/Publications/Guidance-resources/AI-Guidance-Resources-/AI-and-the-Information-Privacy-Principles.pdf
+  document_date: null
+  document_type: guidance
+  tier: 2
+faq: []
+official_source_url: https://www.privacy.org.nz/assets/New-order/Resources-/Publications/Guidance-resources/AI-Guidance-Resources-/AI-and-the-Information-Privacy-Principles.pdf
+source_title: 'Office of the Privacy Commissioner: Artificial intelligence and the Information Privacy Principles'
+source_publisher: Office of the Privacy Commissioner, New Zealand
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

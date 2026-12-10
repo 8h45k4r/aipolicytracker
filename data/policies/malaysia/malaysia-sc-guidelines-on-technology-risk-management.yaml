@@ -1,0 +1,81 @@
+slug: malaysia-sc-guidelines-on-technology-risk-management
+aipt_id: AIPT-POL-0393
+jurisdiction: malaysia
+title: 'Securities Commission Malaysia Guidelines on Technology Risk Management (SC-GL/2-2023), AI and machine learning principles'
+short_title: Securities Commission technology risk guidelines (AI principles)
+title_native: null
+instrument_type: guidance
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the Securities Commission Malaysia documents listed; the
+  official text could not be opened from the research environment, so every date and duty here is pending review against
+  it. The guidelines were issued on 1 August 2023 and revised (R1-2024); the appendix holding the AI and machine learning
+  principles is numbered differently in the two versions. Their effective date, and the legal basis on which they bind
+  entities, were not established; the AI principles are framed as expectations to adopt where relevant.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Securities Commission Malaysia
+summary_plain: >-
+  Technology risk guidelines for capital market entities supervised by the Securities Commission Malaysia. An appendix
+  sets out principles that entities using artificial intelligence and machine learning are expected to adopt where
+  relevant: accountability, transparency and explainability, fairness and non-discrimination, and practical accuracy
+  and reliability. Entities apply them in proportion to their size, scale and complexity.
+scope_summary: >-
+  Capital market entities supervised by the Securities Commission Malaysia that use AI or machine learning in their
+  operations or services.
+who_it_applies_to: Capital market entities regulated by the Securities Commission Malaysia.
+key_dates_summary: '2023-08-01: guidelines issued (SC-GL/2-2023); later revised as R1-2024.'
+what_organizations_must_do: >-
+  Adopt the AI and machine learning principles of accountability, transparency and explainability, fairness and
+  non-discrimination, and practical accuracy and reliability, where relevant and proportionately to the entity.
+adopted_on: '2023-08-01'
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The issue date (1 August 2023) is printed on the guidelines. The effective date and the date of the R1-2024 revision
+  were not established.
+actors: [deployer]
+ai_system_types: []
+sectors: [financial_services]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit]
+related_policies: [malaysia-the-national-guidelines-on-ai-governance-ethics]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Securities Commission Malaysia: Guidelines on Technology Risk Management SC-GL/2-2023 (R1-2024)'
+  publisher: Securities Commission Malaysia
+  url: https://www.sc.com.my/api/documentms/download.ashx?id=2f253636-07dd-4355-b89e-010b2ef581c1
+  document_date: null
+  document_type: guidance
+  tier: 1
+- title: 'Securities Commission Malaysia: Guidelines on Technology Risk Management SC-GL/2-2023'
+  publisher: Securities Commission Malaysia
+  url: https://www.sc.com.my/api/documentms/download.ashx?id=1d694317-0cc0-4e67-bbd7-c9549441c5a1
+  document_date: '2023-08-01'
+  document_type: guidance
+  tier: 1
+faq: []
+official_source_url: https://www.sc.com.my/api/documentms/download.ashx?id=2f253636-07dd-4355-b89e-010b2ef581c1
+source_title: 'Securities Commission Malaysia: Guidelines on Technology Risk Management SC-GL/2-2023 (R1-2024)'
+source_publisher: Securities Commission Malaysia
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

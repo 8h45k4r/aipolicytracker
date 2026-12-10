@@ -1,0 +1,86 @@
+slug: malaysia-bnm-discussion-paper-ai-financial-sector
+aipt_id: AIPT-POL-0392
+jurisdiction: malaysia
+title: Bank Negara Malaysia Discussion Paper on Artificial Intelligence in the Malaysian Financial Sector
+short_title: Bank Negara Malaysia AI discussion paper
+title_native: null
+instrument_type: consultation
+status: proposed
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the Bank Negara Malaysia pages listed; the official text
+  could not be opened from the research environment, so every date here is pending review against it. The discussion
+  paper was issued on 5 August 2025, the public consultation closed in October 2025, and the bank published a feedback
+  statement dated 19 November 2026. No final policy document on AI was found.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Bank Negara Malaysia
+summary_plain: >-
+  A discussion paper in which Malaysia's central bank sets out how it proposes to regulate and develop the use of
+  artificial intelligence in the financial sector, with a focus on responsible adoption that improves outcomes for
+  consumers. The feedback statement summarises responses from 113 respondents, including banks, insurers and takaful
+  operators, payment providers and technology vendors, who supported a responsible and proportionate approach and
+  stressed governance, accountability, data management and talent.
+scope_summary: >-
+  Financial institutions regulated by Bank Negara Malaysia that use or plan to use AI, such as banks, insurers and
+  takaful operators, and payment service providers.
+who_it_applies_to: Financial institutions regulated by Bank Negara Malaysia (consultation; no binding duties yet).
+key_dates_summary: >-
+  2025-08-05: discussion paper issued; October 2025: consultation closed; 2026-11-19: feedback statement published.
+adopted_on: null
+published_on: '2025-08-05'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The issue date (5 August 2025) is from Bank Negara Malaysia's public notices; the October 2025 close of consultation is
+  from its Annual Report 2025 (day not stated); the feedback statement date (19 November 2026) is from its notice. No
+  date for a final policy document was found.
+actors: [deployer]
+ai_system_types: []
+sectors: [financial_services]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, customer_service]
+related_policies: [malaysia-artificial-intelligence]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Bank Negara Malaysia: Feedback Statement, Artificial Intelligence (AI) in the Malaysian Financial Sector'
+  publisher: Bank Negara Malaysia
+  url: https://www.bnm.gov.my/news-publications/all-news/feedback-statement-artificial-intelligence-ai-in-the-malaysian-financial-sector/
+  document_date: '2026-11-19'
+  document_type: consultation
+  tier: 1
+- title: 'Bank Negara Malaysia: Innovation (discussion paper on AI in the Malaysian financial sector)'
+  publisher: Bank Negara Malaysia
+  url: https://www.bnm.gov.my/innovation
+  document_date: null
+  document_type: official
+  tier: 2
+- title: 'Bank Negara Malaysia Annual Report 2025'
+  publisher: Bank Negara Malaysia
+  url: https://www.bnm.gov.my/media/orjnvaxh/ar2025_en_book.pdf
+  document_date: null
+  document_type: official
+  tier: 2
+faq: []
+official_source_url: https://www.bnm.gov.my/news-publications/all-news/feedback-statement-artificial-intelligence-ai-in-the-malaysian-financial-sector/
+source_title: 'Bank Negara Malaysia: Feedback Statement, Artificial Intelligence (AI) in the Malaysian Financial Sector'
+source_publisher: Bank Negara Malaysia
+source_document_date: '2026-11-19'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date here is pending
+  review against it.

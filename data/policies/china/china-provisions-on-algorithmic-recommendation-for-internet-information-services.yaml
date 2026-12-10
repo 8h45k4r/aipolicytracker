@@ -1,0 +1,91 @@
+slug: china-provisions-on-algorithmic-recommendation-for-internet-information-services
+aipt_id: AIPT-POL-0394
+jurisdiction: china
+title: Provisions on the Administration of Algorithmic Recommendation for Internet Information Services
+short_title: China algorithmic recommendation provisions
+title_native: 互联网信息服务算法推荐管理规定
+instrument_type: regulation
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it.
+is_binding: true
+ai_specific: true
+featured: false
+published: true
+issuing_body: >-
+  Cyberspace Administration of China with the Ministry of Industry and Information Technology, the Ministry of Public
+  Security and the State Administration for Market Regulation
+summary_plain: >-
+  These departmental rules govern the use of algorithmic recommendation technology to provide internet information
+  services in mainland China, covering generation and synthesis, personalised push, ranking and selection, search and
+  filtering, and scheduling and decision-making algorithms. Service providers must tell users that recommendation is
+  used, publish its basic principles, and offer an option that does not target personal characteristics or a simple
+  way to switch recommendation off. Providers whose services can shape public opinion or mobilise people must file
+  their algorithms with the CAC algorithm filing system.
+scope_summary: >-
+  Organisations that apply algorithmic recommendation technology to provide internet information services within
+  mainland China, with extra filing duties for services with public-opinion attributes or social mobilisation
+  capacity.
+who_it_applies_to: Providers of internet information services in mainland China that use recommendation algorithms.
+key_dates_summary: >-
+  2022-01-04: Provisions published by the CAC and three other departments (joint order No. 9); 2022-03-01: in force.
+what_organizations_must_do: >-
+  Inform users that algorithmic recommendation is used and publish its basic principles, purpose and main operating
+  mechanisms; offer an option not tailored to personal characteristics or a convenient way to turn recommendation off
+  (Articles 16 and 17); providers with public-opinion attributes or social mobilisation capacity must file through the
+  internet information service algorithm filing system within ten working days of starting the service.
+penalties_summary: >-
+  Warning, public criticism and an order to correct within a time limit; where the provider refuses or the case is
+  serious, suspension of information updates and a fine of 10,000 to 100,000 yuan (Article 31).
+adopted_on: null
+published_on: '2022-01-04'
+in_force_on: '2022-03-01'
+applies_from: null
+date_notes: >-
+  The in-force date of 1 March 2022 is stated in the order. The publication date is the date of the CAC release page.
+  The extracts say the CAC office meeting reviewed and passed the provisions on 16 November 2021, with the agreement of
+  the other three departments; adopted_on is left empty pending review of which date the order itself carries.
+actors: [provider]
+ai_system_types: [recommender_system, automated_decision_system, generative_ai]
+sectors: [media_information]
+risk_categories: [unclassified]
+use_cases: []
+related_policies:
+- china-measures-for-labeling-artificial-intelligence-generated-and-synthetic-content
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Cyberspace Administration of China: four departments issue the Provisions on the Administration of Algorithmic Recommendation for Internet Information Services'
+  publisher: Cyberspace Administration of China
+  url: https://www.cac.gov.cn/2022-01/04/c_1642894606258238.htm
+  document_date: '2022-01-04'
+  document_type: legislation
+  tier: 1
+- title: 'Gazette of the State Council 2022 No. 9: Provisions on the Administration of Algorithmic Recommendation for Internet Information Services'
+  publisher: State Council of the People's Republic of China
+  url: https://www.gov.cn/gongbao/content/2022/content_5682428.htm
+  document_date: null
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://www.cac.gov.cn/2022-01/04/c_1642894606258238.htm
+source_title: 'Cyberspace Administration of China: four departments issue the Provisions on the Administration of Algorithmic Recommendation for Internet Information Services'
+source_publisher: Cyberspace Administration of China
+source_document_date: '2022-01-04'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

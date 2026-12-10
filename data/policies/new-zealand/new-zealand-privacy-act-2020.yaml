@@ -1,0 +1,71 @@
+slug: new-zealand-privacy-act-2020
+aipt_id: AIPT-POL-0407
+jurisdiction: new-zealand
+title: Privacy Act 2020 (Public Act 2020 No 31)
+short_title: New Zealand Privacy Act 2020
+title_native: null
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Parliament of New Zealand
+summary_plain: >-
+  New Zealand's general privacy law, built around 13 information privacy principles and overseen by the Privacy
+  Commissioner. It is not specific to AI, but the Commissioner's position is that it applies to everyone using AI tools
+  in New Zealand and at each stage, from collecting training data and training a model to entering prompts and acting
+  on outputs. Codes of practice issued under the Act, such as the biometric processing code, can modify the principles
+  for particular activities.
+scope_summary: >-
+  Agencies in the public and private sectors that collect, hold, use or disclose personal information, including when
+  they build or use AI tools.
+who_it_applies_to: Public and private sector agencies handling personal information in New Zealand.
+key_dates_summary: '2020-06-30: Royal assent; 2020-12-01: main provisions in force (section 2).'
+adopted_on: '2020-06-30'
+published_on: null
+in_force_on: '2020-12-01'
+applies_from: null
+date_notes: >-
+  Assent on 30 June 2020 and commencement of the rest of the Act on 1 December 2020 (section 2) are confirmed in the
+  legislation.govt.nz text and the Privacy Commissioner's annual report. Some provisions commenced the day after assent.
+actors: [deployer, provider, public_authority]
+ai_system_types: []
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies:
+- new-zealand-algorithm-charter
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'New Zealand Legislation: Privacy Act 2020'
+  publisher: Parliamentary Counsel Office, New Zealand
+  url: https://www.legislation.govt.nz/act/public/2020/31/en/latest/
+  document_date: '2020-06-30'
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://www.legislation.govt.nz/act/public/2020/31/en/latest/
+source_title: 'New Zealand Legislation: Privacy Act 2020'
+source_publisher: Parliamentary Counsel Office, New Zealand
+source_document_date: '2020-06-30'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

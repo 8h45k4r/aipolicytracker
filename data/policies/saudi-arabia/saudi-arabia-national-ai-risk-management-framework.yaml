@@ -1,0 +1,86 @@
+slug: saudi-arabia-national-ai-risk-management-framework
+aipt_id: AIPT-POL-0424
+jurisdiction: saudi-arabia
+title: 'SDAIA National Artificial Intelligence Risk Management Framework (2026)'
+short_title: Saudi national AI risk management framework
+title_native: null
+instrument_type: framework
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. Only the executive
+  summary and press coverage were seen; SDAIA describes the framework as advisory.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Saudi Data and AI Authority (SDAIA)
+summary_plain: >-
+  SDAIA's framework gives public and private organisations a single national method for identifying, assessing,
+  treating and monitoring the risks of AI systems. It works in four phases, from setting context and scope through risk
+  identification and assessment and risk treatment to ongoing monitoring, and rates risk by combining likelihood with
+  impact. It rests on seven core principles and groups AI risks into seven main types.
+scope_summary: >-
+  Public and private entities in Saudi Arabia that develop, procure or use AI systems and want a structured way to
+  manage their risks.
+who_it_applies_to: Public and private organisations in Saudi Arabia using or developing AI (advisory).
+key_dates_summary: >-
+  Executive summary dated April 2026; presented to public and private entities at an SDAIA forum reported in July 2026.
+what_organizations_must_do: >-
+  Advisory: organisations are encouraged to run AI risk management in four phases, rating risks by likelihood and impact
+  and monitoring them over the system's life.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  Dates are known only to the month: the executive summary is dated April 2026 and the Saudi Press Agency reported the
+  presentation forum in July 2026. No exact date is recorded.
+actors: [provider, deployer, public_authority]
+ai_system_types: []
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies: [saudi-arabia-ai-ethics-principles, saudi-arabia-national-strategy-for-data-ai]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'SDAIA: National Artificial Intelligence Risk Management Framework, executive summary'
+  publisher: Saudi Data and AI Authority (SDAIA)
+  url: https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/ExecutiveSummaryEn.pdf
+  document_date: null
+  document_type: guidance
+  tier: 2
+- title: 'Saudi Press Agency: SDAIA introduces National Framework for Managing AI Risks'
+  publisher: Saudi Press Agency
+  url: https://www.spa.gov.sa/en/N2633781
+  document_date: null
+  document_type: press_release
+  tier: 2
+- title: 'Saudi Press Agency: SDAIA showcases National AI Risk Management Framework with 45 public and private entities'
+  publisher: Saudi Press Agency
+  url: https://www.spa.gov.sa/en/N2644873
+  document_date: null
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/ExecutiveSummaryEn.pdf
+source_title: 'SDAIA: National Artificial Intelligence Risk Management Framework, executive summary'
+source_publisher: Saudi Data and AI Authority (SDAIA)
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

@@ -1,0 +1,86 @@
+slug: saudi-arabia-deepfakes-guidelines
+aipt_id: AIPT-POL-0423
+jurisdiction: saudi-arabia
+title: 'SDAIA Deepfakes Guidelines: Mitigating Risks While Fostering Innovation'
+short_title: Saudi deepfakes guidelines
+title_native: null
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. A draft was put to
+  public consultation in 2024; the Saudi Press Agency reported the final guidelines as issued in May 2026.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Saudi Data and AI Authority (SDAIA)
+summary_plain: >-
+  SDAIA's guidelines address deepfakes, meaning content manipulated with deep learning, which is increasingly hard to
+  tell apart from reality. Developers and creators of such content are expected to meet ethical and regulatory
+  standards, including protecting personal data, obtaining explicit consent from the people depicted, and adding
+  technical safeguards such as digital watermarks.
+scope_summary: >-
+  Developers of deepfake technology and creators of synthetic media in Saudi Arabia, and those who use it.
+who_it_applies_to: Developers, content creators and users of deepfake and synthetic media technology in Saudi Arabia.
+key_dates_summary: >-
+  Draft consultation open until 11 October 2024; final guidelines reported as issued in May 2026.
+what_organizations_must_do: >-
+  Those developing or creating deepfake content should protect personal data, obtain explicit consent and apply
+  technical safeguards such as watermarking.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The consultation deadline (11 October 2024) comes from the Saudi Press Agency. The final guidelines were reported in
+  a Saudi Press Agency item in May 2026, while the PDF on SDAIA's site is labelled 2025, so no issue date is recorded
+  until a reviewer settles it.
+actors: [provider, deployer, user]
+ai_system_types: [generative_ai]
+sectors: [media_information]
+risk_categories: [transparency_risk]
+use_cases: [generative_ai, content_moderation]
+related_policies: [saudi-arabia-ai-ethics-principles, saudi-arabia-personal-data-protection-law]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'SDAIA: Deepfakes Guidelines, Mitigating Risks While Fostering Innovation'
+  publisher: Saudi Data and AI Authority (SDAIA)
+  url: https://sdaia.gov.sa/en/SDAIA/about/Files/File0001.pdf
+  document_date: null
+  document_type: guidance
+  tier: 2
+- title: 'Saudi Press Agency: SDAIA issues Deepfakes Guidelines to regulate responsible AI use'
+  publisher: Saudi Press Agency
+  url: https://www.spa.gov.sa/en/N2580753
+  document_date: null
+  document_type: press_release
+  tier: 2
+- title: 'Saudi Press Agency: SDAIA seeks public input on Deepfakes Guidelines'
+  publisher: Saudi Press Agency
+  url: https://www.spa.gov.sa/en/N2174114
+  document_date: null
+  document_type: consultation
+  tier: 2
+faq: []
+official_source_url: https://sdaia.gov.sa/en/SDAIA/about/Files/File0001.pdf
+source_title: 'SDAIA: Deepfakes Guidelines, Mitigating Risks While Fostering Innovation'
+source_publisher: Saudi Data and AI Authority (SDAIA)
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

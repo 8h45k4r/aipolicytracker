@@ -1,0 +1,90 @@
+slug: kenya-data-protection-act-2019
+aipt_id: AIPT-POL-0375
+jurisdiction: kenya
+title: Data Protection Act, 2019 (No. 24 of 2019, Cap. 411C)
+short_title: Kenya Data Protection Act 2019 (automated decisions, section 35)
+title_native: null
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Parliament of Kenya
+summary_plain: >-
+  Kenya's general data protection law sets principles for processing personal data, creates the Office of the Data
+  Protection Commissioner and gives people rights over their data. Section 35 gives every data subject a right not to
+  be subject to a decision based solely on automated processing, including profiling, that has legal or similarly
+  significant effects, with exceptions for contracts, authorisation by law and consent. Organisations relying on such
+  a decision must tell the person in writing, and the person may ask for it to be reconsidered or retaken with human
+  involvement.
+scope_summary: >-
+  Data controllers and data processors handling personal data of people in Kenya, including organisations that build
+  or use AI and automated decision systems on that data.
+who_it_applies_to: Data controllers and processors, public and private, processing personal data in Kenya.
+key_dates_summary: >-
+  Assented 8 November 2019; published in the Kenya Gazette 15 November 2019; commenced 25 November 2019.
+what_organizations_must_do: >-
+  Avoid solely automated decisions with legal or similarly significant effects unless an exception in section 35(2)
+  applies; notify the person in writing as soon as reasonably practicable and honour requests to reconsider or retake
+  the decision. Regulation 22 of the Data Protection (General) Regulations, 2021 adds a duty to give meaningful
+  information about the logic involved.
+adopted_on: '2019-11-08'
+published_on: '2019-11-15'
+in_force_on: '2019-11-25'
+applies_from: null
+date_notes: >-
+  Assent (8 November 2019) and commencement (25 November 2019) appear in extracts of the Act's front matter on Kenya
+  Law and in a High Court judgment on Kenya Law; the 15 November 2019 Gazette publication date is from Kenya Law's
+  point-in-time record. The Data Protection (General) Regulations, 2021 are Legal Notice 263 of 2021.
+actors: [deployer, provider, public_authority]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr]
+related_policies: [kenya-kenya-artificial-intelligence-strategy-2025-2030]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Kenya Law: Data Protection Act, 2019 (Cap. 411C)'
+  publisher: National Council for Law Reporting (Kenya Law)
+  url: https://new.kenyalaw.org/akn/ke/act/2019/24/eng@2022-12-31
+  document_date: '2022-12-31'
+  document_type: legislation
+  tier: 1
+- title: Data Protection Act, No. 24 of 2019 (Kenya Gazette Supplement)
+  publisher: Office of the Data Protection Commissioner
+  url: https://www.odpc.go.ke/wp-content/uploads/2024/02/TheDataProtectionAct__No24of2019.pdf
+  document_date: '2019-11-15'
+  document_type: legislation
+  tier: 1
+- title: The Data Protection (General) Regulations, 2021 (L.N. 263 of 2021)
+  publisher: National Council for Law Reporting (Kenya Law)
+  url: https://new.kenyalaw.org/akn/ke/act/ln/2021/263
+  document_date: null
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://new.kenyalaw.org/akn/ke/act/2019/24/eng@2022-12-31
+source_title: 'Kenya Law: Data Protection Act, 2019 (Cap. 411C)'
+source_publisher: National Council for Law Reporting (Kenya Law)
+source_document_date: '2022-12-31'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

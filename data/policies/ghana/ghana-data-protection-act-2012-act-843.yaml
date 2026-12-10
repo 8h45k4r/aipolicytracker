@@ -1,0 +1,76 @@
+slug: ghana-data-protection-act-2012-act-843
+aipt_id: AIPT-POL-0381
+jurisdiction: ghana
+title: Data Protection Act, 2012 (Act 843)
+short_title: Ghana Data Protection Act 2012 (Act 843)
+title_native: null
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it. The Data
+  Protection Commission created by the Act regulates under it; a draft Data Protection Bill, 2025 published by the
+  Commission would repeal it but had not been enacted at the last check.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Parliament of Ghana
+summary_plain: >-
+  Ghana's general data protection law sets principles for processing personal data and creates the Data Protection
+  Commission. Section 41 gives individuals rights in relation to automated decision-taking, so that a significant
+  decision about a person is not based solely on automated processing of their data. Section 35(1)(d) lets a person
+  learn the logic behind a significant decision taken solely by automated processing, unless that logic is a trade
+  secret (section 35(2)).
+scope_summary: >-
+  Data controllers and processors handling personal data in Ghana, including organisations using automated or AI-based
+  systems to take significant decisions about individuals.
+who_it_applies_to: Data controllers and processors, public and private, processing personal data in Ghana.
+key_dates_summary: Assented 10 May 2012; Gazette notification 18 May 2012; commencement date not established.
+what_organizations_must_do: >-
+  Ensure significant decisions about individuals are not taken solely by automated means where section 41 applies, and
+  explain the logic of such decisions on request under section 35(1)(d), subject to the trade-secret exception.
+adopted_on: '2012-05-10'
+published_on: '2012-05-18'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  Assent (10 May 2012) and Gazette notification (18 May 2012) are printed on the Act as hosted by the Data Protection
+  Commission. The Act leaves commencement to a notice by the Minister in the Gazette, which was not found, so
+  in_force_on is empty.
+actors: [deployer, public_authority]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr]
+related_policies: [ghana-ghana-national-artificial-intelligence-strategy]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: Data Protection Act, 2012 (Act 843)
+  publisher: Data Protection Commission (Ghana)
+  url: https://dataprotection.org.gh/wp-content/uploads/2025/05/Data-Protection-Act-2012-Act-843.pdf
+  document_date: '2012-05-18'
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://dataprotection.org.gh/wp-content/uploads/2025/05/Data-Protection-Act-2012-Act-843.pdf
+source_title: Data Protection Act, 2012 (Act 843)
+source_publisher: Data Protection Commission (Ghana)
+source_document_date: '2012-05-18'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

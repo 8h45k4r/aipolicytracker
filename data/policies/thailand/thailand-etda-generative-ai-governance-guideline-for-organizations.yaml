@@ -1,0 +1,79 @@
+slug: thailand-etda-generative-ai-governance-guideline-for-organizations
+aipt_id: AIPT-POL-0403
+jurisdiction: thailand
+title: Generative AI Governance Guideline for Organizations
+short_title: Thailand ETDA generative AI governance guideline
+title_native: แนวทางการประยุกต์ใช้ Generative AI อย่างมีธรรมาภิบาลสำหรับองค์กร
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: >-
+  Electronic Transactions Development Agency (ETDA) AI Governance Center, with the Ministry of Digital Economy and
+  Society
+summary_plain: >-
+  Voluntary guidance from Thailand's Electronic Transactions Development Agency to help organisations set up governance
+  for their use of generative AI. It explains what generative AI is, its benefits, limits and risks, and how to apply it
+  with good governance, including human review before outputs are accepted. It describes three adoption patterns, from
+  using ready-made tools to customising or building models, and builds on ETDA's earlier AI governance guideline for
+  executives.
+scope_summary: >-
+  Public and private organisations in Thailand that adopt, customise or build generative AI tools.
+who_it_applies_to: Organisations in Thailand using or developing generative AI.
+key_dates_summary: Publication date not established; ETDA file names suggest versions in September and November 2024.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  No publication date was shown in the extracts of the ETDA announcement. The guideline files on the ETDA site carry
+  dates of 10 September 2024 (volume 1) and 25 November 2024 (version 2) in their file names only; these are not
+  recorded as dates.
+actors: [deployer, provider]
+ai_system_types: [generative_ai]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [generative_ai]
+related_policies:
+- thailand-draft-principles-of-the-law-on-artificial-intelligence
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'ETDA: MDES and ETDA announce the Generative AI Governance Guideline for Organizations'
+  publisher: Electronic Transactions Development Agency, Thailand
+  url: https://www.etda.or.th/th/pr-news/AI_Gov_Anual.aspx
+  document_date: null
+  document_type: press_release
+  tier: 2
+- title: 'ETDA: Generative AI Governance Guideline for Organizations (version 2.0)'
+  publisher: Electronic Transactions Development Agency, Thailand
+  url: https://www.etda.or.th/getattachment/6050a4b7-defd-4dba-8cbc-ff6a444a3d08/20241125-Generative-AI-Guideline_V2-0.pdf.aspx
+  document_date: null
+  document_type: guidance
+  tier: 2
+faq: []
+official_source_url: https://www.etda.or.th/th/pr-news/AI_Gov_Anual.aspx
+source_title: 'ETDA: MDES and ETDA announce the Generative AI Governance Guideline for Organizations'
+source_publisher: Electronic Transactions Development Agency, Thailand
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

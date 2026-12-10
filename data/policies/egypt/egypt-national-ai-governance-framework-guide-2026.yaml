@@ -1,0 +1,73 @@
+slug: egypt-national-ai-governance-framework-guide-2026
+aipt_id: AIPT-POL-0385
+jurisdiction: egypt
+title: Guide to Egypt's National AI Governance Framework (March 2026)
+short_title: Egypt National AI Governance Framework
+title_native: null
+instrument_type: framework
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it. Whether the
+  framework's conformity assessments are legally required, or depend on a future AI law, was not established; it is
+  recorded as non-binding guidance.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: National Council for Artificial Intelligence, Quantum Computing and Emerging Technologies (Egypt)
+summary_plain: >-
+  A guide setting out Egypt's national approach to governing AI through four risk tiers. Systems posing unacceptable
+  risk, such as social profiling, exploitation of children or manipulative behavioural interference, are prohibited;
+  high-risk systems face conformity assessments before and after deployment; limited-risk systems such as chatbots,
+  emotion recognition and deepfakes must disclose AI interaction and label AI-generated content; and minimal-risk
+  systems face no extra duties. General-purpose models posing systemic risk may be reclassified as high risk.
+scope_summary: >-
+  Developers, providers and deployers of AI systems in Egypt, with duties scaled to the risk tier of the system,
+  including general-purpose AI models.
+who_it_applies_to: Organisations developing or deploying AI systems in Egypt.
+key_dates_summary: Dated March 2026 on the document; exact issue date not established.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The document is labelled March 2026; no exact day was found, so date fields are empty.
+actors: [provider, deployer, gpai_provider]
+ai_system_types: [general_purpose_ai_model, generative_ai, biometric_system, conversational_agent]
+sectors: [cross_sector]
+risk_categories: [prohibited, high_risk, transparency_risk, minimal_risk, systemic_risk]
+use_cases: [generative_ai]
+related_policies: [egypt-national-ai-strategy, egypt-charter-for-responsible-ai]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: Guide to Egypt's National AI Governance Framework (March 2026)
+  publisher: National Council for Artificial Intelligence, Quantum Computing and Emerging Technologies (Egypt)
+  url: >-
+    https://ai.gov.eg/SynchedFiles/ar/Resources/Guide%20to%20Egypt%E2%80%99s%20National%20AI%20Governance%20Framework.pdf
+  document_date: null
+  document_type: guidance
+  tier: 1
+faq: []
+official_source_url: >-
+  https://ai.gov.eg/SynchedFiles/ar/Resources/Guide%20to%20Egypt%E2%80%99s%20National%20AI%20Governance%20Framework.pdf
+source_title: Guide to Egypt's National AI Governance Framework (March 2026)
+source_publisher: National Council for Artificial Intelligence, Quantum Computing and Emerging Technologies (Egypt)
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

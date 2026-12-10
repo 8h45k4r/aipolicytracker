@@ -1,0 +1,86 @@
+slug: russia-bank-of-russia-ai-ethics-code-financial-market
+aipt_id: AIPT-POL-0419
+jurisdiction: russia
+title: 'Bank of Russia Code of Ethics for the development and use of AI in the financial market'
+short_title: Bank of Russia AI ethics code (financial market)
+title_native: null
+instrument_type: code_of_practice
+status: voluntary_standard
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The code is a
+  recommendation, issued with information letter No. IN-016-13/91 of 9 July 2025.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Bank of Russia
+summary_plain: >-
+  The Bank of Russia's code sets out recommendations for financial organisations that develop or use AI, built on five
+  principles: human-centricity, fairness, transparency, safety, and responsible risk management, which the regulator
+  treats as the overarching principle. It recommends, for example, telling customers when they are dealing with AI,
+  letting them switch to a member of staff, checking AI quality regularly and protecting personal data. The Bank plans
+  to monitor adherence each year and may make some recommendations mandatory.
+scope_summary: >-
+  Financial market organisations in Russia that develop or use AI systems, particularly in dealings with customers.
+who_it_applies_to: Banks and other financial market participants supervised by the Bank of Russia (voluntary).
+key_dates_summary: >-
+  Issued with information letter of 9 July 2025; best-practice compendium published September 2026.
+what_organizations_must_do: >-
+  Recommended, not required: disclose AI interactions to customers, offer a route to a human employee, test AI quality
+  regularly, manage AI risks and protect personal data.
+adopted_on: null
+published_on: '2025-07-09'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The date 9 July 2025 is the date of the Bank of Russia information letter that issued the code. The best-practice
+  compendium is known only to the month (September 2026) and is not recorded as a date.
+actors: [provider, deployer]
+ai_system_types: [automated_decision_system, conversational_agent]
+sectors: [financial_services]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, customer_service]
+related_policies: [russia-national-ai-strategy-2030]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Bank of Russia: Five principles for artificial intelligence, the regulator''s recommendations on AI use'
+  publisher: Bank of Russia
+  url: https://www.cbr.ru/press/event/?id=25755
+  document_date: null
+  document_type: press_release
+  tier: 2
+- title: 'Bank of Russia: Fintech legal acts'
+  publisher: Bank of Russia
+  url: https://www.cbr.ru/fintech/acts/
+  document_date: '2025-07-09'
+  document_type: guidance
+  tier: 2
+- title: 'Bank of Russia: Artificial intelligence in the financial market'
+  publisher: Bank of Russia
+  url: https://www.cbr.ru/fintech/primenenie-iskusstvennogo-intellekta-na-finansovom-rynke/
+  document_date: null
+  document_type: official
+  tier: 2
+faq: []
+official_source_url: https://www.cbr.ru/fintech/acts/
+source_title: 'Bank of Russia: Fintech legal acts'
+source_publisher: Bank of Russia
+source_document_date: '2025-07-09'
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

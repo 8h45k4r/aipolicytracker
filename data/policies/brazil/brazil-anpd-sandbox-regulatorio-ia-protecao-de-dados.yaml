@@ -1,0 +1,87 @@
+slug: brazil-anpd-sandbox-regulatorio-ia-protecao-de-dados
+aipt_id: AIPT-POL-0412
+jurisdiction: brazil
+title: 'ANPD regulatory sandbox on artificial intelligence and data protection (Call No. 2/2025)'
+short_title: ANPD AI and data protection sandbox
+title_native: Sandbox Regulatório de Inteligência Artificial e Proteção de Dados (Edital nº 2/2025)
+instrument_type: policy
+status: adopted
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The pilot was running
+  at the last check: participants were selected and the ANPD had published several partial monitoring reports.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: ANPD (Brazil's national data protection authority)
+summary_plain: >-
+  The ANPD runs a pilot regulatory sandbox in which a small number of selected organisations develop and test AI
+  systems that process personal data under the authority's supervision. Its central theme is algorithmic transparency,
+  and its training covered the right to review automated decisions under Article 20 of the LGPD. Taking part is not a
+  certification of the organisation or its system, and data protection law keeps applying during the tests.
+scope_summary: >-
+  Public or private legal entities based in Brazil, or legally represented there, testing AI-based innovations that
+  involve personal data and promote algorithmic transparency.
+who_it_applies_to: Organisations selected under the ANPD's Call No. 2/2025 (up to three participants).
+key_dates_summary: >-
+  Applications scheduled from 27 June 2025 to 25 August 2025; supervised testing runs until December 2026.
+what_organizations_must_do: >-
+  Participants test their AI solutions under ANPD supervision, report on the tests and keep complying with the LGPD;
+  the sandbox grants no general approval.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The application window (27 June to 25 August 2025, after an extension) and the end of supervised testing (December
+  2026) come from ANPD pages. The exact publication date of Call No. 2/2025 was not found and is left empty. The legal
+  basis cited by the ANPD is Complementary Law No. 182/2021.
+actors: [provider, deployer]
+ai_system_types: [automated_decision_system]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit]
+related_policies: [brazil-lei-13709-2018-lgpd]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'ANPD: Sandbox regulatório, edital de participação'
+  publisher: ANPD
+  url: https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/edital-participacao
+  document_date: null
+  document_type: official
+  tier: 2
+- title: 'ANPD: O Sandbox Regulatório'
+  publisher: ANPD
+  url: https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/o-sandbox-regulatorio
+  document_date: null
+  document_type: official
+  tier: 2
+- title: 'ANPD publica 3º Relatório Parcial de Monitoramento do Sandbox em IA e proteção de dados'
+  publisher: ANPD
+  url: https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-3o-relatorio-parcial-de-monitoramento-do-sandbox-regulatorio-em-ia
+  document_date: null
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/edital-participacao
+source_title: 'ANPD: Sandbox regulatório, edital de participação'
+source_publisher: ANPD
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

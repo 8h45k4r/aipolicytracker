@@ -1,0 +1,85 @@
+slug: indonesia-law-27-2022-personal-data-protection
+aipt_id: AIPT-POL-0398
+jurisdiction: indonesia
+title: Law No. 27 of 2022 on Personal Data Protection
+short_title: Indonesia Personal Data Protection Law (UU 27/2022)
+title_native: Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. Whether the
+  Government Regulation on objections to automated processing (Article 10(2)) has been issued was not established.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Government of the Republic of Indonesia (President with the House of Representatives)
+summary_plain: >-
+  Indonesia's general personal data protection law, which also applies when AI systems process personal data. Article
+  10 gives individuals the right to object to decisions based solely on automated processing, including profiling,
+  that have legal consequences or significantly affect them; the procedure is left to a Government Regulation.
+  Controllers, processors and others involved in processing had two years from promulgation to bring their processing
+  into line with the law.
+scope_summary: >-
+  Personal data controllers, processors and other parties that process personal data, including through automated
+  decision-making and profiling; some rights, including the Article 10 right, can be limited for defence, law
+  enforcement and certain public interests (Article 15).
+who_it_applies_to: Personal data controllers and processors, public and private, processing personal data.
+key_dates_summary: >-
+  2022-10-17: Enacted and promulgated, in force on promulgation (Article 76); 2024-10-17: end of the two-year
+  adjustment period (Article 74).
+what_organizations_must_do: >-
+  Allow data subjects to object to decisions based solely on automated processing, including profiling, that have
+  legal or significant effects (Article 10); bring processing into compliance within two years of promulgation
+  (Article 74).
+adopted_on: '2022-10-17'
+published_on: '2022-10-17'
+in_force_on: '2022-10-17'
+applies_from: '2024-10-17'
+date_notes: >-
+  Enactment and promulgation on 17 October 2022 and entry into force on promulgation (Article 76) are confirmed in
+  official extracts. applies_from is the end of the two-year adjustment period under Article 74, derived from the
+  promulgation date; a ministry article also describes the law as effective from 17 October 2024.
+actors: [deployer]
+ai_system_types: [automated_decision_system]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies: []
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'JDIH BPK: UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi'
+  publisher: Audit Board of the Republic of Indonesia (BPK) legal information network
+  url: https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022
+  document_date: '2022-10-17'
+  document_type: legislation
+  tier: 1
+- title: 'JDIH Kemkomdigi: Undang-Undang Nomor 27 Tahun 2022'
+  publisher: Ministry of Communication and Digital Affairs of Indonesia
+  url: https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang+nomor+27+tahun+202
+  document_date: '2022-10-17'
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022
+source_title: 'JDIH BPK: UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi'
+source_publisher: Audit Board of the Republic of Indonesia (BPK) legal information network
+source_document_date: '2022-10-17'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

@@ -1,0 +1,80 @@
+slug: nigeria-data-protection-act-2023
+aipt_id: AIPT-POL-0378
+jurisdiction: nigeria
+title: Nigeria Data Protection Act, 2023
+short_title: Nigeria Data Protection Act 2023 (automated decisions, section 37)
+title_native: null
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it. The Nigeria Data
+  Protection Commission established by the Act applies and enforces it; the commencement provision itself was not seen.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: National Assembly of the Federal Republic of Nigeria
+summary_plain: >-
+  Nigeria's general data protection law sets the rules for processing personal data and establishes the Nigeria Data
+  Protection Commission (NDPC) as regulator. Section 37 gives people a right not to be subject to a decision based
+  solely on automated processing, including profiling, that produces legal or similarly significant effects, subject
+  to exceptions in section 37(2). The NDPC has cited section 37 in advising public bodies against final automated
+  decisions on citizen welfare or civil service staffing without human oversight.
+scope_summary: >-
+  Data controllers and data processors handling personal data of people in Nigeria, including organisations that use
+  AI or automated systems to profile people or take decisions about them.
+who_it_applies_to: Data controllers and processors, public and private, processing personal data in Nigeria.
+key_dates_summary: Signed into law by the President on 12 June 2023.
+what_organizations_must_do: >-
+  Respect the right not to be subject to solely automated decisions with legal or similarly significant effects unless
+  an exception in section 37(2) applies, and provide human intervention where the right is exercised.
+adopted_on: '2023-06-12'
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The 12 June 2023 signing date is stated by the NDPC and appears in the Act's text on the NDPC site. Gazette
+  publication and commencement dates were not established and are left empty.
+actors: [deployer, provider, public_authority]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [public_services, hiring_and_hr]
+related_policies: [nigeria-national-artificial-intelligence-strategy]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: Nigeria Data Protection Act, 2023 (Act No. 37)
+  publisher: Nigeria Data Protection Commission
+  url: https://ndpc.gov.ng/wp-content/uploads/2024/03/Nigeria_Data_Protection_Act_2023.pdf
+  document_date: '2023-06-12'
+  document_type: legislation
+  tier: 1
+- title: 'Balancing Efficiency and Ethics: NDPC Guides Public Sector on Responsible AI Adoption'
+  publisher: Nigeria Data Protection Commission
+  url: https://ndpc.gov.ng/balancing-efficiency-and-ethics-ndpc-guides-public-sector-on-responsible-ai-adoption/
+  document_date: null
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: https://ndpc.gov.ng/wp-content/uploads/2024/03/Nigeria_Data_Protection_Act_2023.pdf
+source_title: Nigeria Data Protection Act, 2023 (Act No. 37)
+source_publisher: Nigeria Data Protection Commission
+source_document_date: '2023-06-12'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

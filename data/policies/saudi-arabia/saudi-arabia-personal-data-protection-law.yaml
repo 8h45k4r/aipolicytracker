@@ -1,0 +1,96 @@
+slug: saudi-arabia-personal-data-protection-law
+aipt_id: AIPT-POL-0421
+jurisdiction: saudi-arabia
+title: 'Saudi Arabia Personal Data Protection Law (Royal Decree No. M/19 of 9/2/1443H) and its Implementing Regulation'
+short_title: Saudi PDPL
+title_native: null
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The law was amended
+  by Royal Decree No. M/148 of 5/9/1444H; the English texts are translations, and the Arabic text published in the
+  Official Gazette is authoritative.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Kingdom of Saudi Arabia (Royal Decree); competent authority SDAIA
+summary_plain: >-
+  Saudi Arabia's data protection law sets the rules for processing personal data, with SDAIA as the competent
+  authority. Its Implementing Regulation requires explicit consent where decisions are made solely by automated
+  processing of personal data, requires controllers to tell people whether such decisions will be made, and calls for
+  an impact assessment where decisions are based on automated processing. Organisations had a one-year grace period
+  to come into compliance.
+scope_summary: >-
+  Organisations that process personal data of individuals in Saudi Arabia, including those that use automated systems
+  to make decisions about people.
+who_it_applies_to: Controllers and processors of personal data in Saudi Arabia.
+key_dates_summary: >-
+  In force 14 September 2023 (29/2/1445H); compliance expected by 14 September 2024, the end of the grace period.
+what_organizations_must_do: >-
+  Organisations must obtain explicit consent for solely automated decisions, tell individuals when such decisions will
+  be made, and carry out an impact assessment where decisions rest on automated processing of personal data.
+adopted_on: null
+published_on: null
+in_force_on: '2023-09-14'
+applies_from: '2024-09-14'
+date_notes: >-
+  The in-force date (14 September 2023) comes from a Saudi Press Agency release and SDAIA's guide; the end of the
+  one-year grace period (14 September 2024) comes from SDAIA's guide, which notes it can be extended case by case. The
+  Royal Decree is dated 9/2/1443H in the Hijri calendar; its Gregorian equivalent was not seen in the extracts and is
+  left empty.
+actors: [deployer]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr]
+related_policies: [saudi-arabia-ai-ethics-principles, saudi-arabia-national-strategy-for-data-ai]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'SDAIA: Personal Data Protection Law (English translation)'
+  publisher: Saudi Data and AI Authority (SDAIA)
+  url: https://sdaia.gov.sa/en/SDAIA/about/Documents/PersonalDataProtectionLaw.pdf
+  document_date: null
+  document_type: legislation
+  tier: 1
+- title: 'SDAIA: Implementing Regulation of the Personal Data Protection Law (English translation)'
+  publisher: Saudi Data and AI Authority (SDAIA)
+  url: https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulation.pdf
+  document_date: null
+  document_type: legislation
+  tier: 1
+- title: 'SDAIA: Guide to the Saudi Personal Data Protection Law for Controllers and Processors'
+  publisher: Saudi Data and AI Authority (SDAIA)
+  url: https://dgp.sdaia.gov.sa/wps/wcm/connect/f579bc32-fda8-47bd-bc6f-66b8cb77985c/ENG-Guide+to+the+saudi+PDP+law+for+controllersprocessors.pdf?MOD=AJPERES
+  document_date: null
+  document_type: guidance
+  tier: 2
+- title: 'Saudi Press Agency: SDAIA launches campaigns to raise awareness of Personal Data Protection Law'
+  publisher: Saudi Press Agency
+  url: https://www.spa.gov.sa/en/N2166918
+  document_date: null
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: https://sdaia.gov.sa/en/SDAIA/about/Documents/PersonalDataProtectionLaw.pdf
+source_title: 'SDAIA: Personal Data Protection Law (English translation)'
+source_publisher: Saudi Data and AI Authority (SDAIA)
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

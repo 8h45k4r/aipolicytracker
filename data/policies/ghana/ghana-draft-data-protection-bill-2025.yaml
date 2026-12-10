@@ -1,0 +1,72 @@
+slug: ghana-draft-data-protection-bill-2025
+aipt_id: AIPT-POL-0382
+jurisdiction: ghana
+title: Draft Data Protection Bill, 2025 (to repeal Act 843)
+short_title: Ghana draft Data Protection Bill 2025
+title_native: null
+instrument_type: bill
+status: proposed
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it. The draft is
+  published by the Data Protection Commission; no record was found of its introduction in Parliament, of a formal
+  call for comments, or of enactment.
+is_binding: false
+ai_specific: false
+featured: false
+published: true
+issuing_body: Data Protection Commission (Ghana) and Ministry of Communication, Digital Technology and Innovations
+summary_plain: >-
+  A draft law that would repeal and replace the Data Protection Act, 2012 (Act 843). Its draft section 65 restates the
+  right concerning automated decisions in updated form: an individual could require by written notice that significant
+  decisions about them are not based solely on automated processing, and the draft adds profiling and examples of
+  automated processing. The Ministry has said the new law is meant to address AI, automated decision-making and
+  cross-border data.
+scope_summary: >-
+  Data controllers and processors handling personal data in Ghana, including users of AI and automated decision
+  systems, if the draft is enacted.
+who_it_applies_to: Data controllers and processors in Ghana (if enacted).
+key_dates_summary: Draft text hosted by the Data Protection Commission; no official dates established.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The draft file sits in the Commission's November 2025 uploads, but no publication, consultation or introduction date
+  is stated in the extracts, so all date fields are empty.
+actors: [deployer, public_authority]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies: [ghana-data-protection-act-2012-act-843, ghana-ghana-national-artificial-intelligence-strategy]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: Draft Data Protection Bill, 2025
+  publisher: Data Protection Commission (Ghana)
+  url: https://dataprotection.org.gh/wp-content/uploads/2025/11/DATA_PROTECTION_BILL1_DRAFT-1.pdf
+  document_date: null
+  document_type: consultation
+  tier: 1
+faq: []
+official_source_url: https://dataprotection.org.gh/wp-content/uploads/2025/11/DATA_PROTECTION_BILL1_DRAFT-1.pdf
+source_title: Draft Data Protection Bill, 2025
+source_publisher: Data Protection Commission (Ghana)
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

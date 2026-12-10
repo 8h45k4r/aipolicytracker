@@ -1,0 +1,80 @@
+slug: thailand-personal-data-protection-act-be-2562
+aipt_id: AIPT-POL-0401
+jurisdiction: thailand
+title: Personal Data Protection Act B.E. 2562 (2019)
+short_title: Thailand Personal Data Protection Act (PDPA)
+title_native: พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. ๒๕๖๒
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The extracts did not
+  show a provision specific to automated decisions; the Act is recorded because the Personal Data Protection Committee
+  has issued guidance applying it to AI.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Kingdom of Thailand; administered by the Personal Data Protection Committee (PDPC)
+summary_plain: >-
+  Thailand's general personal data protection law. It is not specific to AI but governs how organisations collect, use
+  and disclose personal data, including when they build or use AI systems that process such data. The Personal Data
+  Protection Committee, which oversees the Act, issued guidance in 2026 on applying it to the development and use of
+  AI. All provisions have applied since 1 June 2022.
+scope_summary: >-
+  Data controllers and data processors that collect, use or disclose personal data, including in the training and use
+  of AI systems.
+who_it_applies_to: Organisations acting as personal data controllers or processors in Thailand.
+key_dates_summary: >-
+  2019-05-27: Published in the Royal Gazette; 2022-06-01: all provisions in force.
+adopted_on: null
+published_on: '2019-05-27'
+in_force_on: null
+applies_from: '2022-06-01'
+date_notes: >-
+  Publication in the Royal Gazette on 27 May 2019 and application of all provisions from 1 June 2022 are stated by the
+  PDPC office. Under section 2, general provisions took effect the day after publication and the main chapters one
+  year after it; the later full application date followed postponements whose instruments were not confirmed here.
+  in_force_on is left empty pending review.
+actors: [deployer, provider]
+ai_system_types: []
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies: []
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Royal Thai Government Gazette: Personal Data Protection Act B.E. 2562'
+  publisher: Royal Thai Government Gazette
+  url: https://ratchakitcha.soc.go.th/documents/17082307.pdf
+  document_date: '2019-05-27'
+  document_type: legislation
+  tier: 1
+- title: 'PDPC: Acts (laws administered by the Personal Data Protection Committee)'
+  publisher: Office of the Personal Data Protection Committee, Thailand
+  url: https://www.pdpc.or.th/category/pdpc-law/enactment/
+  document_date: null
+  document_type: official
+  tier: 2
+faq: []
+official_source_url: https://ratchakitcha.soc.go.th/documents/17082307.pdf
+source_title: 'Royal Thai Government Gazette: Personal Data Protection Act B.E. 2562'
+source_publisher: Royal Thai Government Gazette
+source_document_date: '2019-05-27'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

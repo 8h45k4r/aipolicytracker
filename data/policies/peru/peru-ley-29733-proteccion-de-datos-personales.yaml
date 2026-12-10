@@ -1,0 +1,82 @@
+slug: peru-ley-29733-proteccion-de-datos-personales
+aipt_id: AIPT-POL-0415
+jurisdiction: peru
+title: 'Peru Law No. 29733: Personal Data Protection Law'
+short_title: Peru Personal Data Protection Law (Ley 29733)
+title_native: Ley N.° 29733, Ley de Protección de Datos Personales
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The law has been
+  amended since 2011, including by Legislative Decree No. 1353 (2017).
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Congress of the Republic of Peru
+summary_plain: >-
+  Peru's data protection law governs the processing of personal data by public and private organisations. Article 23
+  gives individuals the right not to be subject to a decision with legal effects, or that significantly affects them,
+  based solely on processing meant to evaluate aspects of their personality or conduct. Exceptions cover decisions
+  made in the course of a contract and evaluations for joining a public entity, and the person may put forward their
+  point of view. The 2024 implementing regulation develops this right.
+scope_summary: >-
+  Public and private organisations that process personal data in Peru, including those that profile or evaluate
+  people through automated means.
+who_it_applies_to: Controllers and processors of personal data in Peru.
+key_dates_summary: >-
+  Promulgated on 2 July 2011 and published in El Peruano on 3 July 2011; staged entry into force.
+what_organizations_must_do: >-
+  Organisations must not base legally significant decisions about people solely on processing that evaluates their
+  personality or conduct, except where the law allows it, and must let the person defend their point of view.
+adopted_on: '2011-07-02'
+published_on: '2011-07-03'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  Promulgation (2 July 2011) and publication (3 July 2011) come from the Congress legal archive. Entry into force was
+  staged under the twelfth final provision: some parts the day after publication, the rest thirty working days after the
+  regulation was published. No single in-force date is recorded.
+actors: [deployer]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr, public_services]
+related_policies: [peru-ley-n-31814]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Diario Oficial El Peruano: Ley N.° 29733, Ley de Protección de Datos Personales'
+  publisher: Diario Oficial El Peruano
+  url: https://busquedas.elperuano.pe/normaslegales/ley-de-proteccion-de-datos-personales-ley-n-29733-660457-1/
+  document_date: '2011-07-03'
+  document_type: legislation
+  tier: 1
+- title: 'Congreso de la República: Archivo Digital de la Legislación, Ley 29733'
+  publisher: Congreso de la República del Perú
+  url: https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=29733&xTipoNorma=0
+  document_date: '2011-07-03'
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://busquedas.elperuano.pe/normaslegales/ley-de-proteccion-de-datos-personales-ley-n-29733-660457-1/
+source_title: 'Diario Oficial El Peruano: Ley N.° 29733, Ley de Protección de Datos Personales'
+source_publisher: Diario Oficial El Peruano
+source_document_date: '2011-07-03'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

@@ -1,0 +1,71 @@
+slug: philippines-senate-bill-25-artificial-intelligence-regulation-act
+aipt_id: AIPT-POL-0406
+jurisdiction: philippines
+title: 'Senate Bill No. 25 (20th Congress): Artificial Intelligence Regulation Act (AIRA)'
+short_title: Philippines AI Regulation Act bill (SB 25)
+title_native: null
+instrument_type: bill
+status: proposed
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The Senate page
+  showed the bill pending in committee as of 29 July 2025; later progress was not checked.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Senate of the Philippines (introduced by Senator Pia S. Cayetano)
+summary_plain: >-
+  A Senate bill that would regulate the development and use of AI systems in the Philippines and promote ethical and
+  responsible AI innovation, while building sustainability and futures thinking into national policymaking. It would
+  set extra requirements for high-risk AI systems, such as those used in education, healthcare and law enforcement,
+  including algorithmic impact assessments and data privacy reviews before certification, and would create penalties
+  that are heavier where an offence causes death, injury or large-scale damage.
+scope_summary: >-
+  Developers and deployers of AI systems in the Philippines, with additional requirements for systems classed as high
+  risk; the bill is not law.
+who_it_applies_to: Organisations developing or using AI systems in the Philippines, if enacted.
+key_dates_summary: '2025-07-02: Filed in the Senate; 2025-07-29: pending in committee (last status seen).'
+adopted_on: null
+published_on: '2025-07-02'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  published_on is the filing date shown on the Senate bill page. The bill has not been enacted; no adoption or
+  in-force date applies.
+actors: [provider, deployer]
+ai_system_types: []
+sectors: [cross_sector, education, healthcare, law_enforcement]
+risk_categories: [high_risk]
+use_cases: []
+related_policies: []
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Senate of the Philippines: Artificial Intelligence Regulation Act (AIRA), Senate Bill No. 25'
+  publisher: Senate of the Philippines
+  url: https://senate.gov.ph/legislative-documents/bills/594456
+  document_date: '2025-07-02'
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://senate.gov.ph/legislative-documents/bills/594456
+source_title: 'Senate of the Philippines: Artificial Intelligence Regulation Act (AIRA), Senate Bill No. 25'
+source_publisher: Senate of the Philippines
+source_document_date: '2025-07-02'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

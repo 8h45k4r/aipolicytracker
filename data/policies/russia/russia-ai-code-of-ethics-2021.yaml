@@ -1,0 +1,77 @@
+slug: russia-ai-code-of-ethics-2021
+aipt_id: AIPT-POL-0420
+jurisdiction: russia
+title: 'Russia Code of Ethics in the field of artificial intelligence (2021)'
+short_title: Russia AI Code of Ethics
+title_native: Кодекс этики в сфере ИИ
+instrument_type: code_of_practice
+status: voluntary_standard
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The code is an
+  industry code that organisations join voluntarily; it is not law. Only government press material was found, not the
+  code text on an official host.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Alliance in the field of AI (industry body), with the Government of the Russian Federation
+summary_plain: >-
+  The code is a voluntary set of ethical principles for the development and use of AI in Russia, signed at the first
+  international forum on AI ethics in Moscow. It was drafted by the industry AI Alliance with more than 500 experts and
+  took account of the national AI strategy to 2030. Companies, universities and public bodies sign up to it, and an AI
+  ethics commission works on its further development.
+scope_summary: >-
+  Organisations in Russia that develop or use AI and choose to join the code, including companies, research bodies and
+  public authorities.
+who_it_applies_to: Signatory organisations (voluntary).
+key_dates_summary: Signed on 26 October 2021.
+adopted_on: '2021-10-26'
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The signing date of 26 October 2021 comes from a Government of Russia news item. Counts of signatories differ between
+  official sources and are not recorded.
+actors: [provider, deployer, public_authority]
+ai_system_types: []
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies: [russia-national-ai-strategy-2030]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Government of Russia: Dmitry Chernyshenko, the AI ethics code will raise public trust in new technologies'
+  publisher: Government of the Russian Federation
+  url: http://government.ru/news/43647/
+  document_date: '2021-10-26'
+  document_type: press_release
+  tier: 2
+- title: 'Government of Russia: new participants join the AI Alliance and the AI ethics code'
+  publisher: Government of the Russian Federation
+  url: http://government.ru/news/47131/
+  document_date: null
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: http://government.ru/news/43647/
+source_title: 'Government of Russia: Dmitry Chernyshenko, the AI ethics code will raise public trust in new technologies'
+source_publisher: Government of the Russian Federation
+source_document_date: '2021-10-26'
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

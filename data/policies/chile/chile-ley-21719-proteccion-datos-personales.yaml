@@ -1,0 +1,91 @@
+slug: chile-ley-21719-proteccion-datos-personales
+aipt_id: AIPT-POL-0417
+jurisdiction: chile
+title: 'Chile Law No. 21,719: Protection and processing of personal data and creation of the Personal Data Protection Agency'
+short_title: Chile data protection law (Ley 21.719)
+title_native: Ley 21.719, que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales
+instrument_type: act
+status: adopted
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. Enacted but not yet
+  applicable: Law No. 21,855 (Official Gazette, 23 November 2026) moved the start date from 1 December 2026 to
+  15 October 2027.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: National Congress of Chile
+summary_plain: >-
+  Chile's new data protection law overhauls the rules for processing personal data and creates an autonomous Personal
+  Data Protection Agency led by a three-member board. Article 8 bis lets people object to, and not be subject to,
+  decisions based on automated processing of their data, including profiling, that have legal or similarly significant
+  effects, with exceptions such as decisions needed for a contract. Even then, controllers must offer safeguards
+  including an explanation, human intervention, the chance to give a view and a review of the decision.
+scope_summary: >-
+  Public and private organisations that process personal data in Chile, including those that profile people or take
+  automated decisions about them.
+who_it_applies_to: Controllers and processors of personal data in Chile.
+key_dates_summary: >-
+  Promulgated 25 November 2024; published 13 December 2024; applies from 15 October 2027 (postponed by Law No. 21,855).
+what_organizations_must_do: >-
+  Organisations must inform people of automated decisions and the logic involved, honour objections to automated
+  decisions with significant effects unless an exception applies, provide explanation, human intervention and review,
+  and carry out an impact assessment for systematic automated evaluation with significant effects.
+adopted_on: '2024-11-25'
+published_on: '2024-12-13'
+in_force_on: null
+applies_from: '2027-10-15'
+date_notes: >-
+  Promulgation and publication dates come from the Library of Congress (BCN) record. The original start date (1 December
+  2026, first transitional article) was replaced by 15 October 2027 by Law No. 21,855, published in the Official Gazette
+  on 23 November 2026; the BCN shows the version deferred to that date. Law No. 21,855 also brings forward the
+  appointment of the Agency's board to no later than nine months before the start date.
+actors: [deployer]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr, public_services]
+related_policies: [chile-proyecto-de-ley-que-regula-los-sistemas-de-inteligencia-artificial-boletin-16821-19]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Ley Chile: Ley 21719 (Biblioteca del Congreso Nacional)'
+  publisher: Biblioteca del Congreso Nacional de Chile
+  url: https://www.bcn.cl/leychile/navegar?idNorma=1209272
+  document_date: '2024-12-13'
+  document_type: legislation
+  tier: 1
+- title: 'Diario Oficial, 13 December 2024: Ley 21.719'
+  publisher: Diario Oficial de la República de Chile
+  url: https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/13/44023/01/2583630.pdf
+  document_date: '2024-12-13'
+  document_type: legislation
+  tier: 1
+- title: 'Diario Oficial, 23 November 2026: Ley 21.855, modifica la Ley 21.719'
+  publisher: Diario Oficial de la República de Chile
+  url: https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf
+  document_date: '2026-11-23'
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://www.bcn.cl/leychile/navegar?idNorma=1209272
+source_title: 'Ley Chile: Ley 21719 (Biblioteca del Congreso Nacional)'
+source_publisher: Biblioteca del Congreso Nacional de Chile
+source_document_date: '2024-12-13'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.
