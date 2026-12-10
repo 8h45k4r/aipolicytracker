@@ -55,14 +55,19 @@ final class MetaDescription
             InstrumentType::Rules => 'Secondary legislation',
             default => Str::ucfirst(mb_strtolower($policy->typeEnum()->label())),
         };
-        $issued = $dutyText === null && $nextText === null && $issuer !== '' && mb_stripos($name, $issuer) === false
-            ? ' '.$kind.' issued by '.$issuer.'.' : null;
+        // A long issuer ("ICT Division, Ministry of Posts, Telecommunications and …") falls back
+        // to its first part, the unit that issued it, rather than losing the sentence altogether.
+        $issuers = $issuer === '' ? [] : array_values(array_unique(array_filter([$issuer, trim((string) strtok($issuer, ',;('))])));
+        $issued = $dutyText === null && $nextText === null && $issuers !== [] && mb_stripos($name, $issuer) === false
+            ? array_map(fn ($i) => ' '.$kind.' issued by '.$i.'.', $issuers) : [];
         $forms = [];
-        foreach ($named as $n) {
-            if ($issued !== null) {
-                $forms[] = $n.': '.$status.'.'.$issued.' '.self::SOURCES;
-                $forms[] = $n.': '.$status.'.'.$issued;
+        foreach ($issued as $clause) {
+            foreach ($named as $n) {
+                $forms[] = $n.': '.$status.'.'.$clause.' '.self::SOURCES;
+                $forms[] = $n.': '.$status.'.'.$clause;
             }
+        }
+        foreach ($named as $n) {
             foreach ([[$dutyText, $nextText], [$dutyText, null], [null, $nextText], [null, null]] as [$d, $x]) {
                 $facts = implode(', ', array_filter([$d, $x]));
                 $sentence = $n.': '.$status.($facts !== '' ? '; '.$facts : '').'.';

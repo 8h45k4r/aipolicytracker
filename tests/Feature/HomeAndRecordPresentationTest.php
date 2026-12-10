@@ -171,6 +171,10 @@ class HomeAndRecordPresentationTest extends TestCase
         $this->assertGreaterThanOrEqual(70, mb_strlen($d));
         $this->assertLessThanOrEqual(PageTitle::MAX_DESCRIPTION, mb_strlen($d));
         $this->assertMatchesRegularExpression('/[.!?]$/u', $d);
+
+        // An issuer too long for the budget falls back to its first part instead of being dropped.
+        $bd = PolicyInstrument::where('slug', 'bangladesh-national-artificial-intelligence-policy-2026-2030')->firstOrFail();
+        $this->assertStringContainsString(' issued by ICT Division.', MetaDescription::policy($bd));
     }
 
     public function test_a_regional_hub_opens_with_an_in_brief_answer_of_forty_to_sixty_words(): void
