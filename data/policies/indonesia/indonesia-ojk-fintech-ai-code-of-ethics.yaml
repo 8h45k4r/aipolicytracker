@@ -1,0 +1,80 @@
+slug: indonesia-ojk-fintech-ai-code-of-ethics
+aipt_id: AIPT-POL-0400
+jurisdiction: indonesia
+title: Guide to a Code of Ethics for Responsible and Trustworthy Artificial Intelligence in the Financial Technology Industry
+short_title: OJK fintech AI code of ethics
+title_native: >-
+  Panduan Kode Etik Kecerdasan Buatan (Artificial Intelligence/AI) yang Bertanggung Jawab dan Terpercaya di Industri
+  Teknologi Finansial
+instrument_type: code_of_practice
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Otoritas Jasa Keuangan (OJK) with the fintech associations AFTECH, AFSI, AFPI and ALUDI
+summary_plain: >-
+  A voluntary code-of-conduct guide for financial technology operators in Indonesia that develop AI-based products and
+  services, issued by OJK together with four fintech industry associations. It sets out principles of being
+  beneficial, fair and accountable, transparent and explainable, and robust and secure, drawing on international
+  references. It is meant to reduce AI risks and to help the associations write their own AI codes of conduct.
+scope_summary: >-
+  Fintech operators supervised by OJK as financial sector technology innovation (ITSK) providers that develop or use AI
+  in their products and services.
+who_it_applies_to: Fintech operators and their industry associations in Indonesia.
+key_dates_summary: >-
+  2023-11-24: Launched at the Indonesia Fintech Summit and Expo (joint press release); OJK publication page dated
+  2023-12-04.
+adopted_on: null
+published_on: '2023-12-04'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The joint press release dates the launch to 24 November 2023; the OJK publication page is dated 4 December 2023,
+  which is recorded as published_on. Both are pending review.
+actors: [provider, deployer]
+ai_system_types: []
+sectors: [financial_services]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit]
+related_policies:
+- indonesia-ojk-ai-governance-for-indonesian-banks
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'OJK: Panduan Kode Etik Kecerdasan Buatan (AI) yang Bertanggung Jawab dan Terpercaya di Industri Teknologi Finansial'
+  publisher: Otoritas Jasa Keuangan
+  url: https://ojk.go.id/id/berita-dan-kegiatan/publikasi/Pages/Panduan-Kode-Etik-Kecerdasan-Buatan-AI-yang-Bertanggung-Jawab-dan-Terpercaya-di-Industri-Teknologi-Finansial.aspx
+  document_date: '2023-12-04'
+  document_type: guidance
+  tier: 2
+- title: 'OJK joint press release: OJK and fintech associations launch AI code of ethics guide'
+  publisher: Otoritas Jasa Keuangan
+  url: https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Bersama-Asosiasi-Fintech-Luncurkan-Panduan-Kode-Etik-Kecerdasan-Buatan-(Artificial-Intelligence)-di-Industri-Teknologi.aspx
+  document_date: '2023-11-24'
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: https://ojk.go.id/id/berita-dan-kegiatan/publikasi/Pages/Panduan-Kode-Etik-Kecerdasan-Buatan-AI-yang-Bertanggung-Jawab-dan-Terpercaya-di-Industri-Teknologi-Finansial.aspx
+source_title: 'OJK: Panduan Kode Etik Kecerdasan Buatan (AI) yang Bertanggung Jawab dan Terpercaya di Industri Teknologi Finansial'
+source_publisher: Otoritas Jasa Keuangan
+source_document_date: '2023-12-04'
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

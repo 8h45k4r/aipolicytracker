@@ -1,0 +1,91 @@
+slug: bangladesh-personal-data-protection-act-2026
+aipt_id: AIPT-POL-0386
+jurisdiction: bangladesh
+title: 'Bangladesh Personal Data Protection Act, 2026 (Act No. 63 of 2026)'
+short_title: Bangladesh Personal Data Protection Act 2026
+title_native: ব্যক্তিগত উপাত্ত সুরক্ষা আইন, ২০২৬
+instrument_type: act
+status: partially_applicable
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official Laws of Bangladesh pages and the Bangladesh
+  Government Press gazette; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it. The Act repeals and replaces the Personal Data Protection Ordinance, 2025
+  (Ordinance No. 61 of 2025). Per the extracts it is deemed in force from 6 November 2025 except section 23 and
+  sections 31 to 35, whose commencement was not established.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Parliament of Bangladesh
+summary_plain: >-
+  Bangladesh's general personal data protection law, which replaced the 2025 ordinance of the same name. It treats
+  personal data as belonging to the individual, gives data subjects rights such as access to data a data custodian
+  processes about them, and sets conditions for processing the data of children, people unable to consent and sensitive
+  data. It defines profiling as automated processing that evaluates aspects such as performance, economic situation,
+  health or preferences, and data subjects may obtain information about automated decisions taken on their data.
+scope_summary: >-
+  Organisations that process personal data in Bangladesh (data custodians), including those that profile individuals or
+  take automated decisions about them; the precise scope and exemptions are as set out in the official text.
+who_it_applies_to: Data custodians and processors handling personal data of individuals in Bangladesh.
+key_dates_summary: >-
+  2025-11-06: deemed commencement date (except section 23 and sections 31-35); 2026-04-10: Act published in the
+  official gazette.
+penalties_summary: >-
+  Administrative fines of up to 5 million taka (50 lakh) are provided for certain breaches by significant data
+  custodians, per the extracts; other penalties are as set out in the official text.
+adopted_on: null
+published_on: '2026-04-10'
+in_force_on: '2025-11-06'
+applies_from: null
+date_notes: >-
+  Gazette publication on 10 April 2026 and the deemed commencement of 6 November 2025 (the date the repealed ordinance
+  was issued) come from official extracts. The date of assent and the commencement of section 23 and sections 31-35
+  were not established. Whether the automated-decision provisions fall within the deferred sections is not confirmed.
+actors: [deployer, public_authority]
+ai_system_types: [automated_decision_system]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies: [bangladesh-national-artificial-intelligence-policy-2026-2030]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Laws of Bangladesh: ব্যক্তিগত উপাত্ত সুরক্ষা আইন, ২০২৬ (Act No. 63 of 2026)'
+  publisher: Legislative and Parliamentary Affairs Division, Government of Bangladesh
+  url: https://bdlaws.minlaw.gov.bd/act-details-1692.html
+  document_date: '2026-04-10'
+  document_type: legislation
+  tier: 1
+- title: 'Bangladesh Government Press: extraordinary gazette (Personal Data Protection Act, 2026)'
+  publisher: Department of Printing and Publications, Bangladesh Government Press
+  url: https://www.dpp.gov.bd/bgpress/index.php/document/get_extraordinary/61156
+  document_date: null
+  document_type: legislation
+  tier: 1
+- title: 'Laws of Bangladesh: ব্যক্তিগত উপাত্ত সুরক্ষা অধ্যাদেশ, ২০২৫ (Ordinance No. 61 of 2025, repealed)'
+  publisher: Legislative and Parliamentary Affairs Division, Government of Bangladesh
+  url: https://bdlaws.minlaw.gov.bd/act-1574.html
+  document_date: '2025-11-06'
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://bdlaws.minlaw.gov.bd/act-details-1692.html
+source_title: 'Laws of Bangladesh: ব্যক্তিগত উপাত্ত সুরক্ষা আইন, ২০২৬ (Act No. 63 of 2026)'
+source_publisher: Legislative and Parliamentary Affairs Division, Government of Bangladesh
+source_document_date: '2026-04-10'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

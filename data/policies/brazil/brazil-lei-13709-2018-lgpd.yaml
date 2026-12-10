@@ -1,0 +1,90 @@
+slug: brazil-lei-13709-2018-lgpd
+aipt_id: AIPT-POL-0411
+jurisdiction: brazil
+title: 'Brazil Law No. 13,709/2018: General Personal Data Protection Law (LGPD)'
+short_title: Brazil LGPD (Lei 13.709/2018)
+title_native: Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The law is in force;
+  Article 20 is cited as it reads after amendment by Law No. 13,853/2019.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: National Congress of Brazil; supervised by the national data protection authority (ANPD)
+summary_plain: >-
+  Brazil's general data protection law governs how personal data is processed by public and private organisations.
+  Article 20 gives individuals the right to ask for review of decisions taken solely on the basis of automated processing
+  of their personal data that affect their interests, including decisions that define their personal, professional,
+  consumer or credit profile. Controllers must give clear information on the criteria and procedures behind such
+  decisions, subject to trade secrets, and the authority may audit for discriminatory aspects where that information is
+  withheld.
+scope_summary: >-
+  Organisations, public and private, that process personal data in Brazil, including those that use automated or
+  AI-based systems to take decisions about individuals.
+who_it_applies_to: Controllers and processors of personal data in Brazil, including deployers of automated decision systems.
+key_dates_summary: >-
+  Administrative sanctions (Articles 52 to 54) applicable from 1 August 2021; Article 20 amended by Law No. 13,853/2019.
+what_organizations_must_do: >-
+  Organisations that take solely automated decisions about individuals must handle requests to review those decisions,
+  and give clear and adequate information on the criteria and procedures used, within the limits of trade secrecy.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: '2021-08-01'
+date_notes: >-
+  Confirmed from the ANPD: the sanctions articles (52, 53 and 54) apply from 1 August 2021, a date added to Article 65 by
+  Law No. 14,010/2020. The general entry-into-force date of the other articles could not be settled: the official
+  extracts gave conflicting dates, so it is left empty for a reviewer to confirm against Article 65 on Planalto. The
+  enactment and publication dates were not seen in the extracts and are left empty.
+actors: [deployer]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr, customer_service]
+related_policies: [brazil-projeto-de-lei-no-2338-2023]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Planalto: Lei nº 13.709/2018 (compiled text)'
+  publisher: Presidência da República (Planalto)
+  url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+  document_date: null
+  document_type: legislation
+  tier: 1
+- title: 'Planalto: Lei nº 13.853/2019 (amends the LGPD, including Article 20)'
+  publisher: Presidência da República (Planalto)
+  url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13853.htm
+  document_date: null
+  document_type: legislation
+  tier: 1
+- title: 'ANPD: Sanções administrativas, o que muda após 1º de agosto de 2021'
+  publisher: ANPD
+  url: https://www.gov.br/anpd/pt-br/assuntos/noticias/sancoes-administrativas-o-que-muda-apos-1o-de-agosto-de-2021
+  document_date: null
+  document_type: guidance
+  tier: 2
+faq: []
+official_source_url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+source_title: 'Planalto: Lei nº 13.709/2018 (compiled text)'
+source_publisher: Presidência da República (Planalto)
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

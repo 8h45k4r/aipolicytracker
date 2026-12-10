@@ -1,0 +1,80 @@
+slug: malaysia-pdp-automated-decision-making-and-profiling-guideline
+aipt_id: AIPT-POL-0391
+jurisdiction: malaysia
+title: Malaysia Personal Data Protection Commissioner Automated Decision-Making and Profiling Guideline (ADMP)
+short_title: Malaysia automated decision-making and profiling guideline
+title_native: null
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the Personal Data Protection Department pages; the official
+  text could not be opened from the research environment, so every date and duty here is pending review against it. The
+  Commissioner consulted on the guideline in Public Consultation Paper No. 3/2025 (20 March to 19 May 2025), and the
+  department now lists the ADMP Guideline under its guidelines, but neither the issue date nor whether the final text
+  differs from the consultation proposals was established.
+is_binding: false
+ai_specific: false
+featured: false
+published: true
+issuing_body: Personal Data Protection Commissioner, Malaysia
+summary_plain: >-
+  Guidance from Malaysia's Personal Data Protection Commissioner on automated decision-making and profiling under the
+  Personal Data Protection Act 2010, which does not address these practices directly. The consultation proposed
+  defining both terms and regulating them only where they produce legal effects on, or significantly affect, an
+  individual, with rights to information, to refuse and to human review, subject to exceptions for contracts, legal
+  duties and explicit consent. It also proposed treating the use of AI and generative AI, including training large
+  language models, as a form of automated decision-making.
+scope_summary: >-
+  Data controllers subject to the Personal Data Protection Act 2010 that take automated decisions about or profile
+  individuals, including through AI systems and biometric data processed through CCTV.
+who_it_applies_to: Data controllers under Malaysia's Personal Data Protection Act 2010 using automated decision-making or profiling.
+key_dates_summary: '2025-03-20 to 2025-05-19: public consultation (Paper No. 3/2025); issue date of the final guideline not established.'
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  Only the consultation window (20 March to 19 May 2025) is established, from the consultation paper. The issue date of
+  the guideline listed on the department's site was not established, so all date fields are null.
+actors: [deployer, provider]
+ai_system_types: [automated_decision_system, generative_ai, biometric_system]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [generative_ai, biometrics]
+related_policies: [malaysia-personal-data-protection-amendment-act-2024, malaysia-the-national-guidelines-on-ai-governance-ethics]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Personal Data Protection Department: Automated Decision-Making and Profiling Guideline (ADMP)'
+  publisher: Personal Data Protection Department, Malaysia
+  url: https://www.pdp.gov.my/en/akta/automated-decision-making-and-profiling-guideline-admp/
+  document_date: null
+  document_type: guidance
+  tier: 1
+- title: 'Public Consultation Paper No. 3/2025: Automated Decision Making and Profiling'
+  publisher: Personal Data Protection Commissioner, Malaysia
+  url: https://www.pdp.gov.my/ppdpv1/wp-content/uploads/2025/08/JPDP-FSB-200325-ADMP-PCP-ENG-TC.pdf
+  document_date: '2025-03-20'
+  document_type: consultation
+  tier: 1
+faq: []
+official_source_url: https://www.pdp.gov.my/en/akta/automated-decision-making-and-profiling-guideline-admp/
+source_title: 'Personal Data Protection Department: Automated Decision-Making and Profiling Guideline (ADMP)'
+source_publisher: Personal Data Protection Department, Malaysia
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

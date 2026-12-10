@@ -1,0 +1,71 @@
+slug: kenya-odpc-guidance-note-artificial-intelligence
+aipt_id: AIPT-POL-0377
+jurisdiction: kenya
+title: Office of the Data Protection Commissioner Guidance Note on Artificial Intelligence (July 2026)
+short_title: Kenya ODPC Guidance Note on AI
+title_native: null
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it. Only fragments
+  of the note were visible; whether it is final or a draft for comment was not confirmed.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Office of the Data Protection Commissioner (Kenya)
+summary_plain: >-
+  Guidance from Kenya's data protection regulator on applying the Data Protection Act, 2019 to AI. It covers public
+  and private organisations that train AI on personal data, deploy AI that processes it, buy AI as a service or use
+  automated decisions affecting people's rights. It describes itself as a minimum standard and addresses lawful bases,
+  impact assessments for high-risk processing, human review of significant automated decisions, minimisation and
+  retention of training data, sensitive data and registration with the Office.
+scope_summary: >-
+  Public and private entities that develop, deploy, procure or operate AI systems processing personal data of people
+  in Kenya.
+who_it_applies_to: Organisations developing, deploying or procuring AI that processes personal data in Kenya.
+key_dates_summary: Dated July 2026 on the document; exact issue date not established.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The document is labelled July 2026 and was uploaded to the ODPC site in July 2026; no exact day was found, so date
+  fields are left empty for a reviewer to fill from the document.
+actors: [provider, deployer, public_authority]
+ai_system_types: [automated_decision_system, generative_ai, general_purpose_ai_model]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies: [kenya-data-protection-act-2019, kenya-kenya-artificial-intelligence-strategy-2025-2030]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: ODPC Guidance Note on Artificial Intelligence (July 2026)
+  publisher: Office of the Data Protection Commissioner (Kenya)
+  url: https://www.odpc.go.ke/wp-content/uploads/2026/07/AI-Guidance-Note.July-2026.pdf
+  document_date: null
+  document_type: guidance
+  tier: 2
+faq: []
+official_source_url: https://www.odpc.go.ke/wp-content/uploads/2026/07/AI-Guidance-Note.July-2026.pdf
+source_title: ODPC Guidance Note on Artificial Intelligence (July 2026)
+source_publisher: Office of the Data Protection Commissioner (Kenya)
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

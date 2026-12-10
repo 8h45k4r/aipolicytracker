@@ -1,0 +1,82 @@
+slug: pakistan-regulation-of-artificial-intelligence-bill-2024
+aipt_id: AIPT-POL-0388
+jurisdiction: pakistan
+title: 'Pakistan Regulation of Artificial Intelligence Bill, 2024 (Senate private member''s bill)'
+short_title: Pakistan Regulation of AI Bill 2024
+title_native: null
+instrument_type: bill
+status: archived
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the Senate of Pakistan bill summary and a Senate press
+  release; the official text could not be opened from the research environment, so every date here is pending review
+  against it. The Senate record states that the committee neither passed nor rejected the bill, so it stands withdrawn
+  from the committee and is disposed of under the proviso to Standing Order 2.53A(iii). The date of that disposal was
+  not established.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Senate of Pakistan
+summary_plain: >-
+  A private member's bill introduced in the Senate of Pakistan to create a legal and ethical framework for the
+  responsible development and use of artificial intelligence in the country. It was referred to the Senate Standing
+  Committee on Information Technology and Telecommunication, which discussed it in July 2025, but the committee did not
+  report on it and the Senate record shows it as withdrawn from the committee. It never became law.
+scope_summary: >-
+  Proposed for developers and users of AI technologies in Pakistan; the bill's detailed scope is as set out in the text
+  held by the Senate.
+who_it_applies_to: Would have applied to those developing and using AI in Pakistan (not enacted).
+key_dates_summary: >-
+  2024-08-09: notice received; 2024-09-09: introduced and referred to committee; 2025-07-31: discussed by the Senate
+  Standing Committee on IT and Telecommunication.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  Notice (9 August 2024) and introduction and referral (9 September 2024) are from the Senate bill summary; the committee
+  discussion on 31 July 2025 is from a Senate press release. The date the bill was disposed of was not established. A
+  separate 2023 AI bill by the same senator also lapsed in committee; whether the two texts are related was not
+  established.
+actors: [provider, deployer]
+ai_system_types: []
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies: [pakistan-national-artificial-intelligence-policy-2025]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Senate of Pakistan: bill summary, The Regulation of Artificial Intelligence Bill, 2024'
+  publisher: Senate of Pakistan
+  url: https://www.senate.gov.pk/en/billsummary.php?bid=1544
+  document_date: '2024-09-09'
+  document_type: legislation
+  tier: 1
+- title: 'Senate of Pakistan: Standing Committee on IT and Telecommunication press release'
+  publisher: Senate of Pakistan
+  url: https://www.senate.gov.pk/com/pressreleasedetail.php?id=MzE5&pressid=NjE5OA%3D%3D
+  document_date: '2025-07-31'
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: https://www.senate.gov.pk/en/billsummary.php?bid=1544
+source_title: 'Senate of Pakistan: bill summary, The Regulation of Artificial Intelligence Bill, 2024'
+source_publisher: Senate of Pakistan
+source_document_date: '2024-09-09'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date here is pending
+  review against it.

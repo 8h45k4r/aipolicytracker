@@ -105,6 +105,10 @@ class CountryHubsTest extends TestCase
     public function test_the_thin_guard_indexes_a_hub_only_with_two_sourced_instruments_or_a_verified_strategy(): void
     {
         $ghana = Jurisdiction::where('slug', 'ghana')->firstOrFail();
+        // The fixture: one sourced instrument. The data grows, so the test sets that up itself
+        // rather than relying on how many records a country happens to have on record.
+        $keep = PolicyInstrument::published()->where('jurisdiction_id', $ghana->id)->whereNotNull('official_source_url')->orderBy('id')->firstOrFail();
+        PolicyInstrument::published()->where('jurisdiction_id', $ghana->id)->whereKeyNot($keep->id)->update(['published_at' => null]);
         $this->assertSame(1, PolicyInstrument::published()->where('jurisdiction_id', $ghana->id)->whereNotNull('official_source_url')->count(), 'the fixture: one sourced instrument');
         // The shipped data signs that instrument as verified; take it back to pending to exercise the guard's first branch.
         PolicyInstrument::published()->where('jurisdiction_id', $ghana->id)->update(['review_status' => 'pending_review', 'reviewed_by' => null, 'last_verified_at' => null]);

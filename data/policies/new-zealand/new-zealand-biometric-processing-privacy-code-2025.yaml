@@ -1,0 +1,81 @@
+slug: new-zealand-biometric-processing-privacy-code-2025
+aipt_id: AIPT-POL-0408
+jurisdiction: new-zealand
+title: Biometric Processing Privacy Code 2025
+short_title: New Zealand Biometric Processing Privacy Code
+title_native: null
+instrument_type: code_of_practice
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The Privacy
+  Commissioner also lists a version in force from 1 May 2026, apparently reflecting amendments for the new information
+  privacy principle 3A; that version was not reviewed.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Privacy Commissioner, New Zealand
+summary_plain: >-
+  A code of practice issued by New Zealand's Privacy Commissioner under the Privacy Act 2020 that replaces the
+  information privacy principles with tailored rules when agencies use biometric information in automated processes,
+  such as facial or voice recognition. It took effect on 3 November 2025 for new biometric processing; agencies that
+  were already processing biometrics before then had until 3 August 2026 to comply.
+scope_summary: >-
+  Agencies in New Zealand that collect and use biometric information in automated processes to verify, identify or
+  categorise people.
+who_it_applies_to: Public and private sector agencies using automated biometric processing in New Zealand.
+key_dates_summary: >-
+  2025-07-21: Code issued; 2025-11-03: in force for biometric processing starting on or after that date; 2026-08-03:
+  in force for processing that began before 3 November 2025.
+adopted_on: '2025-07-21'
+published_on: null
+in_force_on: '2025-11-03'
+applies_from: '2026-08-03'
+date_notes: >-
+  The commencement dates of 3 November 2025 (new processing) and 3 August 2026 (processing begun earlier) are from the
+  New Zealand Gazette notice. The issue date of 21 July 2025 is from the search extracts and is pending review against
+  the notice. applies_from is the end of the transition for existing processing.
+actors: [deployer, public_authority]
+ai_system_types: [biometric_system]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [biometrics]
+related_policies:
+- new-zealand-privacy-act-2020
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'New Zealand Gazette: Biometric Processing Privacy Code 2025 (2025-sl4213)'
+  publisher: New Zealand Gazette
+  url: https://gazette.govt.nz/notice/id/2025-sl4213
+  document_date: null
+  document_type: legislation
+  tier: 1
+- title: 'Office of the Privacy Commissioner: Biometric Processing Privacy Code'
+  publisher: Office of the Privacy Commissioner, New Zealand
+  url: https://www.privacy.org.nz/privacy-principles/codes-of-practice/biometric-processing-privacy-code/
+  document_date: null
+  document_type: official
+  tier: 1
+faq: []
+official_source_url: https://gazette.govt.nz/notice/id/2025-sl4213
+source_title: 'New Zealand Gazette: Biometric Processing Privacy Code 2025 (2025-sl4213)'
+source_publisher: New Zealand Gazette
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

@@ -1,0 +1,86 @@
+slug: china-personal-information-protection-law
+aipt_id: AIPT-POL-0396
+jurisdiction: china
+title: Personal Information Protection Law of the People's Republic of China
+short_title: China Personal Information Protection Law (PIPL)
+title_native: 中华人民共和国个人信息保护法
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Standing Committee of the National People's Congress
+summary_plain: >-
+  The PIPL is China's general law on the handling of personal information. It is not specific to AI, but Article 24
+  sets rules for automated decision-making: decisions must be transparent and fair, and organisations may not impose
+  unreasonable differential treatment on individuals in prices or other trading terms. Individuals can ask for an
+  explanation of automated decisions that significantly affect their rights and can refuse decisions made solely by
+  automated means.
+scope_summary: >-
+  Organisations that handle personal information of individuals in China, including when they use it for automated
+  decision-making such as personalised pushes, marketing and assessments of behaviour, interests, health or credit.
+who_it_applies_to: Personal information handlers, including those using personal data in automated decision-making.
+key_dates_summary: >-
+  2021-08-20: Adopted by the NPC Standing Committee and promulgated by Presidential Order No. 91; 2021-11-01: in force
+  (Article 74).
+what_organizations_must_do: >-
+  When using personal information for automated decisions, ensure transparency and fair, just results and avoid
+  unreasonable differential treatment in trading terms; when pushing information or marketing by automated means, offer
+  an option not based on personal characteristics or a convenient way to refuse; explain decisions with a significant
+  impact on request and respect refusals of solely automated decisions (Article 24); carry out a personal information
+  protection impact assessment in advance (Article 55).
+adopted_on: '2021-08-20'
+published_on: '2021-08-20'
+in_force_on: '2021-11-01'
+applies_from: null
+date_notes: >-
+  Adoption on 20 August 2021, promulgation by Presidential Order No. 91 on the same day and entry into force on 1
+  November 2021 (Article 74) are confirmed in the extracts of official pages. Article 73 defines automated
+  decision-making.
+actors: [deployer]
+ai_system_types: [automated_decision_system, recommender_system]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies:
+- china-provisions-on-algorithmic-recommendation-for-internet-information-services
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'National People''s Congress: Personal Information Protection Law of the People''s Republic of China'
+  publisher: National People's Congress of the People's Republic of China
+  url: http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html
+  document_date: '2021-08-20'
+  document_type: legislation
+  tier: 1
+- title: 'Gov.cn: Presidential Order No. 91'
+  publisher: State Council of the People's Republic of China
+  url: https://www.gov.cn/xinwen/2021-08/20/content_5632404.htm
+  document_date: '2021-08-20'
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html
+source_title: 'National People''s Congress: Personal Information Protection Law of the People''s Republic of China'
+source_publisher: National People's Congress of the People's Republic of China
+source_document_date: '2021-08-20'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

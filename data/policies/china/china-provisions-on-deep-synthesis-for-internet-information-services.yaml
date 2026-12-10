@@ -1,0 +1,91 @@
+slug: china-provisions-on-deep-synthesis-for-internet-information-services
+aipt_id: AIPT-POL-0395
+jurisdiction: china
+title: Provisions on the Administration of Deep Synthesis of Internet Information Services
+short_title: China deep synthesis provisions
+title_native: 互联网信息服务深度合成管理规定
+instrument_type: regulation
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it.
+is_binding: true
+ai_specific: true
+featured: false
+published: true
+issuing_body: >-
+  Cyberspace Administration of China with the Ministry of Industry and Information Technology and the Ministry of
+  Public Security
+summary_plain: >-
+  These departmental rules cover the use of deep synthesis technology, which generates or alters text, images, audio,
+  video and virtual scenes, to provide internet information services in mainland China. Service providers must verify
+  users' real identities, manage training data and any biometric information, carry out security assessments, label
+  synthetic content and stop labels being removed or altered. Services that can shape public opinion or mobilise
+  people must also complete algorithm filing.
+scope_summary: >-
+  Organisations that apply deep synthesis technology to provide internet information services within mainland China,
+  unless other laws or administrative regulations provide otherwise (Article 2).
+who_it_applies_to: Providers and technical supporters of deep synthesis services in mainland China.
+key_dates_summary: >-
+  2022-11-03: Reviewed and passed at a CAC office meeting; 2022-12-11: published as joint order No. 12; 2023-01-10: in
+  force.
+what_organizations_must_do: >-
+  Verify users' real identities (Article 9); manage training data and biometric information (Article 14); carry out
+  security assessments (Article 15); add labels to generated or edited content and not delete or tamper with them
+  (Articles 16 to 18); file algorithms where the service has public-opinion attributes or social mobilisation capacity
+  (Article 19).
+penalties_summary: >-
+  Breaches are punished under the relevant laws and administrative regulations, with heavier punishment where serious
+  consequences result (Article 22).
+adopted_on: '2022-11-03'
+published_on: '2022-12-11'
+in_force_on: '2023-01-10'
+applies_from: null
+date_notes: >-
+  The meeting date (3 November 2022) and in-force date (10 January 2023) are stated in the order as quoted in the
+  extracts. The publication date is the date of the CAC page carrying the text.
+actors: [provider]
+ai_system_types: [generative_ai]
+sectors: [media_information]
+risk_categories: [transparency_risk]
+use_cases: [generative_ai]
+related_policies:
+- china-measures-for-labeling-artificial-intelligence-generated-and-synthetic-content
+- china-interim-measures-for-the-management-of-generative-artificial-intelligence-services
+- china-provisions-on-algorithmic-recommendation-for-internet-information-services
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Cyberspace Administration of China: Provisions on the Administration of Deep Synthesis of Internet Information Services'
+  publisher: Cyberspace Administration of China
+  url: https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm
+  document_date: '2022-12-11'
+  document_type: legislation
+  tier: 1
+- title: 'Gov.cn policy library: Provisions on the Administration of Deep Synthesis of Internet Information Services'
+  publisher: State Council of the People's Republic of China
+  url: https://www.gov.cn/zhengce/zhengceku/2022-12/12/content_5731431.htm
+  document_date: null
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm
+source_title: 'Cyberspace Administration of China: Provisions on the Administration of Deep Synthesis of Internet Information Services'
+source_publisher: Cyberspace Administration of China
+source_document_date: '2022-12-11'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

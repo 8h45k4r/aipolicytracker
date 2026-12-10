@@ -1,0 +1,91 @@
+slug: kenya-artificial-intelligence-bill-2026-senate
+aipt_id: AIPT-POL-0376
+jurisdiction: kenya
+title: The Artificial Intelligence Bill, 2026 (Senate Bills No. 4 of 2026)
+short_title: Kenya Artificial Intelligence Bill 2026
+title_native: null
+instrument_type: bill
+status: proposed
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it. Senate order
+  papers list the Bill for Second Reading from July 2026, with proposed amendments on the 16 July 2026 order paper, and
+  the Senate's official report of 24 September 2026 lists it among Bills pending at Second Reading. Later progress was
+  not checked.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Senate of Kenya
+summary_plain: >-
+  A private member's Bill before the Kenyan Senate that would create an Office of the Artificial Intelligence
+  Commissioner and set up risk-based rules for AI systems. As published, it covers risk classification, duties for
+  high-risk systems, a register of those systems, regulatory sandboxes and ethical guidelines. The Senate's bill digest
+  says providers and deployers of high-risk systems would have to carry out risk and human rights impact assessments
+  before deployment, and it describes offences such as deploying an unacceptable-risk system.
+scope_summary: >-
+  Providers and deployers of AI systems in Kenya, with heavier duties for systems classed as high risk; the Bill would
+  also establish a new state office to oversee AI.
+who_it_applies_to: Providers and deployers of AI systems in Kenya (if enacted).
+key_dates_summary: >-
+  Published in Kenya Gazette Supplement No. 15 (Senate Bills No. 4) on 19 February 2026; Senate ICT Committee report
+  dated 7 August 2026; pending at Second Reading as of 24 September 2026.
+adopted_on: null
+published_on: '2026-02-19'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  Publication on 19 February 2026 is from the Gazette Supplement on Kenya Law. The 7 August 2026 committee report date
+  is from the Parliament library record. No passage or assent date exists as of the last check; the exact first
+  reading date was not established.
+actors: [provider, deployer, public_authority]
+ai_system_types: [automated_decision_system]
+sectors: [cross_sector]
+risk_categories: [prohibited, high_risk]
+use_cases: []
+related_policies: [kenya-kenya-artificial-intelligence-strategy-2025-2030]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: Kenya Gazette Supplement No. 15 (Senate Bills No. 4), The Artificial Intelligence Bill, 2026
+  publisher: National Council for Law Reporting (Kenya Law)
+  url: >-
+    https://new.kenyalaw.org/akn/ke/bill/senate/2026-02-19/the-artificial-intelligence-bill-2026/eng@2026-02-19/source.pdf
+  document_date: '2026-02-19'
+  document_type: legislation
+  tier: 1
+- title: 'Senate Bill Digest: The Artificial Intelligence Bill, No. 4 of 2026'
+  publisher: Parliament of Kenya
+  url: >-
+    https://www.parliament.go.ke/sites/default/files/2026-04/Bill%20Digest%20-%20The%20Artificial%20Intelligence%20Bill,%20No.4%20of%202026.pdf
+  document_date: null
+  document_type: official
+  tier: 1
+- title: Report on the Artificial Intelligence Bill, 2026 (Senate Bills No. 4 of 2026)
+  publisher: Parliament of Kenya
+  url: https://libraryir.parliament.go.ke/items/5cb81417-105f-4e1a-9239-6afa0bfeeef7
+  document_date: '2026-08-07'
+  document_type: official
+  tier: 1
+faq: []
+official_source_url: >-
+  https://new.kenyalaw.org/akn/ke/bill/senate/2026-02-19/the-artificial-intelligence-bill-2026/eng@2026-02-19/source.pdf
+source_title: Kenya Gazette Supplement No. 15 (Senate Bills No. 4), The Artificial Intelligence Bill, 2026
+source_publisher: National Council for Law Reporting (Kenya Law)
+source_document_date: '2026-02-19'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

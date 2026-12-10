@@ -5,6 +5,9 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Security
+- HTTP client security release: `guzzlehttp/guzzle` 7.17.5 with `guzzlehttp/psr7` 2.13.7 (GHSA-q8xj-qg45-4pvq and
+  GHSA-fhrc-5gm6-wm85, low: response header lines misread as separate headers, and proxy credentials sent to
+  tunnelled origins). The advisories failed the Security workflow.
 - Date library security release: `nesbot/carbon` 3.15.2 (CVE-2026-141398 and CVE-2026-140253, medium,
   published 10 December: formatting and interval parsing took quadratic time on long input), with
   `symfony/translation` 7.4.26 and two polyfills. The advisories failed the Security workflow on every commit.
@@ -50,6 +53,11 @@ All notable changes to this project are documented here. The format follows [Kee
   differs from the pin.
 
 ### Added
+- 51 policy records for the 20 countries whose pages search engines show most, each of which had one or two
+  instruments on record: data protection laws with automated-decision rights, AI bills, and regulator and central
+  bank AI guidance for South Africa, Kenya, Nigeria, Ghana, Egypt, Bangladesh, Pakistan, Nepal, Malaysia, China,
+  Indonesia, Thailand, the Philippines, New Zealand, Brazil, Mexico, Peru, Chile, Russia and Saudi Arabia. All are
+  pending review (method and checklist in `docs/reference/research-2026-12-10.md`).
 - 33 more AI policy records, all pending review: US defence and federal AI guidance (DoD Directive 3000.09, the
   CDAO and DIU responsible AI guides, the NAIC model bulletin, FCC 24-17, the Treasury financial services AI framework),
   California SB 1111, SB 1159 and SB 574, New York digital replica and deepfake laws, Washington, Maine, Minnesota,
@@ -271,6 +279,12 @@ All notable changes to this project are documented here. The format follows [Kee
   (debt #44).
 
 ### Changed
+- Policy page titles lead with the country, as people search: "Bangladesh National AI Policy 2026-2030",
+  not "National AI Policy 2026-2030 (Bangladesh)", which results cut before the place. Names that already carry
+  the country, regional buckets and bracketed sub-national names keep their form.
+- Country page descriptions open with the country's main AI instrument and its status (a binding AI law first,
+  then any AI-specific instrument, then a general law), instead of a bare count such as "1 instrument, none
+  binding". A withdrawn or superseded instrument is never the one named.
 - `seo:ctr-audit` counts the queries a program wrote, not a person (an identifier, a date, eight or more
   words), reports their share and lists them last. In the export of 16 November they were half the listed
   impressions and 3% of the clicks (`docs/reference/search-console-2026-11-16.md`).

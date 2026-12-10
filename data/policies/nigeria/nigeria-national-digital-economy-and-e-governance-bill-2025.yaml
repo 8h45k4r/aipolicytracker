@@ -1,0 +1,77 @@
+slug: nigeria-national-digital-economy-and-e-governance-bill-2025
+aipt_id: AIPT-POL-0380
+jurisdiction: nigeria
+title: National Digital Economy and E-Governance Bill, 2025 (SB 498)
+short_title: Nigeria Digital Economy and E-Governance Bill 2025
+title_native: null
+instrument_type: bill
+status: proposed
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it. The Senate bills
+  chart lists the Bill as SB 498 and joint Senate and House committees held a public hearing on it; no record of
+  passage or assent was found.
+is_binding: false
+ai_specific: false
+featured: false
+published: true
+issuing_body: National Assembly of the Federal Republic of Nigeria
+summary_plain: >-
+  An omnibus Bill on electronic transactions, digital government and the digital economy that includes a part on the
+  ethical governance of AI. As introduced, that part sets principles for AI developers and deployers, duties linked to
+  AI agents, risk classification, functions for a regulator, civil liability for harm caused by AI and regulatory
+  sandboxes for controlled testing. It would bind organisations only if enacted.
+scope_summary: >-
+  Government bodies and businesses taking part in Nigeria's digital economy; the AI part addresses developers and
+  deployers of AI systems.
+who_it_applies_to: Developers and deployers of AI systems and public bodies in Nigeria (if enacted).
+key_dates_summary: Before the National Assembly as SB 498; introduction and hearing dates not established.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  No introduction, reading or hearing date could be confirmed from official extracts, so all date fields are empty.
+  The text recorded is the Bill as introduced; later amendments may differ.
+actors: [provider, deployer, public_authority]
+ai_system_types: [automated_decision_system]
+sectors: [cross_sector, public_services]
+risk_categories: [unclassified]
+use_cases: [public_services]
+related_policies: [nigeria-national-artificial-intelligence-strategy]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: National Digital Economy and E-Governance Bill, 2025 (Bill text)
+  publisher: National Assembly of Nigeria
+  url: https://nass.gov.ng/documents/billdownload/11219.pdf
+  document_date: null
+  document_type: legislation
+  tier: 1
+- title: Public Hearing on National Digital Economy and e-Governance Bill 2025 Holds in Abuja
+  publisher: Federal Ministry of Communications, Innovation and Digital Economy
+  url: https://fmcide.gov.ng/public-hearing-on-national-digital-economy-and-e-governance-bill-2025-holds-in-abuja/
+  document_date: null
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: https://nass.gov.ng/documents/billdownload/11219.pdf
+source_title: National Digital Economy and E-Governance Bill, 2025 (Bill text)
+source_publisher: National Assembly of Nigeria
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

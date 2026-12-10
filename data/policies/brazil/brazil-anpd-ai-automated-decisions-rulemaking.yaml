@@ -1,0 +1,78 @@
+slug: brazil-anpd-ai-automated-decisions-rulemaking
+aipt_id: AIPT-POL-0413
+jurisdiction: brazil
+title: 'ANPD calls for input on artificial intelligence and the review of automated decisions (LGPD Article 20)'
+short_title: ANPD rulemaking on AI and LGPD Article 20
+title_native: Tomada de Subsídios sobre IA
+instrument_type: consultation
+status: under_consultation
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. Two rounds of input
+  have closed; the ANPD said a draft regulation was being prepared. No adopted rule was found at the last check.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: ANPD (Brazil's national data protection authority)
+summary_plain: >-
+  The ANPD has asked the public for input on how the LGPD applies to artificial intelligence, as a step towards
+  regulating the right to review decisions taken solely by automated processing (Article 20). The first round covered
+  data protection principles, legal bases, data subject rights and good practice and governance. The authority plans
+  to set interpretive parameters for Article 20 and guidance for those who develop, implement and use AI.
+scope_summary: >-
+  Organisations that develop, implement or use AI systems processing personal data in Brazil, and individuals subject
+  to automated decisions.
+who_it_applies_to: AI developers, deployers and users processing personal data in Brazil (once a rule is adopted).
+key_dates_summary: >-
+  First call for input opened November 2024; second round ran from 2 June 2025 to 1 August 2025.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The second round's dates (2 June to 1 August 2025) come from ANPD pages; the first round is known only to the month
+  (November 2024), so no exact date is recorded. The item sits on the ANPD's 2025-2026 regulatory agenda. Whether a later
+  round (28 November to 12 December 2025) concerned the same topic was not confirmed.
+actors: [provider, deployer]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, public_services]
+related_policies: [brazil-lei-13709-2018-lgpd, brazil-projeto-de-lei-no-2338-2023]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'ANPD abre Tomada de Subsídios sobre IA'
+  publisher: ANPD
+  url: https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-abre-tomada-de-subsidios-sobre-ia
+  document_date: null
+  document_type: consultation
+  tier: 2
+- title: 'ANPD: Agenda Regulatória'
+  publisher: ANPD
+  url: https://www.gov.br/anpd/pt-br/assuntos/regulacao/agenda-regulatoria-1
+  document_date: null
+  document_type: official
+  tier: 2
+faq: []
+official_source_url: https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-abre-tomada-de-subsidios-sobre-ia
+source_title: 'ANPD abre Tomada de Subsídios sobre IA'
+source_publisher: ANPD
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

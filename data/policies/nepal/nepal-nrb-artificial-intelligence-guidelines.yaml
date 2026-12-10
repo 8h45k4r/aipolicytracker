@@ -1,0 +1,76 @@
+slug: nepal-nrb-artificial-intelligence-guidelines
+aipt_id: AIPT-POL-0389
+jurisdiction: nepal
+title: Nepal Rastra Bank Artificial Intelligence Guidelines for licensed institutions (December 2025)
+short_title: Nepal Rastra Bank AI Guidelines
+title_native: null
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the Nepal Rastra Bank pages listed; the official text could
+  not be opened from the research environment, so every date and duty here is pending review against it. Whether the
+  guidelines are enforceable as supervisory requirements was not established, so they are recorded as guidance.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Nepal Rastra Bank
+summary_plain: >-
+  Guidelines from Nepal's central bank on how the financial institutions it licenses should adopt and use artificial
+  intelligence. They aim for responsible, transparent and ethical AI use, so that institutions can gain from AI while
+  keeping fairness, accountability and stability in the financial system. They ask institutions to mitigate operational,
+  ethical, systemic, model and cyber risks and to have adequate governance structures to manage those risks.
+scope_summary: >-
+  Institutions licensed by Nepal Rastra Bank: commercial banks (Class A), development banks (Class B), finance companies
+  (Class C), microfinance institutions (Class D), Nepal Infrastructure Bank Limited, and payment operators and providers.
+who_it_applies_to: Banks, financial institutions and payment service providers licensed by Nepal Rastra Bank.
+key_dates_summary: December 2025 - guidelines issued by Nepal Rastra Bank (day not established).
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The guidelines file is dated December 2025 on the Nepal Rastra Bank site; the exact day of issue and any compliance or
+  effective date were not established, so all date fields are null.
+actors: [deployer]
+ai_system_types: []
+sectors: [financial_services]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit]
+related_policies: [nepal-national-ai-policy]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Nepal Rastra Bank: Artificial Intelligence Guidelines'
+  publisher: Nepal Rastra Bank
+  url: https://www.nrb.org.np/contents/uploads/2025/12/AI-Guidelines.pdf
+  document_date: null
+  document_type: guidance
+  tier: 1
+- title: 'Nepal Rastra Bank: notice on the Artificial Intelligence Guidelines'
+  publisher: Nepal Rastra Bank
+  url: https://www.nrb.org.np/bfr/%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE-%E0%A4%A8%E0%A4%82-%E0%A5%A7%E0%A5%A9-%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A8-%E0%A5%AE%E0%A5%A9-artificial-intelligence-guidelines-%E0%A4%95%E0%A5%8B/
+  document_date: null
+  document_type: official
+  tier: 1
+faq: []
+official_source_url: https://www.nrb.org.np/contents/uploads/2025/12/AI-Guidelines.pdf
+source_title: 'Nepal Rastra Bank: Artificial Intelligence Guidelines'
+source_publisher: Nepal Rastra Bank
+source_document_date: null
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

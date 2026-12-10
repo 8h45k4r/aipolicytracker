@@ -1,0 +1,83 @@
+slug: philippines-npc-advisory-2024-04-ai-systems
+aipt_id: AIPT-POL-0405
+jurisdiction: philippines
+title: 'NPC Advisory No. 2024-04: Guidelines on the application of the Data Privacy Act to artificial intelligence systems processing personal data'
+short_title: Philippines NPC advisory on AI (2024-04)
+title_native: null
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The exact wording of
+  the title is pending review against the signed advisory.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: National Privacy Commission (NPC), Philippines
+summary_plain: >-
+  Guidance from the Philippines' National Privacy Commission on how the Data Privacy Act applies when personal data is
+  processed to build or run AI systems, including in training and testing. Organisations must follow the general
+  privacy principles, have a lawful basis, keep data secure and let people exercise their rights before, during and
+  after development and deployment. They must explain the nature, purpose and extent of processing and the factors the
+  AI considers, monitor for bias, keep data to what is needed, and must not overstate the role of AI to people's
+  detriment ("AI washing").
+scope_summary: >-
+  Personal information controllers and processors that process personal data in the development, training, testing
+  or deployment of AI systems.
+who_it_applies_to: Organisations developing or deploying AI systems that process personal data in the Philippines.
+key_dates_summary: '2024-12-19: Advisory dated and issued by the National Privacy Commission.'
+what_organizations_must_do: >-
+  Apply the Data Privacy Act's principles, lawful bases, security measures and data subject rights to AI systems;
+  inform people of the nature, purpose and extent of processing and be able to explain the inputs the AI considers;
+  monitor and address bias; exclude by default personal data unlikely to be needed; avoid AI washing.
+adopted_on: null
+published_on: '2024-12-19'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The advisory is dated 19 December 2024 according to the extract of the NPC PDF; the file was uploaded in February
+  2025.
+actors: [provider, deployer]
+ai_system_types: []
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: []
+related_policies:
+- philippines-data-privacy-act-of-2012
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'National Privacy Commission: NPC Advisory No. 2024-04 (guidelines on artificial intelligence)'
+  publisher: National Privacy Commission
+  url: https://privacy.gov.ph/wp-content/uploads/2025/02/Advisory-2024.12.19-Guidelines-on-Artificial-Intelligence-w-SGD.pdf
+  document_date: '2024-12-19'
+  document_type: guidance
+  tier: 2
+- title: 'National Privacy Commission: Advisories and circulars'
+  publisher: National Privacy Commission
+  url: https://privacy.gov.ph/pips-and-pics/advisories-circulars/
+  document_date: null
+  document_type: official
+  tier: 2
+faq: []
+official_source_url: https://privacy.gov.ph/wp-content/uploads/2025/02/Advisory-2024.12.19-Guidelines-on-Artificial-Intelligence-w-SGD.pdf
+source_title: 'National Privacy Commission: NPC Advisory No. 2024-04 (guidelines on artificial intelligence)'
+source_publisher: National Privacy Commission
+source_document_date: '2024-12-19'
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

@@ -1,0 +1,85 @@
+slug: thailand-pdpc-notification-personal-data-protection-ai-be-2569
+aipt_id: AIPT-POL-0402
+jurisdiction: thailand
+title: >-
+  Personal Data Protection Committee Notification on Personal Data Protection Guidelines for the Development and Use
+  of Artificial Intelligence B.E. 2569 (2026)
+short_title: Thailand PDPC AI data protection guidelines (2026)
+title_native: >-
+  ประกาศคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล เรื่อง แนวทางการดำเนินการด้านการคุ้มครองข้อมูลส่วนบุคคลเกี่ยวกับการพัฒนาและการใช้งานเทคโนโลยีปัญญาประดิษฐ์
+  (Artificial Intelligence) พ.ศ. ๒๕๖๙
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The PDPC and the
+  digital economy ministry list the notification among secondary legislation under the PDPA, but it sets out
+  guidelines; whether any part is binding, its Royal Gazette publication and its effective date were not established.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Personal Data Protection Committee (PDPC), Thailand
+summary_plain: >-
+  A notification of Thailand's Personal Data Protection Committee giving guidelines on protecting personal data when
+  AI is developed and used, covering both analytic and generative AI. It addresses how personal data enters AI
+  processes, from prompts and conversion into embeddings to reuse for model training, and the privacy challenges this
+  creates. A draft was put to public consultation in February 2026.
+scope_summary: >-
+  Data controllers and processors under the Personal Data Protection Act that develop or use AI systems processing
+  personal data.
+who_it_applies_to: Organisations developing or using AI with personal data in Thailand.
+key_dates_summary: >-
+  2026-02-19: Online public hearing on the draft guidelines; final notification listed by the PDPC in 2026 (date not
+  confirmed).
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The online hearing on the draft on 19 February 2026 is from the PDPC consultation page. The PDPC law listing shows
+  7 October 2026 next to the notification, but it is not clear whether that is the signing, gazette or posting date, so
+  no date is recorded.
+actors: [provider, deployer]
+ai_system_types: [generative_ai]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [generative_ai]
+related_policies:
+- thailand-personal-data-protection-act-be-2562
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'PDPC: Laws (listing of PDPC notifications)'
+  publisher: Office of the Personal Data Protection Committee, Thailand
+  url: https://www.pdpc.or.th/category/pdpc-law/
+  document_date: null
+  document_type: official
+  tier: 2
+- title: 'PDPC: Public comment on the draft personal data protection guidelines on AI technology'
+  publisher: Office of the Personal Data Protection Committee, Thailand
+  url: https://www.pdpc.or.th/22291/
+  document_date: null
+  document_type: consultation
+  tier: 2
+faq: []
+official_source_url: https://www.pdpc.or.th/category/pdpc-law/
+source_title: 'PDPC: Laws (listing of PDPC notifications)'
+source_publisher: Office of the Personal Data Protection Committee, Thailand
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: low
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

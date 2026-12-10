@@ -1,0 +1,97 @@
+slug: malaysia-personal-data-protection-amendment-act-2024
+aipt_id: AIPT-POL-0390
+jurisdiction: malaysia
+title: 'Malaysia Personal Data Protection (Amendment) Act 2024 (Act A1727)'
+short_title: Malaysia Personal Data Protection (Amendment) Act 2024
+title_native: null
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official Attorney General's Chambers and Personal Data
+  Protection Department pages; the official text could not be opened from the research environment, so every date and
+  duty here is pending review against it. The Act amends the Personal Data Protection Act 2010 (Act 709) and was
+  brought into force in three phases by ministerial notice.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Parliament of Malaysia
+summary_plain: >-
+  Amends Malaysia's Personal Data Protection Act 2010. It adds biometric data to sensitive personal data, so its
+  processing needs explicit consent, extends the security principle to data processors as well as data controllers,
+  and requires controllers and processors to appoint data protection officers. Controllers must notify the
+  Commissioner of personal data breaches as soon as practicable and tell affected individuals where significant harm
+  is likely, and individuals gain a right to data portability. These duties apply to organisations whose AI systems
+  process personal data, including biometric data.
+scope_summary: >-
+  Data controllers and data processors that process personal data in respect of commercial transactions under the
+  Personal Data Protection Act 2010, including processing of biometric data.
+who_it_applies_to: Data controllers and data processors covered by the Personal Data Protection Act 2010.
+key_dates_summary: >-
+  2024-10-09: Royal Assent; 2025-01-01: sections 7, 11, 13 and 14 in force; 2025-04-01: sections 2, 3, 4, 5, 8, 10 and
+  12 in force; 2025-06-01: sections 6 and 9 in force.
+penalties_summary: >-
+  The general penalty in section 5 of Act 709 rises to a fine of up to RM1 million, up to three years' imprisonment, or
+  both; failing to notify the Commissioner of a breach carries a fine of up to RM250,000, up to two years'
+  imprisonment, or both.
+what_organizations_must_do: >-
+  Obtain explicit consent before processing biometric data; appoint one or more data protection officers and notify the
+  Commissioner; notify the Commissioner of personal data breaches and, where significant harm is likely, the affected
+  individuals; and meet data portability requests where technically feasible.
+adopted_on: '2024-10-09'
+published_on: null
+in_force_on: '2025-01-01'
+applies_from: '2025-06-01'
+date_notes: >-
+  Royal Assent (9 October 2024) and the three commencement phases come from the official extracts. in_force_on is the
+  first phase and applies_from the last. The gazette publication date was not established (extracts conflict), so
+  published_on is null. One extract of the Act 709 reprint groups the officer and breach provisions under 1 April 2025;
+  the section-by-section dates are pending review against the gazette notice.
+actors: [deployer, provider]
+ai_system_types: [biometric_system]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [biometrics]
+related_policies: [malaysia-artificial-intelligence]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Malaysia Federal Legislation: Act A1727, Personal Data Protection (Amendment) Act 2024'
+  publisher: Attorney General's Chambers of Malaysia
+  url: https://lom.agc.gov.my/act-detail.php?language=BI&type=amendment&act=A1727
+  document_date: '2024-10-09'
+  document_type: legislation
+  tier: 1
+- title: Personal Data Protection (Amendment) Act 2024 (Act A1727), text
+  publisher: Personal Data Protection Department, Malaysia
+  url: https://www.pdp.gov.my/ppdpv1/wp-content/uploads/2024/11/Act-A1727.pdf
+  document_date: null
+  document_type: legislation
+  tier: 1
+- title: 'Personal Data Protection Department: Determination of effective commencement date'
+  publisher: Personal Data Protection Department, Malaysia
+  url: https://www.pdp.gov.my/ppdpv1/en/akta/determination-of-effective-commencement-date/
+  document_date: null
+  document_type: official
+  tier: 1
+faq: []
+official_source_url: https://lom.agc.gov.my/act-detail.php?language=BI&type=amendment&act=A1727
+source_title: 'Malaysia Federal Legislation: Act A1727, Personal Data Protection (Amendment) Act 2024'
+source_publisher: Attorney General's Chambers of Malaysia
+source_document_date: '2024-10-09'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

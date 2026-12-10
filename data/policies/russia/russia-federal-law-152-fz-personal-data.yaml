@@ -1,0 +1,86 @@
+slug: russia-federal-law-152-fz-personal-data
+aipt_id: AIPT-POL-0418
+jurisdiction: russia
+title: 'Russian Federal Law No. 152-FZ of 27 July 2006 on Personal Data'
+short_title: Russia personal data law (152-FZ)
+title_native: Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных»
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The law has been
+  amended many times; Article 16 is described as currently published.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Federal Assembly of the Russian Federation; supervised by Roskomnadzor
+summary_plain: >-
+  Russia's personal data law governs how operators process personal data. Article 16 bars decisions based solely on
+  automated processing that produce legal consequences for a person or otherwise affect their rights, unless the person
+  has given written consent or a federal law provides for it with safeguards. Operators must explain how such a decision
+  is made and its possible consequences, let the person object, and answer an objection within thirty days.
+scope_summary: >-
+  Operators, public and private, that process personal data in Russia, including those that take automated decisions
+  about individuals.
+who_it_applies_to: Personal data operators in Russia, including deployers of automated decision systems.
+key_dates_summary: Law dated 27 July 2006; in force with later amendments.
+what_organizations_must_do: >-
+  Operators may take solely automated decisions with legal or similar effects only with written consent or where a
+  federal law allows it; they must explain the procedure and consequences, accept objections and reply within
+  thirty days.
+adopted_on: '2006-07-27'
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The date 27 July 2006 is the date the law bears in its official title on the President's legal portal. Publication
+  and entry-into-force dates were not seen in the extracts and are left empty for a reviewer.
+actors: [deployer]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr]
+related_policies: [russia-national-ai-strategy-2030]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'President of Russia: Federal Law of 27.07.2006 No. 152-FZ'
+  publisher: President of the Russian Federation
+  url: http://www.kremlin.ru/acts/bank/24154
+  document_date: '2006-07-27'
+  document_type: legislation
+  tier: 1
+- title: 'Government of Russia: Federal Law of 27.07.2006 No. 152-FZ'
+  publisher: Government of the Russian Federation
+  url: http://government.ru/docs/all/98196/
+  document_date: '2006-07-27'
+  document_type: legislation
+  tier: 1
+- title: 'Roskomnadzor: Federal Law of 27.07.2006 No. 152-FZ on Personal Data'
+  publisher: Roskomnadzor
+  url: https://72.rkn.gov.ru/p21978/p25026/p25030/
+  document_date: null
+  document_type: guidance
+  tier: 2
+faq: []
+official_source_url: http://www.kremlin.ru/acts/bank/24154
+source_title: 'President of Russia: Federal Law of 27.07.2006 No. 152-FZ'
+source_publisher: President of the Russian Federation
+source_document_date: '2006-07-27'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

@@ -65,6 +65,9 @@ class TitlesAndAddressesTest extends TestCase
         foreach (Jurisdiction::published()->get() as $j) {
             $this->assertDoesNotMatchRegularExpression('/\b(19|20)\d{2}\b/', PageTitle::jurisdiction($j), $j->slug);
         }
+        // The country leads, as it is searched, unless the name already carries it.
+        $bd = PolicyInstrument::with('jurisdiction')->where('slug', 'bangladesh-national-artificial-intelligence-policy-2026-2030')->firstOrFail();
+        $this->assertStringStartsWith('Bangladesh National', PageTitle::policy($bd));
         // The country is the last thing a policy title gives up.
         foreach (PolicyInstrument::published()->with('jurisdiction')->get() as $p) {
             $place = $p->jurisdiction?->short_name ?: $p->jurisdiction?->name;

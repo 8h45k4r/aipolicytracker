@@ -1,0 +1,92 @@
+slug: south-africa-popia-protection-of-personal-information-act
+aipt_id: AIPT-POL-0374
+jurisdiction: south-africa
+title: Protection of Personal Information Act 4 of 2013 (POPIA)
+short_title: South Africa POPIA (automated decisions, section 71)
+title_native: null
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not
+  be opened from the research environment, so every date and duty here is pending review against it. Section 71 is
+  among the sections that commenced on 1 July 2020 (sections 2 to 38, 55 to 109, 111 and 114(1) to (3)).
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Parliament of the Republic of South Africa
+summary_plain: >-
+  POPIA is South Africa's general data protection law. It sets conditions for the lawful processing of personal
+  information and is overseen by the Information Regulator. Section 71 restricts decisions with legal or substantial
+  effects that rest solely on automated processing intended to profile a person, such as their work performance,
+  creditworthiness, health or conduct. Where such a decision is allowed, the responsible party must let the person make
+  representations and give enough information about the underlying logic of the processing.
+scope_summary: >-
+  Responsible parties and operators processing personal information in South Africa, including organisations that use
+  automated or AI-based systems to profile people or take decisions about them.
+who_it_applies_to: Public and private bodies that process personal information in South Africa.
+key_dates_summary: >-
+  Assented 19 November 2013; published in Government Gazette 37067 on 26 November 2013; main provisions, including
+  section 71, in force from 1 July 2020.
+what_organizations_must_do: >-
+  Avoid decisions with legal or substantial effects based solely on automated profiling unless an exception in
+  section 71(2) applies; where one does, give the person a chance to make representations and explain the
+  underlying logic of the processing (section 71(3)).
+adopted_on: '2013-11-19'
+published_on: '2013-11-26'
+in_force_on: '2020-07-01'
+applies_from: null
+date_notes: >-
+  Assent (19 November 2013) and gazetting (Gazette 37067, Notice 912, 26 November 2013) appear in extracts of the
+  gazetted Act. Commencement of section 71 on 1 July 2020 is from Proclamation R21 in Gazette 43461 (22 June 2020) as
+  cited by the Information Regulator and the National Treasury's consolidated copy. Sections 110 and 114(4) commenced
+  later (30 June 2021 per the Regulator's Acts page; one Regulator annual report says 1 July 2021). The exceptions in
+  section 71(2) were not visible in the extracts.
+actors: [deployer, public_authority]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr]
+related_policies: [south-africa-draft-south-africa-national-artificial-intelligence]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: Protection of Personal Information Act 4 of 2013 (Government Gazette 37067)
+  publisher: South African Government
+  url: https://www.gov.za/documents/protection-personal-information-act
+  document_date: '2013-11-26'
+  document_type: legislation
+  tier: 1
+- title: Protection of Personal Information Act 4 of 2013 (Department of Justice copy)
+  publisher: Department of Justice and Constitutional Development
+  url: https://www.justice.gov.za/legislation/acts/2013-004.pdf
+  document_date: null
+  document_type: legislation
+  tier: 1
+- title: 'Information Regulator: Acts'
+  publisher: Information Regulator (South Africa)
+  url: https://inforegulator.org.za/acts/
+  document_date: null
+  document_type: official
+  tier: 1
+faq: []
+official_source_url: https://www.gov.za/documents/protection-personal-information-act
+source_title: Protection of Personal Information Act 4 of 2013 (Government Gazette 37067)
+source_publisher: South African Government
+source_document_date: '2013-11-26'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the
+  official pages listed; the official text could not be opened from the research environment, so every date and duty
+  here is pending review against it.

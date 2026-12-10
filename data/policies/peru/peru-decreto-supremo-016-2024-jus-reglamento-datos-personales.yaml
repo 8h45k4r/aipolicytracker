@@ -1,0 +1,89 @@
+slug: peru-decreto-supremo-016-2024-jus-reglamento-datos-personales
+aipt_id: AIPT-POL-0416
+jurisdiction: peru
+title: 'Peru Supreme Decree No. 016-2024-JUS: Regulation of the Personal Data Protection Law'
+short_title: Peru data protection regulation (DS 016-2024-JUS)
+title_native: Decreto Supremo N.° 016-2024-JUS, Reglamento de la Ley N.° 29733, Ley de Protección de Datos Personales
+instrument_type: regulation
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. It replaced the
+  earlier regulation, Supreme Decree No. 003-2013-JUS.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Executive Branch of Peru (Ministry of Justice and Human Rights)
+summary_plain: >-
+  This regulation implements Peru's Personal Data Protection Law and replaces the 2013 regulation. It defines profiling
+  as automated processing that evaluates aspects of a person, and Article 87 extends the right not to be subject to
+  solely automated decisions without human intervention. Where data is processed as part of a decision-making process
+  without the person's involvement, the controller must tell them as soon as possible. It also brings in a data
+  protection officer requirement phased in by company size, and data portability.
+scope_summary: >-
+  Public and private organisations that process personal data in Peru, including those using profiling or automated
+  decision-making.
+who_it_applies_to: Controllers and processors of personal data in Peru.
+key_dates_summary: >-
+  Published in El Peruano on 30 November 2024; in force 120 calendar days after publication (end of March 2025);
+  portability six months after entry into force; data protection officer phased in over one to four years.
+what_organizations_must_do: >-
+  Organisations must inform people promptly when their data feeds a decision-making process without their involvement,
+  respect the limits on solely automated decisions, and appoint a data protection officer on the phased timetable.
+adopted_on: null
+published_on: '2024-11-30'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  Publication on 30 November 2024 and the 120-calendar-day rule are confirmed. The in-force date is left empty because
+  official pages disagree (the Ministry of Justice and the ANPD say 31 March 2025; one El Peruano item says 30 March
+  2025); a reviewer should settle it against the decree.
+actors: [deployer]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr, customer_service]
+related_policies: [peru-ley-29733-proteccion-de-datos-personales, peru-decreto-supremo-n-115-2025-pcm]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Decreto Supremo N.° 016-2024-JUS (El Peruano publication, Congress library copy)'
+  publisher: Congreso de la República del Perú
+  url: https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/ds_016-2024-jus.pdf
+  document_date: '2024-11-30'
+  document_type: legislation
+  tier: 1
+- title: 'Ministerio de Justicia y Derechos Humanos: Ejecutivo aprueba nuevo reglamento de la ley de Protección de Datos Personales'
+  publisher: Ministerio de Justicia y Derechos Humanos
+  url: https://www.gob.pe/institucion/minjus/noticias/1067368-ejecutivo-aprueba-nuevo-reglamento-de-la-ley-de-proteccion-de-datos-personales
+  document_date: null
+  document_type: press_release
+  tier: 2
+- title: 'Autoridad Nacional de Protección de Datos Personales: Nuevo Reglamento de Protección de Datos Personales'
+  publisher: Autoridad Nacional de Protección de Datos Personales
+  url: https://www.gob.pe/institucion/anpd/campa%C3%B1as/128319-nuevo-reglamento-de-proteccion-de-datos-personales
+  document_date: null
+  document_type: guidance
+  tier: 2
+faq: []
+official_source_url: https://www3.congreso.gob.pe/Docs/DGP/DIDP/files/ds_016-2024-jus.pdf
+source_title: 'Decreto Supremo N.° 016-2024-JUS (El Peruano publication, Congress library copy)'
+source_publisher: Congreso de la República del Perú
+source_document_date: '2024-11-30'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

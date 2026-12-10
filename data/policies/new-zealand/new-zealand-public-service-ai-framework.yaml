@@ -1,0 +1,79 @@
+slug: new-zealand-public-service-ai-framework
+aipt_id: AIPT-POL-0410
+jurisdiction: new-zealand
+title: Public Service AI Framework
+short_title: New Zealand Public Service AI Framework
+title_native: null
+instrument_type: framework
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The framework states
+  that it is not binding; agencies are encouraged to align with it.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Government Chief Digital Officer (Department of Internal Affairs), New Zealand
+summary_plain: >-
+  A framework from New Zealand's Government Chief Digital Officer for responsible use of AI across the public service.
+  It sets a vision of adopting AI responsibly to modernise public services, five principles drawn from the OECD AI
+  principles (inclusive and sustainable development, human-centred values, transparency and explainability, safety and
+  security, and accountability), and a work programme on governance, guardrails, capability, innovation, social licence
+  and global voice. It was published with responsible AI guidance for the public service on generative AI.
+scope_summary: >-
+  New Zealand public service agencies adopting or using AI, which are encouraged but not required to align with it.
+who_it_applies_to: New Zealand public service agencies.
+key_dates_summary: '2025-01-30: Framework launched (Department of Internal Affairs release).'
+adopted_on: null
+published_on: '2025-01-30'
+in_force_on: null
+applies_from: null
+date_notes: >-
+  The Department of Internal Affairs release dates the launch to 30 January 2025, while a Government Chief Digital
+  Officer page says the framework and the generative AI guidance were published in February 2025; both are pending
+  review.
+actors: [public_authority]
+ai_system_types: [generative_ai]
+sectors: [public_services]
+risk_categories: [unclassified]
+use_cases: [public_services]
+related_policies:
+- new-zealand-ai-strategy-2025
+- new-zealand-algorithm-charter
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'digital.govt.nz: Public Service AI Framework'
+  publisher: Government Chief Digital Officer, New Zealand
+  url: https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-artificial-intelligence-framework
+  document_date: null
+  document_type: guidance
+  tier: 2
+- title: 'Department of Internal Affairs: Public Service AI Framework'
+  publisher: Department of Internal Affairs, New Zealand
+  url: https://www.dia.govt.nz/press.nsf/d77da9b523f12931cc256ac5000d19b6/dd22bbdc433e7471cc258c210072b2d1!OpenDocument
+  document_date: '2025-01-30'
+  document_type: press_release
+  tier: 2
+faq: []
+official_source_url: https://www.digital.govt.nz/standards-and-guidance/technology-and-architecture/artificial-intelligence/public-service-artificial-intelligence-framework
+source_title: 'digital.govt.nz: Public Service AI Framework'
+source_publisher: Government Chief Digital Officer, New Zealand
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

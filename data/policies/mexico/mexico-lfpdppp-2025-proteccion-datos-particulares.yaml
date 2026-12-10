@@ -1,0 +1,85 @@
+slug: mexico-lfpdppp-2025-proteccion-datos-particulares
+aipt_id: AIPT-POL-0414
+jurisdiction: mexico
+title: 'Mexico Federal Law on the Protection of Personal Data Held by Private Parties (2025)'
+short_title: Mexico LFPDPPP (2025)
+title_native: Ley Federal de Protección de Datos Personales en Posesión de los Particulares
+instrument_type: act
+status: in_force
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. The 2025 law replaced
+  the 2010 law of the same name and was last amended by a decree published on 14 November 2025.
+is_binding: true
+ai_specific: false
+featured: false
+published: true
+issuing_body: Congress of the Union (Congreso de la Unión), Mexico
+summary_plain: >-
+  Mexico's 2025 private-sector data protection law sets the rules for companies and individuals that process personal
+  data. Under Article 26, section II, a person may object to processing that is automated, evaluates personal aspects
+  without human intervention and produces unwanted legal effects or significantly affects their interests, rights or
+  freedoms. The objection does not apply where the processing is needed to meet a legal obligation of the controller.
+  Functions of the former data protection institute (INAI) were transferred to the Secretariat of Anti-Corruption and
+  Good Governance.
+scope_summary: >-
+  Private parties, individuals and companies, that process personal data in Mexico, including those that evaluate
+  people through automated processing.
+who_it_applies_to: Private-sector controllers and processors of personal data in Mexico.
+key_dates_summary: >-
+  Published in the Official Gazette (DOF) on 20 March 2025; in force from 21 March 2025; amended by decree published
+  on 14 November 2025.
+what_organizations_must_do: >-
+  Organisations that evaluate people through automated processing without human intervention must honour objections
+  where that processing has unwanted legal or significant effects, unless it is required by a legal obligation.
+adopted_on: null
+published_on: '2025-03-20'
+in_force_on: '2025-03-21'
+applies_from: null
+date_notes: >-
+  Publication on 20 March 2025 (evening edition of the DOF) is confirmed by the Chamber of Deputies text. The start date
+  of 21 March 2025 comes from a legislative document on the federal legislative information system; a reviewer should
+  confirm it against the first transitional article. The amendment of 14 November 2025 (alignment with the National Code
+  of Civil and Family Procedure) changed Article 4.
+actors: [deployer]
+ai_system_types: [automated_decision_system, predictive_scoring]
+sectors: [cross_sector]
+risk_categories: [unclassified]
+use_cases: [finance_and_credit, hiring_and_hr]
+related_policies: []
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'Cámara de Diputados: Ley Federal de Protección de Datos Personales en Posesión de los Particulares (current text)'
+  publisher: Cámara de Diputados del H. Congreso de la Unión
+  url: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+  document_date: '2025-11-14'
+  document_type: legislation
+  tier: 1
+- title: 'Cámara de Diputados: LFPDPPP reform history'
+  publisher: Cámara de Diputados del H. Congreso de la Unión
+  url: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpdppp.htm
+  document_date: null
+  document_type: legislation
+  tier: 1
+faq: []
+official_source_url: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
+source_title: 'Cámara de Diputados: Ley Federal de Protección de Datos Personales en Posesión de los Particulares (current text)'
+source_publisher: Cámara de Diputados del H. Congreso de la Unión
+source_document_date: '2025-11-14'
+source_tier: 1
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

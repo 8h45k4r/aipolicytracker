@@ -1,0 +1,81 @@
+slug: saudi-arabia-generative-ai-guidelines-for-government
+aipt_id: AIPT-POL-0422
+jurisdiction: saudi-arabia
+title: 'SDAIA Generative Artificial Intelligence Guidelines for Government'
+short_title: Saudi generative AI guidelines for government
+title_native: null
+instrument_type: guidance
+status: guidance
+status_note: >-
+  Recorded on 10 December 2026 from search-engine extracts of the official pages listed; the official text could not be
+  opened from the research environment, so every date and duty here is pending review against it. SDAIA publishes a
+  companion version of the guidelines for the public.
+is_binding: false
+ai_specific: true
+featured: false
+published: true
+issuing_body: Saudi Data and AI Authority (SDAIA)
+summary_plain: >-
+  SDAIA's guidelines tell government employees how to use generative AI tools with government data. Staff should not
+  enter data classified as restricted or higher, should limit generative AI use to data classified as public, should
+  have outputs reviewed by a person, and should not use generative AI for critical decisions affecting individuals.
+  A separate version gives guidance to the public.
+scope_summary: >-
+  Saudi government entities and their employees using generative AI tools, and the government data they process in
+  those tools.
+who_it_applies_to: Government entities and employees in Saudi Arabia.
+key_dates_summary: >-
+  First issued January 2024 according to SDAIA; the current English edition is labelled 2025.
+what_organizations_must_do: >-
+  Government entities should keep restricted data out of generative AI tools, review outputs by a person and avoid
+  using generative AI for critical decisions about individuals.
+adopted_on: null
+published_on: null
+in_force_on: null
+applies_from: null
+date_notes: >-
+  SDAIA's own research report says it issued generative AI guidance for government and the public in January 2024
+  (month only, so no date is recorded). The government document is labelled Version 1 and its cover carries 2025;
+  whether that is a later edition was not confirmed.
+actors: [public_authority, user]
+ai_system_types: [generative_ai]
+sectors: [public_services]
+risk_categories: [unclassified]
+use_cases: [generative_ai, public_services]
+related_policies: [saudi-arabia-ai-ethics-principles, saudi-arabia-personal-data-protection-law]
+related_frameworks: []
+versions: []
+sections: []
+obligations: []
+applicability_rules: []
+deadlines: []
+enforcement_events: []
+procurement_rules: []
+sources:
+- title: 'SDAIA: Generative Artificial Intelligence for Government Guidelines'
+  publisher: Saudi Data and AI Authority (SDAIA)
+  url: https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf
+  document_date: null
+  document_type: guidance
+  tier: 2
+- title: 'SDAIA: Generative Artificial Intelligence for Public Guidelines'
+  publisher: Saudi Data and AI Authority (SDAIA)
+  url: https://sdaia.gov.sa/en/SDAIA/about/Files/GenerativeAIPublicEN.pdf
+  document_date: null
+  document_type: guidance
+  tier: 2
+faq: []
+official_source_url: https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf
+source_title: 'SDAIA: Generative Artificial Intelligence for Government Guidelines'
+source_publisher: Saudi Data and AI Authority (SDAIA)
+source_document_date: null
+source_tier: 2
+last_checked_at: '2026-12-10'
+review_status: pending_review
+reviewed_by: null
+confidence_level: medium
+content_version: 1
+change_summary: >-
+  Added in the December 2026 country-depth round. Recorded on 10 December 2026 from search-engine extracts of the official
+  pages listed; the official text could not be opened from the research environment, so every date and duty here is
+  pending review against it.

@@ -55,14 +55,19 @@ final class MetaDescription
             InstrumentType::Rules => 'Secondary legislation',
             default => Str::ucfirst(mb_strtolower($policy->typeEnum()->label())),
         };
-        $issued = $dutyText === null && $nextText === null && $issuer !== '' && mb_stripos($name, $issuer) === false
-            ? ' '.$kind.' issued by '.$issuer.'.' : null;
+        // A long issuer ("ICT Division, Ministry of Posts, Telecommunications and …") falls back
+        // to its first part, the unit that issued it, rather than losing the sentence altogether.
+        $issuers = $issuer === '' ? [] : array_values(array_unique(array_filter([$issuer, trim((string) strtok($issuer, ',;('))])));
+        $issued = $dutyText === null && $nextText === null && $issuers !== [] && mb_stripos($name, $issuer) === false
+            ? array_map(fn ($i) => ' '.$kind.' issued by '.$i.'.', $issuers) : [];
         $forms = [];
-        foreach ($named as $n) {
-            if ($issued !== null) {
-                $forms[] = $n.': '.$status.'.'.$issued.' '.self::SOURCES;
-                $forms[] = $n.': '.$status.'.'.$issued;
+        foreach ($issued as $clause) {
+            foreach ($named as $n) {
+                $forms[] = $n.': '.$status.'.'.$clause.' '.self::SOURCES;
+                $forms[] = $n.': '.$status.'.'.$clause;
             }
+        }
+        foreach ($named as $n) {
             foreach ([[$dutyText, $nextText], [$dutyText, null], [null, $nextText], [null, null]] as [$d, $x]) {
                 $facts = implode(', ', array_filter([$d, $x]));
                 $sentence = $n.': '.$status.($facts !== '' ? '; '.$facts : '').'.';
@@ -83,6 +88,27 @@ final class MetaDescription
         $counts = $n > 0
             ? $n.' '.Str::plural('instrument', $n).', '.($binding > 0 ? $binding.' binding' : 'none binding').'.'
             : 'no instruments recorded yet.';
+
+        // "1 instrument, none binding" read as an empty page and was skipped in results. The
+        // description now opens with the instrument that matters most there and its status.
+        $lead = self::leadInstrument($policies);
+        if ($lead) {
+            $leadText = PageTitle::clean($lead->short_title ?: $lead->title).' ('.self::policyStatus($lead).')';
+            $short = PageTitle::compact(PageTitle::clean($lead->short_title ?: $lead->title)).' ('.self::policyStatus($lead).')';
+            $forms = [
+                $head.$leadText.'. '.$counts.' Status, regulators and deadlines, with official sources.',
+                $head.$leadText.'. '.$counts.' Status and deadlines, with official sources.',
+                $head.$leadText.'. '.$counts,
+                $head.$short.'. '.$counts,
+                $head.$leadText.'.',
+                $head.$short.'.',
+            ];
+            foreach ($forms as $form) {
+                if (mb_strlen(PageTitle::clean($form)) <= PageTitle::MAX_DESCRIPTION) {
+                    return PageTitle::clean($form);
+                }
+            }
+        }
 
         return self::first([
             $head.$counts.' Status, regulators and deadlines, with official sources.',
@@ -172,6 +198,30 @@ final class MetaDescription
         }
 
         return PageTitle::description((string) end($forms));
+    }
+
+    /**
+     * The instrument a reader of a country page most needs first: a binding AI law, then any
+     * AI-specific instrument, then a general law that also applies to AI; within each, in force
+     * before adopted before proposed, then the most recent.
+     */
+    private static function leadInstrument(Collection $policies): ?PolicyInstrument
+    {
+        $rank = ['in_force' => 0, 'partially_applicable' => 1, 'adopted' => 2, 'under_consultation' => 3, 'proposed' => 4, 'guidance' => 5, 'voluntary_standard' => 6];
+
+        return $policies
+            ->filter(fn ($p) => $p instanceof PolicyInstrument && ! in_array($p->status, ['superseded', 'repealed', 'archived'], true))
+            ->sortBy([
+                fn ($a, $b) => self::leadTier($a) <=> self::leadTier($b),
+                fn ($a, $b) => ($rank[$a->status] ?? 9) <=> ($rank[$b->status] ?? 9),
+                fn ($a, $b) => ($b->adopted_on ?? $b->published_on)?->timestamp <=> ($a->adopted_on ?? $a->published_on)?->timestamp,
+            ])
+            ->first();
+    }
+
+    private static function leadTier(PolicyInstrument $p): int
+    {
+        return $p->ai_specific ? ($p->is_binding ? 0 : 1) : 2;
     }
 
     /** "in force since 1 Aug 2024", "adopted on 21 May 2024", "proposed". */

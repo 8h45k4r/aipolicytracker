@@ -6,6 +6,7 @@ use App\Models\ChangeEvent;
 use App\Models\Jurisdiction;
 use App\Models\PolicyInstrument;
 use App\Services\Records\AnswerBox;
+use App\Support\MetaDescription;
 use App\Support\PageTitle;
 use App\Support\Seo;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -138,6 +139,25 @@ class HomeAndRecordPresentationTest extends TestCase
         $this->assertStringStartsWith('Japan AI regulation: ', html_entity_decode($m[1], ENT_QUOTES));
     }
 
+    public function test_a_country_description_opens_with_its_main_ai_instrument(): void
+    {
+        $eu = Jurisdiction::where('slug', 'eu')->firstOrFail();
+        $d = MetaDescription::jurisdiction($eu, $eu->policyInstruments()->published()->get());
+        $this->assertStringStartsWith('European Union AI regulation: EU AI Act (', $d);
+        $this->assertLessThanOrEqual(PageTitle::MAX_DESCRIPTION, mb_strlen($d));
+
+        // A withdrawn draft is never presented as the country's main instrument.
+        foreach (Jurisdiction::published()->get() as $j) {
+            $policies = $j->policyInstruments()->published()->get();
+            $d = MetaDescription::jurisdiction($j, $policies);
+            foreach ($policies->whereIn('status', ['archived', 'superseded', 'repealed']) as $old) {
+                $this->assertStringNotContainsString(': '.PageTitle::clean($old->short_title ?: $old->title).' (', $d, $j->slug);
+            }
+            $this->assertLessThanOrEqual(PageTitle::MAX_DESCRIPTION, mb_strlen($d), $j->slug);
+            $this->assertMatchesRegularExpression('/[.!?]$/u', $d, $j->slug);
+        }
+    }
+
     public function test_a_record_with_no_duties_or_deadlines_still_says_what_it_is_and_who_issued_it(): void
     {
         $policy = PolicyInstrument::published()->whereNotNull('issuing_body')->whereDoesntHave('obligations')
@@ -151,6 +171,10 @@ class HomeAndRecordPresentationTest extends TestCase
         $this->assertGreaterThanOrEqual(70, mb_strlen($d));
         $this->assertLessThanOrEqual(PageTitle::MAX_DESCRIPTION, mb_strlen($d));
         $this->assertMatchesRegularExpression('/[.!?]$/u', $d);
+
+        // An issuer too long for the budget falls back to its first part instead of being dropped.
+        $bd = PolicyInstrument::where('slug', 'bangladesh-national-artificial-intelligence-policy-2026-2030')->firstOrFail();
+        $this->assertStringContainsString(' issued by ICT Division.', MetaDescription::policy($bd));
     }
 
     public function test_a_regional_hub_opens_with_an_in_brief_answer_of_forty_to_sixty_words(): void
