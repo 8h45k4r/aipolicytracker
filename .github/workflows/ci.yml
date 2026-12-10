@@ -13,10 +13,12 @@ jobs:
     name: PHP lint & tests
     runs-on: ubuntu-latest
     # The SQLite run grew with the suite (731 tests by October 2026, 20 to 30
-    # minutes on a laptop). Without a cap a stuck job runs to GitHub's 6-hour
-    # default, and GitHub serves no log for a job that is still in progress, so
-    # the failure is invisible for as long as it lasts.
-    timeout-minutes: 45
+    # minutes on a laptop; 1,078 by December 2026, when "Run tests" took 44
+    # minutes in CI and the seo:audit step after it was cut off at a 45-minute
+    # cap). Without a cap a stuck job runs to GitHub's 6-hour default, and GitHub
+    # serves no log for a job that is still in progress, so the failure is
+    # invisible for as long as it lasts.
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Set up PHP
