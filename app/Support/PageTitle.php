@@ -212,7 +212,8 @@ final class PageTitle
     // -------------------------------------------------------------- entities
 
     /**
-     * "<Short title> (<Jurisdiction>, <Year>): Status, Duties & Dates".
+     * "<Jurisdiction> <Short title> (<Year>): Status, Duties & Dates", or, for a bucket or a
+     * bracketed sub-national name, "<Short title> (<Jurisdiction>, <Year>): Status, Duties & Dates".
      *
      * Shorter forms are tried in order, and the jurisdiction is the last thing
      * to go: "National Artificial Intelligence Policy 2026-2030" names nothing a
@@ -232,6 +233,23 @@ final class PageTitle
         }
         $place = $where && ! self::mentions($name, $where) ? $where : null;
         $when = $year && ! str_contains($name, $year) ? $year : null;
+
+        // The country leads, as it is searched: "Bangladesh National AI Policy 2026-2030", not
+        // "National AI Policy 2026-2030 (Bangladesh)", which a result list cuts before the place.
+        // A bucket ("International organisations (…)") or a sub-national name with its country
+        // in brackets is not something people type first, so those keep the bracket form.
+        if ($place && ! str_contains($place, '(') && $policy->jurisdiction?->slug !== 'international') {
+            $bare = preg_replace('/^the\s+/iu', '', $name);
+            foreach (array_unique([$bare, self::compact($bare)]) as $form) {
+                $named = $place.' '.$form;
+                $dated = $when ? "{$named} ({$when})" : $named;
+                foreach ([$dated.': Status, Duties & Dates', $dated.': Status & Dates', $dated, $named] as $candidate) {
+                    if (mb_strlen($candidate) <= self::MAX) {
+                        return $candidate;
+                    }
+                }
+            }
+        }
         $qualifier = implode(', ', array_filter([$place, $when]));
 
         foreach (array_unique([$name, self::compact($name)]) as $form) {

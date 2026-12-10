@@ -271,6 +271,12 @@ All notable changes to this project are documented here. The format follows [Kee
   (debt #44).
 
 ### Changed
+- Policy page titles lead with the country, as people search: "Bangladesh National AI Policy 2026-2030",
+  not "National AI Policy 2026-2030 (Bangladesh)", which results cut before the place. Names that already carry
+  the country, regional buckets and bracketed sub-national names keep their form.
+- Country page descriptions open with the country's main AI instrument and its status (a binding AI law first,
+  then any AI-specific instrument, then a general law), instead of a bare count such as "1 instrument, none
+  binding". A withdrawn or superseded instrument is never the one named.
 - `seo:ctr-audit` counts the queries a program wrote, not a person (an identifier, a date, eight or more
   words), reports their share and lists them last. In the export of 16 November they were half the listed
   impressions and 3% of the clicks (`docs/reference/search-console-2026-11-16.md`).
