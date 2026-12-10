@@ -5,6 +5,9 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Security
+- HTTP client security release: `guzzlehttp/guzzle` 7.17.5 with `guzzlehttp/psr7` 2.13.7 (GHSA-q8xj-qg45-4pvq and
+  GHSA-fhrc-5gm6-wm85, low: response header lines misread as separate headers, and proxy credentials sent to
+  tunnelled origins). The advisories failed the Security workflow.
 - Date library security release: `nesbot/carbon` 3.15.2 (CVE-2026-141398 and CVE-2026-140253, medium,
   published 10 December: formatting and interval parsing took quadratic time on long input), with
   `symfony/translation` 7.4.26 and two polyfills. The advisories failed the Security workflow on every commit.
