@@ -5,6 +5,10 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Security
+- Framework security release: `laravel/framework` 12.76.0, with Symfony 7.4.26 components, `league/commonmark`
+  2.10.11 and `league/uri` 7.10.1. It fixes the medium advisories of 9 December that have a 12.x fix (X-Forwarded-Prefix
+  URL and HTML injection, the `enforceSameOrigin()` open redirect, validation memory exhaustion, and the `distinct`
+  rule bypasses).
 - HTTP client security release: `guzzlehttp/guzzle` 7.17.5 with `guzzlehttp/psr7` 2.13.7 (GHSA-q8xj-qg45-4pvq and
   GHSA-fhrc-5gm6-wm85, low: response header lines misread as separate headers, and proxy credentials sent to
   tunnelled origins). The advisories failed the Security workflow.
