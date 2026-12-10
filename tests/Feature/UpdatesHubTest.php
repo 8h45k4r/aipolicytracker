@@ -245,4 +245,27 @@ class UpdatesHubTest extends TestCase
         $this->assertFalse(PageTitle::leaksIdentifier($title), $title);
         $this->assertSame(1, preg_match_all('#<h1\b#', $html), 'one H1');
     }
+
+    public function test_the_sitemap_lists_no_updates_page_that_answers_404_or_noindex(): void
+    {
+        // Template versions are change events too, but the updates pages list changes in the law
+        // only. A day and month holding nothing else must stay out of the sitemap and the month list.
+        $eu = Jurisdiction::where('slug', 'eu')->firstOrFail();
+        foreach (['a', 'b', 'c'] as $n) {
+            ChangeEvent::create(['slug' => ChangeEvent::SITE_UPDATE_PREFIX.'probe-'.$n, 'jurisdiction_id' => $eu->id, 'occurred_on' => '2031-05-14', 'title' => 'Template probe '.$n, 'what_changed' => 'New template version.', 'impact_level' => 'routine', 'published_at' => now()]);
+        }
+        $this->get('/updates/2031-05-14')->assertNotFound();
+        $this->get('/updates/2031-05')->assertNotFound();
+
+        $map = $this->get('/sitemap-updates.xml')->assertOk()->getContent();
+        $this->assertStringNotContainsString('/updates/2031-05', $map);
+        $this->assertStringNotContainsString('/updates/2031-05', $this->get('/updates')->getContent());
+
+        // And every archive URL the sitemap does list answers 200 and is indexable.
+        preg_match_all('#<loc>'.preg_quote(url('/updates').'/', '#').'(20\d\d-\d\d(?:-\d\d)?)</loc>#', $map, $m);
+        $this->assertNotEmpty($m[1]);
+        foreach ($m[1] as $key) {
+            $this->get('/updates/'.$key)->assertOk()->assertDontSee('noindex', false);
+        }
+    }
 }

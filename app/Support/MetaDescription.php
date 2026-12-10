@@ -2,6 +2,7 @@
 
 namespace App\Support;
 
+use App\Enums\InstrumentType;
 use App\Models\Control;
 use App\Models\Deadline;
 use App\Models\Jurisdiction;
@@ -45,8 +46,23 @@ final class MetaDescription
 
         $dutyText = $duties > 0 ? $duties.' '.Str::plural('duty', $duties) : null;
         $nextText = $next ? 'next deadline '.self::date($next) : null;
+        // A record with no duties or deadlines yet said only "Name: adopted. Official sources
+        // linked.", under 70 characters and nothing a searcher could choose on. It then says
+        // what kind of instrument it is and who issued it, both fields of the record.
+        $issuer = trim((string) $policy->issuing_body);
+        $kind = match ($policy->typeEnum()) {
+            InstrumentType::Act => 'An act',
+            InstrumentType::Rules => 'Secondary legislation',
+            default => Str::ucfirst(mb_strtolower($policy->typeEnum()->label())),
+        };
+        $issued = $dutyText === null && $nextText === null && $issuer !== '' && mb_stripos($name, $issuer) === false
+            ? ' '.$kind.' issued by '.$issuer.'.' : null;
         $forms = [];
         foreach ($named as $n) {
+            if ($issued !== null) {
+                $forms[] = $n.': '.$status.'.'.$issued.' '.self::SOURCES;
+                $forms[] = $n.': '.$status.'.'.$issued;
+            }
             foreach ([[$dutyText, $nextText], [$dutyText, null], [null, $nextText], [null, null]] as [$d, $x]) {
                 $facts = implode(', ', array_filter([$d, $x]));
                 $sentence = $n.': '.$status.($facts !== '' ? '; '.$facts : '').'.';

@@ -167,9 +167,10 @@ class ChangeEvent extends Model
      *
      * @return Collection<string, array{count:int, modified:mixed}>
      */
-    public static function publishedMonths(): Collection
+    public static function publishedMonths(bool $regulatoryOnly = false): Collection
     {
         return static::published()
+            ->when($regulatoryOnly, fn ($q) => $q->regulatory())
             ->get(['occurred_on', 'updated_at'])
             ->groupBy(fn ($e) => substr((string) $e->occurred_on, 0, 7))
             ->map(fn ($group) => ['count' => $group->count(), 'modified' => $group->max('updated_at')])
