@@ -398,6 +398,11 @@ All notable changes to this project are documented here. The format follows [Kee
   Billing → "Check products against the provider" must read "Price matches").
 
 ### Fixed
+- The updates sitemap listed 68 day and month pages that answered 404, and two that were noindex: it counted
+  new template versions, which the updates pages leave out. It now counts changes in the law only, as the pages
+  do, and so does the month list on those pages.
+- A policy record with no duties or deadlines yet had a search description of under 70 characters ("Name:
+  adopted. Official sources linked."). It now also says what kind of instrument it is and who issued it.
 - Pages that described the incident data promised a daily or hourly sync from the AI Incident Database. Its API now
   answers web browsers only, and nothing has arrived through it since 4 October. The home page, `/ai-risk/incidents`,
   `/ai-attacks` and the incident FAQ now give the date the data runs to, describe the weekly export as the route it

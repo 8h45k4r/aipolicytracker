@@ -360,11 +360,11 @@ class SitemapController extends Controller
      *
      * @return Collection<int, array{year: string, month: string, day: string, jurisdiction: int, date: Carbon|null}>
      */
-    private function changeDates()
+    private function changeDates(bool $regulatoryOnly = false)
     {
         $revised = ContentDates::revisions('change');
 
-        return ChangeEvent::published()->get(['slug', 'occurred_on', 'jurisdiction_id', 'last_verified_at', 'published_at'])
+        return ChangeEvent::published()->when($regulatoryOnly, fn ($q) => $q->regulatory())->get(['slug', 'occurred_on', 'jurisdiction_id', 'last_verified_at', 'published_at'])
             ->map(fn ($c) => [
                 'year' => substr((string) $c->occurred_on, 0, 4),
                 'month' => substr((string) $c->occurred_on, 0, 7),
@@ -417,7 +417,10 @@ class SitemapController extends Controller
 
     private function updatesUrls()
     {
-        $changes = $this->changeDates();
+        // The updates pages list changes in the law only (UpdatesController::query), so a day or
+        // month whose only entries are new template versions has no page: counting those here
+        // listed URLs that answered 404, and months under the threshold that answered noindex.
+        $changes = $this->changeDates(regulatoryOnly: true);
         $urls = collect([['loc' => route('updates.index'), 'lastmod' => $this->atom($changes->max('date')), 'changefreq' => 'daily', 'priority' => '0.9']]);
 
         foreach ($changes->groupBy('month')->sortKeysDesc() as $month => $group) {

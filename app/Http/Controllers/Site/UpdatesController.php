@@ -90,7 +90,7 @@ class UpdatesController extends Controller
         $changes = $this->query([])->whereBetween('occurred_on', [$start->toDateString(), $start->copy()->endOfMonth()->format('Y-m-d 23:59:59')])->orderByDesc('occurred_on')->orderByDesc('id')->get();
         abort_if($changes->isEmpty(), 404);
         $summary = UpdatesSummary::for($changes, $start->format('F Y'));
-        $months = ChangeEvent::publishedMonths();
+        $months = ChangeEvent::publishedMonths(regulatoryOnly: true);
         $keys = $months->keys()->values();
         $i = $keys->search($month);
 
@@ -232,7 +232,7 @@ class UpdatesController extends Controller
             'changes' => $changes,
             'summary' => $summary,
             'filters' => $filters,
-            'months' => ChangeEvent::publishedMonths(),
+            'months' => ChangeEvent::publishedMonths(regulatoryOnly: true),
             'jurisdictions' => Jurisdiction::published()->orderBy('name')->get(['slug', 'name']),
         ];
     }

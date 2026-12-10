@@ -138,6 +138,21 @@ class HomeAndRecordPresentationTest extends TestCase
         $this->assertStringStartsWith('Japan AI regulation: ', html_entity_decode($m[1], ENT_QUOTES));
     }
 
+    public function test_a_record_with_no_duties_or_deadlines_still_says_what_it_is_and_who_issued_it(): void
+    {
+        $policy = PolicyInstrument::published()->whereNotNull('issuing_body')->whereDoesntHave('obligations')
+            ->whereDoesntHave('deadlines')->get()
+            ->first(fn ($p) => mb_stripos($p->short_title ?: $p->title, $p->issuing_body) === false);
+        $this->assertNotNull($policy, 'the data has a record without duties or deadlines');
+
+        preg_match('#<meta name="description" content="([^"]*)"#', $this->get($policy->url())->assertOk()->getContent(), $m);
+        $d = html_entity_decode($m[1], ENT_QUOTES);
+        $this->assertStringContainsString(' issued by '.$policy->issuing_body, $d);
+        $this->assertGreaterThanOrEqual(70, mb_strlen($d));
+        $this->assertLessThanOrEqual(PageTitle::MAX_DESCRIPTION, mb_strlen($d));
+        $this->assertMatchesRegularExpression('/[.!?]$/u', $d);
+    }
+
     public function test_a_regional_hub_opens_with_an_in_brief_answer_of_forty_to_sixty_words(): void
     {
         foreach (['ai-regulation-asia', 'ai-regulation-africa', 'ai-regulation-americas'] as $hub) {
