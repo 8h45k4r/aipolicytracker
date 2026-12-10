@@ -8,6 +8,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Date library security release: `nesbot/carbon` 3.15.2 (CVE-2026-141398 and CVE-2026-140253, medium,
   published 10 December: formatting and interval parsing took quadratic time on long input), with
   `symfony/translation` 7.4.26 and two polyfills. The advisories failed the Security workflow on every commit.
+- Build tooling: `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f: command
+  and argument injection on Windows), pulled in by ESLint. Not part of the site; the dependency audit failed on it.
 - Symfony security releases: `symfony/http-kernel`, `symfony/routing` and `symfony/mailer` 7.4.24 (CVE-2026-133743,
   CVE-2026-133746, CVE-2026-133754, CVE-2026-133751 and CVE-2026-133755, published 25 November), with their
   dependencies. The advisories failed the Security workflow on main, which every deploy needs green.
