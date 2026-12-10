@@ -118,6 +118,33 @@ The digest runs Mondays at 07:00 UTC and alerts daily at 06:30 UTC ([alerts.md](
 
 `/saved` (`PageController::saved`) renders a shell; the list itself is kept in the visitor's browser under the `localStorage` key `apt-saved` by `resources/js/public.js`. Record pages carry `<x-site.save-button>` (via `correction-cta`). Nothing is transmitted or stored server-side, so there is no schema, no personal data and no retention question; copying the list as Markdown or JSON is client-side only. The header shows the count with `data-saved-count`.
 
+## Activity alerts to the maintainer
+
+`App\Support\ActivityAlert` sends one short email (`ActivityAlertMail`, templates
+`emails/site/activity-alert*.blade.php`) each time a reader:
+
+| Event | Fires on |
+|-------|----------|
+| Confirms a digest subscription | `subscribers.confirmed_at` set (the double opt-in, or the account digest switch); a pending sign-up is not reported |
+| Requests a template | a `template_download_requests` row is created |
+| Downloads a free tool | a `resource_downloads` row is created ([guides and downloads](guides-and-downloads.md)) |
+| Starts a paid plan | a `subscriptions` row is created as, or changes to, `active` ([billing](billing.md)) |
+
+Each email names the person, their organisation where known, and links to the admin page; Reply
+goes to the reader. Anonymous CSV, JSON and open-data exports are not reported: they name nobody.
+
+| Setting | Default | Notes |
+|---------|---------|-------|
+| `ACTIVITY_EMAILS` | `bhaskar@aipolicytracker.org` | Comma-separated recipients |
+| `ACTIVITY_ALERTS` | `true` | `false` turns the emails off (the test suite runs with them off) |
+| `ACTIVITY_ALERTS_PER_HOUR` | `30` | Above the cap, alerts are dropped and logged as `activity_alert.capped` |
+
+Mail is sent after the surrounding database transaction commits, and a mail failure is reported
+without affecting the reader's request. Tests: `tests/Feature/ActivityAlertTest.php`.
+
 ## Privacy
 
 Only the address, topics, timestamps and the originating page are stored. Confirmation is required before any digest is sent; every digest carries `List-Unsubscribe` headers and a one-click unsubscribe link. Admins can export or delete subscribers.
+
+Activity alerts copy what the admin pages already show (name, address, organisation) into the
+maintainer's mailbox; nothing new is collected from the reader.
