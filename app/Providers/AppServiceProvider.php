@@ -14,6 +14,7 @@ use App\Services\Security\EmailDomainPolicy;
 use App\Services\Security\MailDomainResolver;
 use App\Services\Security\SystemMailDomainResolver;
 use App\Services\Subscribers\AccountDigest;
+use App\Support\ActivityAlert;
 use GuzzleHttp\Client as GuzzleClient;
 use Illuminate\Auth\Events\Login;
 use Illuminate\Auth\Events\Verified;
@@ -71,6 +72,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // Email the maintainer when a reader subscribes or takes a recorded download.
+        ActivityAlert::register();
+
         // A suspended account's API tokens stop working at once, whether or not they were
         // revoked when it was suspended.
         Sanctum::authenticateAccessTokensUsing(fn ($token, bool $isValid) => $isValid && ! ($token->tokenable?->isSuspended() ?? false));

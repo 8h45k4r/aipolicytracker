@@ -115,6 +115,13 @@ return [
     // maintainer and the project mailbox, so one being away does not leave an enquiry unread.
     // Override with ENQUIRY_EMAILS (comma-separated).
     'enquiry_emails' => $csv(env('ENQUIRY_EMAILS')) ?: ['bhaskar@aipolicytracker.org', 'info@aipolicytracker.org'],
+    // Who gets a short email when a reader confirms a digest subscription, requests a template,
+    // downloads a free tool or starts a paid plan (App\Support\ActivityAlert). Override with
+    // ACTIVITY_EMAILS (comma-separated); ACTIVITY_ALERTS=false turns the emails off, and at most
+    // ACTIVITY_ALERTS_PER_HOUR are sent in any hour.
+    'activity_emails' => $csv(env('ACTIVITY_EMAILS')) ?: ['bhaskar@aipolicytracker.org'],
+    'activity_alerts' => (bool) env('ACTIVITY_ALERTS', true),
+    'activity_alerts_per_hour' => (int) env('ACTIVITY_ALERTS_PER_HOUR', 30),
     // Whether the environment listed the addresses itself. When it did not, an address
     // saved in the admin Settings page replaces the default list (AppSettingsServiceProvider).
     'contact_emails_from_env' => $csv(env('CONTACT_EMAILS')) !== [],

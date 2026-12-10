@@ -37,6 +37,8 @@
         <!-- The production default; .env.example turns it off for local sign-ups. -->
         <env name="EMAIL_CHECK_DELIVERABILITY" value="true" force="true"/>
         <env name="MAIL_MAILER" value="array"/>
+        <!-- Off so tests that count mail are not changed; ActivityAlertTest turns it on. -->
+        <env name="ACTIVITY_ALERTS" value="false" force="true"/>
         <env name="PULSE_ENABLED" value="false"/>
         <env name="QUEUE_CONNECTION" value="sync"/>
         <env name="SESSION_DRIVER" value="array"/>
