@@ -14,6 +14,7 @@ use App\Models\PolicyInstrument;
 use App\Models\TaxonomyTerm;
 use App\Support\ContentCache;
 use App\Support\Seo;
+use App\Support\SortKey;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Http\Request;
 use Illuminate\Support\Collection;
@@ -117,9 +118,9 @@ class PolicyCatalog
         // share the import's updated_at) never move between pages on PostgreSQL.
         match (array_key_exists($sort, self::SORTS) ? $sort : $defaultSort) {
             // Rows show the short title, so sort on what the reader sees (LOWER and COALESCE run on SQLite and PostgreSQL; LOWER so "NSW" files with "Nepal" on both).
-            'binding' => $q->orderByDesc('is_binding')->orderByRaw('LOWER(COALESCE(policy_instruments.short_title, policy_instruments.title))'),
+            'binding' => $q->orderByDesc('is_binding')->orderByRaw(SortKey::lower('COALESCE(policy_instruments.short_title, policy_instruments.title)')),
             'effective' => $q->orderByRaw('CASE WHEN COALESCE(applies_from, in_force_on, adopted_on) IS NULL THEN 1 ELSE 0 END')->orderByRaw('COALESCE(applies_from, in_force_on, adopted_on) DESC'),
-            'jurisdiction' => $q->join('jurisdictions as jsort', 'jsort.id', '=', 'policy_instruments.jurisdiction_id')->orderBy('jsort.name')->orderByRaw('LOWER(COALESCE(policy_instruments.short_title, policy_instruments.title))')->select('policy_instruments.*'),
+            'jurisdiction' => $q->join('jurisdictions as jsort', 'jsort.id', '=', 'policy_instruments.jurisdiction_id')->orderBy('jsort.name')->orderByRaw(SortKey::lower('COALESCE(policy_instruments.short_title, policy_instruments.title)'))->select('policy_instruments.*'),
             'relevance' => $q->orderByDesc('featured')->orderByDesc('is_binding')->orderByDesc('updated_at'),
             default => $q->orderByDesc('policy_instruments.updated_at'),
         };
@@ -152,11 +153,11 @@ class PolicyCatalog
         $sort = array_key_exists($filters['sort'] ?? '', self::OBLIGATION_SORTS) ? $filters['sort'] : 'binding';
         // Every order ends on the id, so ties never move between pages.
         match ($sort) {
-            'title' => $q->orderByRaw('LOWER(obligations.title)'),
-            'category' => $q->orderBy('obligations.category')->orderByRaw('LOWER(obligations.title)'),
+            'title' => $q->orderByRaw(SortKey::lower('obligations.title')),
+            'category' => $q->orderBy('obligations.category')->orderByRaw(SortKey::lower('obligations.title')),
             'jurisdiction' => $q->join('policy_instruments as osort', 'osort.id', '=', 'obligations.policy_instrument_id')
                 ->join('jurisdictions as jsort', 'jsort.id', '=', 'osort.jurisdiction_id')
-                ->orderBy('jsort.name')->orderByRaw('LOWER(obligations.title)')->select('obligations.*'),
+                ->orderBy('jsort.name')->orderByRaw(SortKey::lower('obligations.title'))->select('obligations.*'),
             default => $q->orderByDesc('obligations.is_binding')->orderBy('obligations.category')->orderBy('obligations.title'),
         };
 

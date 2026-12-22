@@ -5,6 +5,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Security
+- Base images PHP 8.3.37 and Node 26.15.1; dodopayments/client 6.40.0, PhpSpreadsheet 5.13.0, Pint 1.33.0, Collision 8.10.0, Vite 8.4.4, Playwright 1.66.1, amCharts 5.25.3 and GitHub Actions patch releases (from Dependabot #202 to #206).
 - Dependency updates folded in from Dependabot: dodopayments/client 6.39.0, resend-php 1.21.0, Vite 8.4.2, ESLint 10.17.0, Playwright 1.66.0, amCharts 5.25.1, PostCSS 8.5.35, glob 14.0.7, minimatch 11.0.10, the Node 26.14.0 build image and GitHub Actions patch releases. Major upgrades of PHP and Tailwind are no longer proposed weekly; they move with the Laravel 13 and Tailwind 4 migrations.
 - Dependency security releases: `laravel/framework` 12.77.0, Symfony components 7.4.27 (`http-foundation`, `mime`,
   `http-kernel`, `routing`, `mailer` and others), `guzzlehttp/guzzle` 7.19.1 and `masterminds/html5` 2.13.0, for the
@@ -434,6 +435,7 @@ All notable changes to this project are documented here. The format follows [Kee
   Billing → "Check products against the provider" must read "Price matches").
 
 ### Fixed
+- Policy, obligation and change lists sorted by title now follow the same order on the live site as in the tests; PostgreSQL's collation had put "AI Transparency Act (SB 942)" after its own amendments. Records without duties or deadlines keep "issued by" in their search description when the name is long (21 of 392 had lost it).
 - The updates sitemap listed 68 day and month pages that answered 404, and two that were noindex: it counted
   new template versions, which the updates pages leave out. It now counts changes in the law only, as the pages
   do, and so does the month list on those pages.

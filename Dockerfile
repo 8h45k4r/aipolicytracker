@@ -3,11 +3,11 @@
 
 # Base images are pinned to a patch release, so a deploy can never reuse a cached,
 # unpatched base: a new pin is a tag the host does not have yet, and it is pulled.
-# Dependabot (docker ecosystem) proposes the next patch. PHP 8.3.36 and Node 26.12.1
-# are the 21 October 2026 security releases.
+# Dependabot (docker ecosystem) proposes the next patch; PHP stays on 8.3 until the
+# Laravel 13 upgrade (.github/dependabot.yml).
 
 # ---- Stage 1: build front-end assets ----
-FROM node:26.14.0-alpine AS assets
+FROM node:26.15.1-alpine AS assets
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
@@ -18,7 +18,7 @@ RUN npm run build
 # php-fpm behind nginx in the same container (debt #32): nginx serves public/ and
 # listens on $PORT, so the host nginx, the compose port and the health check are
 # unchanged. The CLI (artisan, queue, scheduler) is the same PHP build.
-FROM php:8.3.36-fpm-alpine
+FROM php:8.3.37-fpm-alpine
 # gd: phpoffice/phpspreadsheet and phpword require it, and the social-card
 # renderer draws with it (FreeType for the TrueType text, JPEG for photos).
 # font-dejavu: the face the renderer draws with. Without a TrueType font on

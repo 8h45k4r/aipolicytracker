@@ -160,10 +160,17 @@ class HomeAndRecordPresentationTest extends TestCase
 
     public function test_a_record_with_no_duties_or_deadlines_still_says_what_it_is_and_who_issued_it(): void
     {
-        $policy = PolicyInstrument::published()->whereNotNull('issuing_body')->whereDoesntHave('obligations')
-            ->whereDoesntHave('deadlines')->get()
-            ->first(fn ($p) => mb_stripos($p->short_title ?: $p->title, $p->issuing_body) === false);
+        // Ordered by slug, so SQLite and PostgreSQL test the same record.
+        $candidates = PolicyInstrument::published()->whereNotNull('issuing_body')->whereDoesntHave('obligations')
+            ->whereDoesntHave('deadlines')->orderBy('slug')->get()
+            ->filter(fn ($p) => mb_stripos($p->short_title ?: $p->title, $p->issuing_body) === false)->values();
+        $policy = $candidates->first();
         $this->assertNotNull($policy, 'the data has a record without duties or deadlines');
+
+        // Nearly every such record names its issuer; only a long name with a long, unsplittable
+        // issuer may not fit. Before the fallback without the instrument kind, 21 of 392 did not.
+        $named = $candidates->filter(fn ($p) => str_contains(MetaDescription::policy($p), 'ssued by '))->count();
+        $this->assertGreaterThanOrEqual(0.97, $named / $candidates->count(), "{$named} of {$candidates->count()} name their issuer");
 
         preg_match('#<meta name="description" content="([^"]*)"#', $this->get($policy->url())->assertOk()->getContent(), $m);
         $d = html_entity_decode($m[1], ENT_QUOTES);

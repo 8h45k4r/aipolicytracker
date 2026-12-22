@@ -12,6 +12,7 @@ use App\Support\Admin\CsvStream;
 use App\Support\ContentDates;
 use App\Support\PageTitle;
 use App\Support\Seo;
+use App\Support\SortKey;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
@@ -113,7 +114,7 @@ class ChangeController extends Controller
         return match ($sort) {
             'oldest' => $query->orderBy('occurred_on')->orderBy('id'),
             'impact' => $query->orderByRaw("CASE impact_level WHEN 'urgent' THEN 0 WHEN 'high' THEN 1 WHEN 'routine' THEN 2 ELSE 3 END")->orderByDesc('occurred_on')->orderByDesc('id'),
-            'title' => $query->orderByRaw('LOWER(title)')->orderBy('id'),
+            'title' => $query->orderByRaw(SortKey::lower('title'))->orderBy('id'),
             default => $query->orderByDesc('occurred_on')->orderByDesc('id'),
         };
     }
