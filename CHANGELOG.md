@@ -64,6 +64,7 @@ All notable changes to this project are documented here. The format follows [Kee
   differs from the pin.
 
 ### Added
+- The change log now records the Colorado AI Act's repeal against the act itself, and the date Connecticut SB 5's frontier provisions took effect (1 October 2026).
 - A guide to AI incident reporting laws: who must report an AI incident, to which authority and within what time,
   under the EU AI Act, California SB 53, New York's RAISE Act and India's DPDP Act, with the voluntary frameworks that
   recommend it. The incident tracker and every incident page link to it.

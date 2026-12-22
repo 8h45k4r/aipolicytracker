@@ -895,3 +895,50 @@ changes:
     last_checked_at: '2026-11-26'
     confidence_level: medium
     content_version: 1
+  - slug: 2026-05-14-colorado-ai-act-repealed-before-taking-effect
+    aipt_id: AIPT-CHG-0158
+    jurisdiction: us-colorado
+    policy: us-colorado-ai-act
+    occurred_on: '2026-05-14'
+    title: Colorado AI Act (SB 24-205) repealed before it took effect
+    what_changed: >
+      SB 26-189, signed on 14 May 2026, repealed the Colorado AI Act (SB 24-205) before its delayed effective date of
+      30 June 2026 and re-enacted a narrower automated-decision-making-technology law that applies from 1 January
+      2027. SB 24-205 never took effect. This is the same event as the SB 26-189 entry, recorded against the repealed
+      act so that its own change history ends with the repeal.
+    practical_impact: SB 24-205's duties will not apply; plan for the SB 26-189 duties from 1 January 2027 instead.
+    impact_level: high
+    status_after: repealed
+    published: true
+    official_source_url: "https://leg.colorado.gov/bills/sb26-189"
+    source_title: "SB26-189 Automated Decision-Making Technology"
+    source_publisher: "Colorado General Assembly"
+    source_document_date: '2026-05-14'
+    source_tier: 1
+    review_status: pending_review
+    last_checked_at: '2026-12-22'
+    confidence_level: medium
+    content_version: 1
+  - slug: 2026-10-01-connecticut-sb-5-frontier-provisions-take-effect
+    aipt_id: AIPT-CHG-0159
+    jurisdiction: us-connecticut
+    policy: us-connecticut-sb-5-online-safety
+    occurred_on: '2026-10-01'
+    title: Connecticut SB 5's frontier-developer provisions take effect
+    what_changed: >
+      The frontier-developer provisions of Public Act 26-15 (SB 5) took effect on 1 October 2026, the date the record
+      gives. The internal reporting process follows by 1 January 2027 and quarterly board reports from 1 May 2027,
+      so the act is now partially applicable.
+    practical_impact: Large frontier developers are now within the act's whistleblower protections; the internal reporting process is due by 1 January 2027.
+    impact_level: high
+    status_after: partially_applicable
+    published: true
+    official_source_url: "https://www.cga.ct.gov/2026/act/Pa/pdf/2026PA-00015-R00SB-00005-PA.PDF"
+    source_title: "Public Act 26-15 (SB 5)"
+    source_publisher: "Connecticut General Assembly"
+    source_document_date: '2026-05-27'
+    source_tier: 1
+    review_status: pending_review
+    last_checked_at: '2026-12-22'
+    confidence_level: medium
+    content_version: 1
