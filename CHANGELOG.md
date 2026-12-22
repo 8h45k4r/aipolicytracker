@@ -434,6 +434,7 @@ All notable changes to this project are documented here. The format follows [Kee
   Billing → "Check products against the provider" must read "Price matches").
 
 ### Fixed
+- Policy, obligation and change lists sorted by title now follow the same order on the live site as in the tests; PostgreSQL's collation had put "AI Transparency Act (SB 942)" after its own amendments. Records without duties or deadlines keep "issued by" in their search description when the name is long (21 of 392 had lost it).
 - The updates sitemap listed 68 day and month pages that answered 404, and two that were noindex: it counted
   new template versions, which the updates pages leave out. It now counts changes in the law only, as the pages
   do, and so does the month list on those pages.
