@@ -297,6 +297,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 - AI incident data refreshed from the AI Incident Database's public snapshot of 21 December 2026: 1,897 incidents and 7,298 reports. The MIT AI Risk Repository's seven domains re-synced with their own names.
+- Laravel 13.48 and PHPUnit 12.5 (#144). The routes that run without CSRF protection (billing webhook, cron endpoints, unsubscribe links, Markdown and feed files) now name Laravel 13's `PreventRequestForgery` middleware, which the old name no longer removed.
 - Search titles and descriptions for the AI risk and incident pages name what people search for ("AI incidents",
   "AI risks") and fit the results page instead of being cut mid-phrase. Template descriptions open with what the
   template does rather than only its formats, and the incident playbook is listed as the AI incident response plan

@@ -63,14 +63,14 @@ use App\Services\Localization\Translations;
 use App\Support\RiskTaxonomy;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
 use Illuminate\Cookie\Middleware\EncryptCookies;
-use Illuminate\Foundation\Http\Middleware\ValidateCsrfToken;
+use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
 use Illuminate\Session\Middleware\StartSession;
 use Illuminate\Support\Facades\Route;
 use Illuminate\View\Middleware\ShareErrorsFromSession;
 
 // Feeds, sitemaps, machine-readable files and share images: no session, cookie or CSRF
 // token, so a crawler polling them writes no session row and the CDN may cache them.
-$stateless = [StartSession::class, ShareErrorsFromSession::class, ValidateCsrfToken::class, AddQueuedCookiesToResponse::class, EncryptCookies::class];
+$stateless = [StartSession::class, ShareErrorsFromSession::class, PreventRequestForgery::class, AddQueuedCookiesToResponse::class, EncryptCookies::class];
 
 // Public, server-rendered policy-intelligence site.
 Route::get('/', [HomeController::class, 'index'])->name('home');
@@ -212,9 +212,9 @@ Route::post('/subscribe', [SubscribeController::class, 'store'])->middleware('th
 Route::get('/subscribe/confirm/{token}', [SubscribeController::class, 'confirm'])->where('token', '[A-Za-z0-9]{48}')->name('subscribe.confirm');
 Route::post('/subscribe/confirm/{token}', [SubscribeController::class, 'confirmPost'])->where('token', '[A-Za-z0-9]{48}')->middleware('throttle:10,1')->name('subscribe.confirm.post');
 Route::get('/subscribe/unsubscribe/{token}', [SubscribeController::class, 'unsubscribe'])->where('token', '[A-Za-z0-9]{48}')->name('subscribe.unsubscribe');
-Route::post('/subscribe/unsubscribe/{token}', [SubscribeController::class, 'unsubscribePost'])->where('token', '[A-Za-z0-9]{48}')->withoutMiddleware([ValidateCsrfToken::class])->name('subscribe.unsubscribe.post');
-Route::post('/cron/digest', [CronController::class, 'digest'])->middleware('throttle:5,1')->withoutMiddleware([ValidateCsrfToken::class])->name('cron.digest');
-Route::post('/cron/external-sync', [CronController::class, 'externalSync'])->middleware('throttle:5,1')->withoutMiddleware([ValidateCsrfToken::class])->name('cron.external-sync');
+Route::post('/subscribe/unsubscribe/{token}', [SubscribeController::class, 'unsubscribePost'])->where('token', '[A-Za-z0-9]{48}')->withoutMiddleware([PreventRequestForgery::class])->name('subscribe.unsubscribe.post');
+Route::post('/cron/digest', [CronController::class, 'digest'])->middleware('throttle:5,1')->withoutMiddleware([PreventRequestForgery::class])->name('cron.digest');
+Route::post('/cron/external-sync', [CronController::class, 'externalSync'])->middleware('throttle:5,1')->withoutMiddleware([PreventRequestForgery::class])->name('cron.external-sync');
 
 // Billing: pricing is public and indexable whether or not checkout is on; checkout and portal need a
 // verified account and return 404 while it is off; the webhook is signature-authenticated.
@@ -251,8 +251,8 @@ Route::get('/alerts/feed/{token}.rss', [AlertChannelController::class, 'feed'])-
 Route::match(['get', 'post'], '/alerts/unsubscribe/{user}', [AlertChannelController::class, 'unsubscribe'])->whereNumber('user')->middleware('signed')->name('alerts.unsubscribe');
 // The applicability check's obligations register as a file: the answers are the state.
 Route::get('/tools/applicability-check/register.{format}', [RegisterExportController::class, 'export'])->where('format', 'xlsx|csv|json|pdf')->middleware('throttle:30,1')->name('tools.applicability.register');
-Route::post('/cron/alerts', [CronController::class, 'alerts'])->middleware('throttle:5,1')->withoutMiddleware([ValidateCsrfToken::class])->name('cron.alerts');
-Route::post('/webhooks/dodo', BillingWebhookController::class)->middleware('throttle:120,1')->withoutMiddleware([ValidateCsrfToken::class])->name('billing.webhook');
+Route::post('/cron/alerts', [CronController::class, 'alerts'])->middleware('throttle:5,1')->withoutMiddleware([PreventRequestForgery::class])->name('cron.alerts');
+Route::post('/webhooks/dodo', BillingWebhookController::class)->middleware('throttle:120,1')->withoutMiddleware([PreventRequestForgery::class])->name('billing.webhook');
 
 // The templates library: generated files, versioned, requested by work email (link sent by mail). The old free-tool
 // addresses under /guides/tools redirect here (FreeToolController).
@@ -271,7 +271,7 @@ Route::get('/templates/{slug}/download', [TemplateController::class, 'download']
 // Unsubscribe from template update emails: signed, by notice id. GET shows a button; the button and
 // RFC 8058 one-click (List-Unsubscribe-Post) POST to the same URL.
 Route::get('/templates/updates/unsubscribe/{notice}', [TemplateUpdatesController::class, 'unsubscribe'])->whereNumber('notice')->middleware('signed')->name('templates.updates.unsubscribe');
-Route::post('/templates/updates/unsubscribe/{notice}', [TemplateUpdatesController::class, 'unsubscribePost'])->whereNumber('notice')->middleware(['signed', 'throttle:20,1'])->withoutMiddleware([ValidateCsrfToken::class])->name('templates.updates.unsubscribe.post');
+Route::post('/templates/updates/unsubscribe/{notice}', [TemplateUpdatesController::class, 'unsubscribePost'])->whereNumber('notice')->middleware(['signed', 'throttle:20,1'])->withoutMiddleware([PreventRequestForgery::class])->name('templates.updates.unsubscribe.post');
 
 // Editorial landing pages and guides generated from verified data plus editorial content.
 Route::get('/guides', [LandingController::class, 'guides'])->name('guides.index');

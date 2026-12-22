@@ -12,7 +12,7 @@ flowchart LR
     agents["AI assistants<br/>and scripts"]
     edge["Cloudflare<br/>DNS, TLS, cache, Worker"]
 
-    subgraph app["Laravel 12 application (Docker host)"]
+    subgraph app["Laravel 13 application (Docker host)"]
         site["Public site<br/>Blade pages, feeds, .md / .json files"]
         api["API v1<br/>/api/v1/*, /openapi.json"]
         admin["Admin<br/>/backend (Blade)"]

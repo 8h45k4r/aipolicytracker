@@ -17,7 +17,7 @@
     "Node.js"
   ],
   "softwareRequirements": [
-    "Laravel 12",
+    "Laravel 13",
     "PostgreSQL or SQLite"
   ],
   "applicationCategory": "Regulatory intelligence",

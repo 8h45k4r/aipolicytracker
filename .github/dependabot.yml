@@ -31,7 +31,7 @@ updates:
     directory: /
     schedule: { interval: weekly }
     ignore:
-      # Production and CI pin PHP 8.3, and Laravel 12 is tested on it. A newer PHP (#180, #186)
-      # moves with the Laravel 13 upgrade (#144); 8.3 patch releases still arrive.
+      # Production and CI pin PHP 8.3, the floor Laravel 13 supports and the version it is tested
+      # on. A newer PHP (#180, #186) is its own change, tested on CI first; 8.3 patches still arrive.
       - dependency-name: php
         versions: [">=8.4"]
