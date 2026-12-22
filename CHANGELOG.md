@@ -5,6 +5,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Security
+- Dependency updates folded in from Dependabot: dodopayments/client 6.39.0, resend-php 1.21.0, Vite 8.4.2, ESLint 10.17.0, Playwright 1.66.0, amCharts 5.25.1, PostCSS 8.5.35, glob 14.0.7, minimatch 11.0.10, the Node 26.14.0 build image and GitHub Actions patch releases. Major upgrades of PHP and Tailwind are no longer proposed weekly; they move with the Laravel 13 and Tailwind 4 migrations.
 - Dependency security releases: `laravel/framework` 12.77.0, Symfony components 7.4.27 (`http-foundation`, `mime`,
   `http-kernel`, `routing`, `mailer` and others), `guzzlehttp/guzzle` 7.19.1 and `masterminds/html5` 2.13.0, for the
   advisories published since 10 December (several high) that failed the Security workflow on every commit. The audit

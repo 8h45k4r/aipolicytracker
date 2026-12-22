@@ -458,16 +458,16 @@
         },
         {
             "name": "dodopayments/client",
-            "version": "v6.36.0",
+            "version": "v6.39.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dodopayments/dodopayments-php.git",
-                "reference": "5bcd69634cb5ad3015478e1a1527b1de2e18d5b5"
+                "reference": "58483a308f3050d2b473c79d7bdd0b1130da89e9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dodopayments/dodopayments-php/zipball/5bcd69634cb5ad3015478e1a1527b1de2e18d5b5",
-                "reference": "5bcd69634cb5ad3015478e1a1527b1de2e18d5b5",
+                "url": "https://api.github.com/repos/dodopayments/dodopayments-php/zipball/58483a308f3050d2b473c79d7bdd0b1130da89e9",
+                "reference": "58483a308f3050d2b473c79d7bdd0b1130da89e9",
                 "shasum": ""
             },
             "require": {
@@ -507,9 +507,9 @@
             "description": "Dodo Payments PHP SDK",
             "support": {
                 "issues": "https://github.com/dodopayments/dodopayments-php/issues",
-                "source": "https://github.com/dodopayments/dodopayments-php/tree/v6.36.0"
+                "source": "https://github.com/dodopayments/dodopayments-php/tree/v6.39.0"
             },
-            "time": "2026-11-16T14:10:03+00:00"
+            "time": "2026-12-13T08:37:27+00:00"
         },
         {
             "name": "dompdf/dompdf",
@@ -4307,16 +4307,16 @@
         },
         {
             "name": "resend/resend-php",
-            "version": "v1.19.0",
+            "version": "v1.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/resend/resend-php.git",
-                "reference": "dcdb98f3dca2f2adb084924d3e9515edf7bff106"
+                "reference": "8a1ad31fa3ee6b77be1e95c39668c81fa1118902"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/resend/resend-php/zipball/dcdb98f3dca2f2adb084924d3e9515edf7bff106",
-                "reference": "dcdb98f3dca2f2adb084924d3e9515edf7bff106",
+                "url": "https://api.github.com/repos/resend/resend-php/zipball/8a1ad31fa3ee6b77be1e95c39668c81fa1118902",
+                "reference": "8a1ad31fa3ee6b77be1e95c39668c81fa1118902",
                 "shasum": ""
             },
             "require": {
@@ -4360,9 +4360,9 @@
             ],
             "support": {
                 "issues": "https://github.com/resend/resend-php/issues",
-                "source": "https://github.com/resend/resend-php/tree/v1.19.0"
+                "source": "https://github.com/resend/resend-php/tree/v1.21.0"
             },
-            "time": "2026-11-20T01:37:05+00:00"
+            "time": "2026-12-12T19:09:43+00:00"
         },
         {
             "name": "sabberworm/php-css-parser",
