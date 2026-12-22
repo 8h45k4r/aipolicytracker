@@ -55,9 +55,10 @@ final class MetaDescription
             InstrumentType::Rules => 'Secondary legislation',
             default => Str::ucfirst(mb_strtolower($policy->typeEnum()->label())),
         };
-        // A long issuer ("ICT Division, Ministry of Posts, Telecommunications and …") falls back
-        // to its first part, the unit that issued it, rather than losing the sentence altogether.
-        $issuers = $issuer === '' ? [] : array_values(array_unique(array_filter([$issuer, trim((string) strtok($issuer, ',;('))])));
+        // A long issuer ("ICT Division, Ministry of Posts, Telecommunications and …", "Cyberspace
+        // Administration of China with the Ministry of …") falls back to its first part, the unit
+        // that issued it, rather than losing the sentence altogether.
+        $issuers = $issuer === '' ? [] : array_values(array_unique(array_filter([$issuer, trim(preg_split('/[,;(]| with /u', $issuer)[0])])));
         $issued = $dutyText === null && $nextText === null && $issuers !== [] && mb_stripos($name, $issuer) === false
             ? array_map(fn ($i) => ' '.$kind.' issued by '.$i.'.', $issuers) : [];
         $forms = [];
@@ -65,6 +66,14 @@ final class MetaDescription
             foreach ($named as $n) {
                 $forms[] = $n.': '.$status.'.'.$clause.' '.self::SOURCES;
                 $forms[] = $n.': '.$status.'.'.$clause;
+            }
+        }
+        // A long name and an issuer with no comma to cut at ("Ministry of Science and Technology of
+        // Viet Nam") left no form with room for either, and 21 records lost the issuer. Without the
+        // instrument kind the issuer still fits; a searcher reads the kind from the title.
+        foreach ($issued !== [] ? $issuers : [] as $i) {
+            foreach ($named as $n) {
+                $forms[] = $n.': '.$status.'. Issued by '.$i.'.';
             }
         }
         foreach ($named as $n) {
