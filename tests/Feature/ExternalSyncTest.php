@@ -23,7 +23,8 @@ class ExternalSyncTest extends TestCase
     private function fakeApi(int $newId, int $existingId): void
     {
         $incident = fn (int $id, string $title, string $notes) => [
-            'incident_id' => $id, 'date' => '2026-09-10', 'date_modified' => '2026-09-10T20:01:20.599Z', 'title' => $title, 'description' => 'Description synced from the API for incident '.$id.'.', 'editor_notes' => $notes,
+            // Dated today, so the synced incident stays the newest however far the snapshot has moved on.
+            'incident_id' => $id, 'date' => now()->toDateString(), 'date_modified' => now()->utc()->format('Y-m-d\\TH:i:s.v\\Z'), 'title' => $title, 'description' => 'Description synced from the API for incident '.$id.'.', 'editor_notes' => $notes,
             'AllegedDeployerOfAISystem' => [['entity_id' => 'acme-robotics', 'name' => 'Acme Robotics']], 'AllegedDeveloperOfAISystem' => [['entity_id' => 'acme-labs', 'name' => 'Acme Labs']],
             'AllegedHarmedOrNearlyHarmedParties' => [['entity_id' => 'warehouse-workers', 'name' => 'Warehouse workers']], 'implicated_systems' => [['entity_id' => 'acme-picker-9', 'name' => 'Acme Picker 9']],
             'editor_similar_incidents' => [$existingId === $id ? $newId : $existingId], 'nlp_similar_incidents' => [['incident_id' => 1, 'similarity' => 0.91]],

@@ -18,6 +18,10 @@ updates:
       # loads, so the build fails. Lift this when the Tailwind plugin is replaced.
       - dependency-name: flowbite-react
         versions: [">=0.11"]
+      # Tailwind 4 is a new engine and configuration format (#167); it lands as a planned migration,
+      # not as a weekly bump.
+      - dependency-name: tailwindcss
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }
@@ -26,3 +30,8 @@ updates:
   - package-ecosystem: docker
     directory: /
     schedule: { interval: weekly }
+    ignore:
+      # Production and CI pin PHP 8.3, and Laravel 12 is tested on it. A newer PHP (#180, #186)
+      # moves with the Laravel 13 upgrade (#144); 8.3 patch releases still arrive.
+      - dependency-name: php
+        versions: [">=8.4"]

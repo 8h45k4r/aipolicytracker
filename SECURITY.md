@@ -78,7 +78,7 @@ Out of scope:
 
 ## Automated scanning
 
-CodeQL runs on every pull request and weekly (`.github/workflows/codeql.yml`). Dependabot opens weekly update pull requests (`.github/dependabot.yml`), and `.github/workflows/security.yml` runs on every pull request and push to main: Gitleaks over the full history, Semgrep, `composer audit`, `scripts/npm-audit.mjs` (every npm dependency, failing on a high or critical advisory outside its short, reasoned allowlist), and Trivy over the lockfiles and the production container image. Changes to deploy files are also checked by Trivy config and Checkov, and a ZAP baseline and API scan run weekly. Results are summarised in [`docs/reference/security-scanning.md`](docs/reference/security-scanning.md).
+CodeQL runs on every pull request and weekly (`.github/workflows/codeql.yml`). Dependabot opens weekly update pull requests (`.github/dependabot.yml`), and `.github/workflows/security.yml` runs on every pull request and push to main: Gitleaks over the full history, Semgrep, `composer audit`, `scripts/npm-audit.mjs` (every npm dependency, failing on a high or critical advisory outside its short, reasoned allowlist), and Trivy over the lockfiles and the production container image. Changes to deploy files are also checked by Trivy config and Checkov, and a ZAP baseline and API scan run weekly. Results are summarised in [`docs/reference/security-scanning.md`](docs/reference/security-scanning.md). GitHub secret scanning skips `tests/**` and `.gitleaks.toml` (`.github/secret_scanning.yml`): the webhook secrets there are fakes made from words such as "testsecret", and no real key is ever committed.
 
 ## Security practices in this project
 

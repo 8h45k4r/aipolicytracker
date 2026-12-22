@@ -20,6 +20,7 @@ use App\Services\Templates\TemplateBuilder;
 use App\Services\Templates\TemplateBundle;
 use App\Services\Templates\TemplateCatalog;
 use App\Support\ContentCache;
+use App\Support\MetaDescription;
 use App\Support\PageTitle;
 use App\Support\Seo;
 use Illuminate\Http\RedirectResponse;
@@ -209,13 +210,35 @@ class TemplateController extends Controller
         // A search snippet of its own: the facts in the order a searcher scans them,
         // then as much of the template's own summary as fits.
         $name = preg_replace('/\s*\([^)]*\)$/', '', $meta['seo_name'] ?? $meta['title']);
-        $snippet = sprintf('%s%s: free %s%s. %s',
-            $name,
-            preg_match('/\b(template|kit|pack)$/i', $name) ? '' : ' template',
-            TemplateCatalog::formatList($meta),
-            ($version->stats['citations'] ?? 0) > 0 ? ', citing '.$version->stats['citations'].' recorded duties ('.$version->label().')' : ' ('.$version->label().')',
-            $meta['short']);
-        $seo = Seo::make(PageTitle::template($meta), PageTitle::description($snippet), $url)
+        $snippetName = $name.(preg_match('/\b(template|kit|pack)$/i', $name) ? '' : ' template');
+        $snippetFacts = sprintf('free %s%s', TemplateCatalog::formatList($meta),
+            ($version->stats['citations'] ?? 0) > 0 ? ', citing '.$version->stats['citations'].' recorded duties ('.$version->label().')' : ' ('.$version->label().')');
+        // What the template does leads: the facts alone ("free DOCX and XLSX, citing 252
+        // recorded duties") left the summary past the length limit, so every result read the same.
+        // The summary, then the same summary ended at each earlier clause, so a long one is
+        // shortened at a comma rather than dropped.
+        $short = rtrim(trim($meta['short']), '.');
+        $clauses = [$short];
+        $parts = explode(', ', $short);
+        for ($n = count($parts) - 1; $n >= 1; $n--) {
+            $cut = implode(', ', array_slice($parts, 0, $n));
+            // A cut that leaves a list fragment ("Detect, contain") or an open bracket
+            // reads worse than the plain facts, so only a phrase of five words or more,
+            // after the last colon or dash, survives.
+            $tail = preg_split('/[:—–]/u', $cut);
+            if (substr_count($cut, '(') === substr_count($cut, ')') && str_word_count((string) end($tail)) >= 5) {
+                $clauses[] = $cut;
+            }
+        }
+        $forms = [];
+        foreach ($clauses as $clause) {
+            $forms[] = "{$snippetName}: {$clause}. ".ucfirst($snippetFacts).'.';
+            $forms[] = "{$snippetName}: {$clause}. Free ".TemplateCatalog::formatList($meta).'.';
+        }
+        $forms[] = "{$snippetName}: {$snippetFacts}. {$meta['short']}";
+        $forms[] = "{$snippetName}: {$snippetFacts}.";
+        $snippet = MetaDescription::first($forms);
+        $seo = Seo::make(PageTitle::template($meta), $snippet, $url)
             ->withBreadcrumbs($crumbs)
             ->withModified($version->generated_at)
             ->withPublished($first?->generated_at)

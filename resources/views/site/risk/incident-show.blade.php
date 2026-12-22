@@ -83,6 +83,7 @@
                 <p class="mt-2 text-sm text-brand-muted">No instrument on record yet covers this risk area where it happened. See the <a href="{{ route('gaps') }}">open queue</a>.</p>
                 @endif
                 <p class="mt-2 text-xs text-brand-muted">Matched from the record's risk category and country to the instruments in effect recorded here: a law listed covers the area, which is not a finding that it applies to this incident. A reviewer can correct the match in the repository (<code>data/external/incident_overrides.yaml</code>).</p>
+                <p class="mt-3 text-sm">Would an incident like this have to be reported? See <a href="{{ route('guides.show', 'ai-incident-reporting-laws') }}">AI incident reporting laws</a>.</p>
             </section>
             @if($i->reports->isNotEmpty())
             <section aria-labelledby="reports-heading" class="mt-8">

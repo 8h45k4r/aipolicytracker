@@ -148,7 +148,11 @@ class SeoIndexQualityTest extends TestCase
         $this->assertTrue($update->isSiteUpdate());
 
         $html = $this->get($update->url())->assertOk()->getContent();
-        $this->assertStringStartsWith('noindex', $this->robots($html));
+        // The notice names its template as the canonical page, so the standing it earns in
+        // results passes to the template rather than competing with it. With a canonical
+        // elsewhere it is not also marked noindex (that pair contradicts itself).
+        $this->assertStringContainsString('<link rel="canonical" href="'.route('templates.show', 'ai-risk-register').'"', $html);
+        $this->assertStringStartsWith('index', $this->robots($html));
         $types = array_column($this->nodes($html), '@type');
         $this->assertContains('WebPage', $types);
         $this->assertNotContains('NewsArticle', $types);
@@ -160,6 +164,17 @@ class SeoIndexQualityTest extends TestCase
         $this->assertNotNull($node);
         $this->assertArrayNotHasKey('reviewedBy', $node, 'reviewedBy is a WebPage property');
         $this->assertArrayNotHasKey('lastReviewed', $node);
+    }
+
+    public function test_a_site_update_for_an_unknown_template_keeps_its_own_noindex_page(): void
+    {
+        $update = $this->siteUpdate();
+        $update->update(['slug' => ChangeEvent::SITE_UPDATE_PREFIX.'no-such-template-v2']);
+        $this->assertNull($update->templateSlug());
+
+        $html = $this->get($update->url())->assertOk()->getContent();
+        $this->assertStringStartsWith('noindex', $this->robots($html));
+        $this->assertStringContainsString('<link rel="canonical" href="'.$update->url().'"', $html);
     }
 
     public function test_record_pages_are_item_pages_without_a_dataset_of_one(): void

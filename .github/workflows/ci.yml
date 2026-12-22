@@ -77,8 +77,15 @@ jobs:
   # poisons the whole transaction in PostgreSQL but not in SQLite (which hid a
   # 500 on every retried billing webhook). Both drivers now run the same suite.
   backend-postgres:
-    name: PHP tests (PostgreSQL)
+    name: PHP tests (PostgreSQL, ${{ matrix.shard }}/4)
     runs-on: ubuntu-latest
+    # Split four ways, each part against its own database (December 2026). Run whole, the
+    # suite reached the 90-minute cap on every commit since October, so the job only ever
+    # reported "cancelled" and nobody read it. A quarter of the files fits well inside it.
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
     # This job had never once completed: it was in progress on every one of the
     # last eight commits, including ones that predate the change that found this,
     # and was still running after five hours. Because GitHub withholds the log
@@ -123,6 +130,19 @@ jobs:
           cp .env.example .env
           php artisan key:generate --force
 
+      # A throwaway test database needs none of PostgreSQL's crash safety: with fsync,
+      # synchronous commit and full-page writes on, every rolled-back test transaction is
+      # forced to disk. All three are reloadable without a restart.
+      - name: Tune PostgreSQL for a test database
+        env:
+          PGPASSWORD: postgres
+        run: |
+          psql -h 127.0.0.1 -U postgres -d aipolicytracker_test -v ON_ERROR_STOP=1 \
+            -c "ALTER SYSTEM SET fsync = off" \
+            -c "ALTER SYSTEM SET synchronous_commit = off" \
+            -c "ALTER SYSTEM SET full_page_writes = off" \
+            -c "SELECT pg_reload_conf()"
+
       # The same sequence docker/entrypoint.sh runs on every release, against the same
       # engine production uses. A migration that only works on SQLite fails here
       # instead of crash-looping the container after the deploy reports success.
@@ -148,7 +168,11 @@ jobs:
           DB_DATABASE: aipolicytracker_test
           DB_USERNAME: postgres
           DB_PASSWORD: postgres
-        run: php artisan test
+        # Every fourth test file, by sorted path, so each shard is stable from run to run.
+        run: |
+          mapfile -t files < <(find tests -name '*Test.php' | sort | awk -v n=4 -v i=${{ matrix.shard }} 'NR % n == i % n')
+          echo "${#files[@]} test files in shard ${{ matrix.shard }}/4"
+          php artisan test "${files[@]}"
 
   frontend:
     name: JS lint & build
@@ -157,7 +181,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Set up Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: ".nvmrc"
           # The newest 26.x, not whichever 26.x the runner image cached (security releases).
@@ -228,7 +252,7 @@ jobs:
           extensions: mbstring, pdo, pdo_sqlite, sqlite3, bcmath, intl
           coverage: none
       - name: Set up Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: ".nvmrc"
           check-latest: true

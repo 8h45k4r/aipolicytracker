@@ -6,6 +6,7 @@ use App\Enums\ImpactLevel;
 use App\Enums\PolicyStatus;
 use App\Models\Concerns\HasSourceQuality;
 use App\Services\Changes\Significance;
+use App\Services\Templates\TemplateCatalog;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Collection;
@@ -27,6 +28,19 @@ class ChangeEvent extends Model
     public function isSiteUpdate(): bool
     {
         return str_starts_with((string) $this->slug, self::SITE_UPDATE_PREFIX);
+    }
+
+    /**
+     * The template a site update announces ("template-ai-impact-assessment-v3" is version 3
+     * of ai-impact-assessment), or null when the slug names no template in the catalogue.
+     */
+    public function templateSlug(): ?string
+    {
+        if (! $this->isSiteUpdate() || ! preg_match('/^'.preg_quote(self::SITE_UPDATE_PREFIX, '/').'(.+?)-v\d+$/', (string) $this->slug, $m)) {
+            return null;
+        }
+
+        return TemplateCatalog::find($m[1]) ? $m[1] : null;
     }
 
     /** Entries about the law: everything that is not a site update. */

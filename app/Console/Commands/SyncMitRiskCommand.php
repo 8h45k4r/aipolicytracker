@@ -37,24 +37,29 @@ class SyncMitRiskCommand extends Command
         }
         $existing = (new ExternalDataset)->mitRisk();
         $keep = collect($existing['domains'] ?? [])->keyBy('id');
+        // Rows are a domain line followed by its subdomain lines. The open domain is tracked by its
+        // index, not by a reference: assigning a new domain to a variable still bound by reference to
+        // the previous one overwrote it, and the December 2026 refresh wrote domain 7 seven times.
         $domains = [];
-        $current = null;
+        $open = null;
         foreach ($reader->rows($tab) as $r) {
             $b = $r[1] ?? '';
             $c = $r[2] ?? '';
             $d = $r[3] ?? '';
             if ($b !== '' && $c !== '' && ctype_digit($b[0])) {
                 $id = explode('.', $b)[0];
-                $current = ['id' => $id, 'name' => str_replace('Human- Computer', 'Human-Computer', $c), 'description' => ctype_digit(($d[0] ?? 'x')) ? '' : $d, 'aiid_domain_label' => $keep[$id]['aiid_domain_label'] ?? '', 'use_cases' => $keep[$id]['use_cases'] ?? [], 'subdomains' => []];
-                $domains[] = &$current;
-                unset($current);
-                $current = &$domains[count($domains) - 1];
+                $domains[] = ['id' => $id, 'name' => str_replace('Human- Computer', 'Human-Computer', $c), 'description' => ctype_digit(($d[0] ?? 'x')) ? '' : $d, 'aiid_domain_label' => $keep[$id]['aiid_domain_label'] ?? '', 'use_cases' => $keep[$id]['use_cases'] ?? [], 'subdomains' => []];
+                $open = array_key_last($domains);
             }
-            if ($current !== null && $d !== '' && ctype_digit($d[0])) {
-                $current['subdomains'][] = ['id' => $d, 'name' => $r[4] ?? '', 'description' => $r[5] ?? ''];
+            if ($open !== null && $d !== '' && ctype_digit($d[0])) {
+                $domains[$open]['subdomains'][] = ['id' => $d, 'name' => $r[4] ?? '', 'description' => $r[5] ?? ''];
             }
         }
-        unset($current);
+        if (count(array_unique(array_column($domains, 'id'))) !== count($domains)) {
+            $this->error('Domain taxonomy has repeated domain ids; nothing written.');
+
+            return self::FAILURE;
+        }
         $out = array_merge($existing, ['generated_at' => now()->toDateString(), 'domains' => $domains]);
         File::put(base_path(ExternalDataset::MIT_RISK), json_encode($out, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE)."\n");
 

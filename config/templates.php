@@ -147,6 +147,8 @@ return [
 
         'ai-incident-response-playbook' => [
             'title' => 'AI Incident Response Playbook and Log',
+            // The phrase searched for ("ai incident response", "incident response plan template").
+            'seo_name' => 'AI Incident Response Plan',
             'type' => 'procedure', 'formats' => ['docx', 'xlsx'],
             'topics' => ['incidents', 'governance', 'evidence'], 'frameworks' => ['eu-ai-act', 'nist-ai-rmf'],
             'short' => 'Detect, contain, report and learn: a playbook built from the recorded incident-handling duties, with the reporting deadlines they set, and a log that computes them.',

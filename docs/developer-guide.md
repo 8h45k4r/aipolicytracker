@@ -97,9 +97,10 @@ test in `tests/Feature` for any behaviour change.
 CI runs the suite twice:
 
 - **SQLite** (`PHP lint & tests` in `ci.yml`). This job gates deploys.
-- **PostgreSQL 16** (`PHP tests (PostgreSQL)`). Production runs PostgreSQL, and the two databases
-  disagree in ways that reach production silently. This job is often cancelled at its 90-minute
-  cap, so it does not gate deploys yet (debt #49 in
+- **PostgreSQL 16** (`PHP tests (PostgreSQL, n/4)`). Production runs PostgreSQL, and the two databases
+  disagree in ways that reach production silently. Run whole, the suite reached the job's 90-minute
+  cap, so it is split into four shards of every fourth test file, each against its own database
+  tuned for tests (no fsync). It does not gate deploys yet (debt #49 in
   [`technical-debt.md`](reference/technical-debt.md)).
 
 ## Linting
