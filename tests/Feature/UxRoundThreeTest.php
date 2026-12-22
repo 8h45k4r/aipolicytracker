@@ -72,7 +72,11 @@ class UxRoundThreeTest extends TestCase
 
     public function test_an_old_urgent_change_is_labelled_urgent_at_the_time(): void
     {
-        $change = ChangeEvent::published()->firstOrFail();
+        // The page also lists related changes, each with its own badge; make them routine so only
+        // this change can carry the label (PostgreSQL's unordered first() found one with old
+        // "high" neighbours).
+        $change = ChangeEvent::published()->orderBy('slug')->firstOrFail();
+        ChangeEvent::query()->whereKeyNot($change->id)->update(['impact_level' => 'routine']);
         ChangeEvent::whereKey($change->id)->update(['impact_level' => 'urgent', 'occurred_on' => now()->subYear()]);
         $this->get($change->url())->assertOk()->assertSee('Urgent at the time')->assertDontSee('bg-state-badbg text-state-bad', false);
 
