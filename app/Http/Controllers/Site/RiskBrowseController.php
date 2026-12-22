@@ -61,7 +61,7 @@ class RiskBrowseController extends Controller
         $meta = $this->data->mitRisksMeta();
         $papers = collect($meta['papers'] ?? []);
         $mit = $this->data->mitRisk();
-        $seo = Seo::make('AI risk frameworks: the 74 documents behind the MIT AI Risk Repository', 'Every framework, taxonomy and paper synthesised in the MIT AI Risk Repository, with the number of risk entries extracted from each.', route('risk.frameworks'))
+        $seo = Seo::make('AI Risk Frameworks: 74 Taxonomies in the MIT Repository', 'Every framework, taxonomy and paper synthesised in the MIT AI Risk Repository, with the number of risk entries extracted from each.', route('risk.frameworks'))
             ->withBreadcrumbs([['Home', route('home')], ['AI risk', route('risk.index')], ['Frameworks', route('risk.frameworks')]]);
 
         return view('site.risk.frameworks', compact('seo', 'papers', 'mit', 'meta'));
@@ -79,7 +79,7 @@ class RiskBrowseController extends Controller
         ];
         $aiid = $this->data->aiid();
         $indexable = empty(array_filter($filters)) && $incidents->currentPage() === 1;
-        $seo = Seo::make('Browse AI incidents: every record in the AI Incident Database', 'Filter AI incidents by year, risk domain, subdomain, country, sector, harm level and keyword; export as CSV or JSON. Metadata only, with a link to each incident record.', route('risk.incidents.browse'), $indexable)
+        $seo = Seo::make('Search AI Incidents: Filter by Year, Risk and Country', 'Search every AI incident in the AI Incident Database by year, risk domain, country, sector, harm level and keyword, and export the results as CSV or JSON.', route('risk.incidents.browse'), $indexable)
             ->withBreadcrumbs([['Home', route('home')], ['AI risk', route('risk.index')], ['AI incidents', route('risk.incidents')], ['Browse', route('risk.incidents.browse')]])
             ->withJsonLd(['@type' => 'Dataset', 'name' => 'AI Incident Database: incident metadata (weekly copy)', 'description' => 'Every incident in the AI Incident Database with date, title, description, MIT risk domain and subdomain, causal coding, sector, country and harm level; filterable and exportable.', 'url' => route('risk.incidents.browse'), 'license' => $aiid['license_url'] ?? null, 'isBasedOn' => $aiid['source_url'] ?? null, 'creator' => ['@type' => 'Organization', 'name' => 'Responsible AI Collaborative', 'url' => 'https://incidentdatabase.ai/'], 'citation' => $aiid['citation'] ?? null, 'dateModified' => $aiid['snapshot_date'] ?? null, 'temporalCoverage' => '1983/..', 'keywords' => ['AI incidents', 'AI harms', 'AI safety', 'algorithmic harm', 'responsible AI'], 'isAccessibleForFree' => true, 'distribution' => [['@type' => 'DataDownload', 'encodingFormat' => 'text/csv', 'contentUrl' => route('risk.incidents.export', 'csv')], ['@type' => 'DataDownload', 'encodingFormat' => 'application/json', 'contentUrl' => route('risk.incidents.export', 'json')]]]);
 

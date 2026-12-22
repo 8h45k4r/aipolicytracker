@@ -70,6 +70,28 @@ class TemplatesAndGuidesSeoTest extends TestCase
         $this->assertSame(route('templates.facet', ['framework', 'eu-ai-act']), $crumbs[2]['item'], 'the framework landing page sits between the hub and the template');
     }
 
+    public function test_a_template_description_leads_with_what_the_template_does(): void
+    {
+        foreach (TemplateCatalog::all() as $slug => $meta) {
+            preg_match('#<meta name="description" content="([^"]*)"#', $this->get(TemplateCatalog::url($slug))->assertOk()->getContent(), $m);
+            $d = html_entity_decode($m[1], ENT_QUOTES);
+            $this->assertLessThanOrEqual(PageTitle::MAX_DESCRIPTION, mb_strlen($d), $slug);
+            $this->assertMatchesRegularExpression('/[.!?)]$/u', $d, $slug.': '.$d);
+            $this->assertSame(substr_count($d, '('), substr_count($d, ')'), $slug.': '.$d);
+        }
+        // The incident playbook is named as searched and says what it does, not only its formats.
+        preg_match('#<meta name="description" content="([^"]*)"#', $this->get(TemplateCatalog::url('ai-incident-response-playbook'))->getContent(), $m);
+        $this->assertStringStartsWith('AI Incident Response Plan template: Detect, contain, report and learn', html_entity_decode($m[1], ENT_QUOTES));
+    }
+
+    public function test_the_incident_pages_lead_to_the_incident_reporting_laws_guide(): void
+    {
+        $guide = route('guides.show', 'ai-incident-reporting-laws');
+        $this->get($guide)->assertOk()->assertSee('AI incident reporting laws', false);
+        $this->assertStringContainsString($guide, $this->get(route('risk.incidents'))->assertOk()->getContent());
+        $this->assertStringContainsString($guide, $this->get(route('sitemap.section', 'resources'))->getContent());
+    }
+
     public function test_every_template_is_somebody_s_related_template(): void
     {
         $linked = TemplateCatalog::all()->keys()->flatMap(fn ($slug) => TemplateCatalog::related($slug)->keys())->unique();

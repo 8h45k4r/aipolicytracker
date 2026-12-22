@@ -5,6 +5,10 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Security
+- Dependency security releases: `laravel/framework` 12.77.0, Symfony components 7.4.27 (`http-foundation`, `mime`,
+  `http-kernel`, `routing`, `mailer` and others), `guzzlehttp/guzzle` 7.19.1 and `masterminds/html5` 2.13.0, for the
+  advisories published since 10 December (several high) that failed the Security workflow on every commit. The audit
+  is now clean without the Laravel ignore list, which is removed (debt #63 closed).
 - Framework security release: `laravel/framework` 12.76.0, with Symfony 7.4.26 components, `league/commonmark`
   2.10.11 and `league/uri` 7.10.1. It fixes the medium advisories of 9 December that have a 12.x fix (X-Forwarded-Prefix
   URL and HTML injection, the `enforceSameOrigin()` open redirect, validation memory exhaustion, and the `distinct`
@@ -60,6 +64,9 @@ All notable changes to this project are documented here. The format follows [Kee
   differs from the pin.
 
 ### Added
+- A guide to AI incident reporting laws: who must report an AI incident, to which authority and within what time,
+  under the EU AI Act, California SB 53, New York's RAISE Act and India's DPDP Act, with the voluntary frameworks that
+  recommend it. The incident tracker and every incident page link to it.
 - 51 policy records for the 20 countries whose pages search engines show most, each of which had one or two
   instruments on record: data protection laws with automated-decision rights, AI bills, and regulator and central
   bank AI guidance for South Africa, Kenya, Nigeria, Ghana, Egypt, Bangladesh, Pakistan, Nepal, Malaysia, China,
@@ -286,6 +293,12 @@ All notable changes to this project are documented here. The format follows [Kee
   (debt #44).
 
 ### Changed
+- Search titles and descriptions for the AI risk and incident pages name what people search for ("AI incidents",
+  "AI risks") and fit the results page instead of being cut mid-phrase. Template descriptions open with what the
+  template does rather than only its formats, and the incident playbook is listed as the AI incident response plan
+  template.
+- A notice of a new template version names the template as its canonical page, so search engines rank the template
+  rather than the notice.
 - Policy page titles lead with the country, as people search: "Bangladesh National AI Policy 2026-2030",
   not "National AI Policy 2026-2030 (Bangladesh)", which results cut before the place. Names that already carry
   the country, regional buckets and bracketed sub-national names keep their form.

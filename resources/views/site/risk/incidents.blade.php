@@ -127,6 +127,13 @@
         @endif
     </section>
 
+    {{-- The question readers arrive with after an incident list: does the law make this reportable? --}}
+    <section class="mt-12" aria-labelledby="reporting-heading">
+        <div class="rule-strong pt-3"><h2 id="reporting-heading" class="section-title">When an AI incident must be reported</h2></div>
+        <p class="mt-3 text-sm text-brand-body">Some laws already make AI incidents reportable: the EU AI Act for high-risk systems and systemic-risk models, California SB 53 and New York's RAISE Act for frontier developers, and India's DPDP Act when personal data is breached. Each sets who reports, to which authority and within what time.</p>
+        <p class="mt-3 text-sm"><a href="{{ route('guides.show', 'ai-incident-reporting-laws') }}">AI incident reporting laws: who must report, and when</a> · <a href="{{ route('templates.show', 'ai-incident-response-playbook') }}">AI incident response playbook (free template)</a></p>
+    </section>
+
     <x-site.attribution class="mt-12" :name="$aiid['source'] ?? 'AI Incident Database'" :url="$aiid['source_url'] ?? 'https://incidentdatabase.ai/'" :license="$aiid['license'] ?? 'CC BY-SA 4.0'" :licenseUrl="$aiid['license_url'] ?? 'https://creativecommons.org/licenses/by-sa/4.0/'" :citation="$aiid['citation'] ?? null" :date="$aiid['snapshot_date'] ?? null" note="Incident titles and identifiers are reproduced under CC BY-SA 4.0; report texts are not. Derived aggregates on this page are shared under the same licence." />
     <x-site.disclaimer class="mt-6" />
 </div>

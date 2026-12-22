@@ -134,13 +134,16 @@ class ChangeController extends Controller
         $name = $change->jurisdiction?->name;
         $instrument = $change->policyInstrument;
 
+        // A site update announcing a template version names the template as its canonical page.
+        // Served noindex with a self canonical, the notice still outranked the template itself
+        // (position 6 against 40 in Search Console, December 2026); pointing at the template
+        // passes that standing to the page a reader came for. Not offered as a change in the law.
+        $template = $change->templateSlug();
         $seo = Seo::make(
             PageTitle::change($change),
             Str::limit(trim(preg_replace('/\s+/', ' ', $change->what_changed)), 155),
-            $change->url(),
-            // A site update (a new template version) stays listed in the change log
-            // but is not offered to search engines as a change in the law.
-            filled($change->what_changed) && filled($change->official_source_url) && ! $change->isSiteUpdate()
+            $template ? route('templates.show', $template) : $change->url(),
+            $template !== null || (filled($change->what_changed) && filled($change->official_source_url) && ! $change->isSiteUpdate())
         )->withBreadcrumbs([['Home', route('home')], ['Changes', route('changes.index')], [(string) $change->occurred_on->year, route('changes.year', $change->occurred_on->year)], [$change->title, $change->url()]])
             ->withModified($modified = ContentDates::forRecord($change, 'change'))
             // Published when the entry first appeared here, not when the event

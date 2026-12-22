@@ -27,8 +27,10 @@ class RiskController extends Controller
         $mit = $this->data->mitRisk();
         $aiid = $this->data->aiid();
         $seo = Seo::make(
-            'AI risk domains: taxonomy, incidents and the policies that respond',
-            'The seven AI risk domains from the MIT AI Risk Repository, how often each appears in the AI Incident Database, and which AI policies in our tracker address them.',
+            // Searchers ask for "AI risks" and "AI risk domains"; the old title ran past sixty
+            // characters and was cut mid-phrase in results (Search Console, December 2026).
+            'AI Risks Explained: 7 Domains, Incidents and Laws',
+            'The seven AI risk domains of the MIT AI Risk Repository, the real incidents recorded in each, and the AI laws that respond, with official sources.',
             route('risk.index')
         )->withBreadcrumbs([['Home', route('home')], ['AI risk', route('risk.index')]])
             // A Dataset without a description is a dataset a machine cannot summarise,
@@ -321,8 +323,8 @@ class RiskController extends Controller
         $modified = $live['synced_at'] ?: ($aiid['snapshot_date'] ?? null);
         $modified = $modified ? Carbon::parse($modified) : null;
         $seo = Seo::make(
-            'AI incidents: latest records, yearly trend, risk domains, sectors and countries',
-            'The latest AI incidents synced from the AI Incident Database, with incidents per year, by MIT risk domain, sector of deployment and country, and a profile page for every record.',
+            'AI Incidents Tracker: Latest AI Failures and Harms',
+            sprintf('The latest AI incidents, %s on record from the AI Incident Database, with trends by year, risk and country, and the laws that make them reportable.', number_format($live['count'])),
             route('risk.incidents')
         )->withBreadcrumbs([['Home', route('home')], ['AI risk', route('risk.index')], ['AI incidents', route('risk.incidents')]])
             ->withModified($modified)
