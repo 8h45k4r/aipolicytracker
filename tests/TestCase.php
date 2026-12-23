@@ -55,20 +55,60 @@ abstract class TestCase extends BaseTestCase
      */
     public function call($method, $uri, $parameters = [], $cookies = [], $files = [], $server = [], $content = null)
     {
-        if (! $this->statisticsGathered && DB::connection()->getDriverName() === 'pgsql') {
+        if (! $this->statisticsGathered) {
             $this->statisticsGathered = true;
-            // Named tables, not a bare ANALYZE. A bare one walks all sixty-odd
-            // tables and takes its lock on each, which cancels any autovacuum then
-            // running; done once per test that is a steady stream of cancelled
-            // vacuums, and the dead rows the corpus import leaves behind stop being
-            // reclaimed. These are the tables the import fills and the public pages
-            // read, which is where the planner's blindness actually costs anything.
-            DB::statement('ANALYZE jurisdictions, policy_instruments, obligations, '
-                .'taxonomy_terms, taxonomy_assignments, change_events, controls, deadlines');
+            $this->gatherPlannerStatistics();
         }
 
         return parent::call($method, $uri, $parameters, $cookies, $files, $server, $content);
     }
+
+    /**
+     * A command plans its queries too, and some tests never make a request: the
+     * incident import looks up related laws for each of about two thousand
+     * incidents straight after `policy:import`, and the search audits read the
+     * corpus. Without statistics each of those queries took minutes, so on
+     * PostgreSQL a file of them never finished and the shard was cancelled at
+     * its time limit. Gathered before every command, because each one may
+     * follow an import that changed the tables.
+     */
+    public function artisan($command, $parameters = [])
+    {
+        // RefreshDatabase builds the schema through migrate:fresh, before any table exists.
+        if (! str_starts_with((string) $command, 'migrate') && ! str_starts_with((string) $command, 'db:')) {
+            $this->gatherPlannerStatistics();
+        }
+
+        return parent::artisan($command, $parameters);
+    }
+
+    private function gatherPlannerStatistics(): void
+    {
+        if (DB::connection()->getDriverName() !== 'pgsql') {
+            return;
+        }
+        // Named tables, not a bare ANALYZE. A bare one walks all sixty-odd
+        // tables and takes its lock on each, which cancels any autovacuum then
+        // running; done once per test that is a steady stream of cancelled
+        // vacuums, and the dead rows the corpus import leaves behind stop being
+        // reclaimed. These are the tables the imports fill and the pages and
+        // commands read, which is where the planner's blindness actually costs.
+        //
+        // Only tables that already hold rows. ANALYZE of an empty table records
+        // "empty" rather than "unknown", and the plans chosen for a table known to
+        // be empty are worse than the default guess once an import fills it: a
+        // command that runs before the import it precedes would make that import's
+        // own queries crawl.
+        $tables = array_filter(self::PLANNED_TABLES, fn (string $table) => DB::table($table)->exists());
+        if ($tables !== []) {
+            DB::statement('ANALYZE '.implode(', ', $tables));
+        }
+    }
+
+    private const PLANNED_TABLES = [
+        'jurisdictions', 'policy_instruments', 'obligations', 'taxonomy_terms', 'taxonomy_assignments',
+        'change_events', 'controls', 'deadlines', 'external_incidents', 'external_incident_reports', 'external_risks',
+    ];
 
     /**
      * An admin must have enrolled an authenticator, proved a code this session and
