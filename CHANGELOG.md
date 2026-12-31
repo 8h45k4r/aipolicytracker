@@ -5,6 +5,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Security
+- Dependency security releases: `nesbot/carbon` 3.17.0 (GHSA-5cvh-686p-h46c, GHSA-3hfg-7jjg-93f8), `egulias/email-validator` 4.0.7, `league/commonmark` 2.13.1, `masterminds/html5` 2.15.1 and `nette/utils` 4.1.7, for advisories published since 23 December (three high) that failed the Security workflow on `main` and so blocked every deploy.
 - Base images PHP 8.3.37 and Node 26.15.1; dodopayments/client 6.40.0, PhpSpreadsheet 5.13.0, Pint 1.33.0, Collision 8.10.0, Vite 8.4.4, Playwright 1.66.1, amCharts 5.25.3 and GitHub Actions patch releases (from Dependabot #202 to #206).
 - Dependency updates folded in from Dependabot: dodopayments/client 6.39.0, resend-php 1.21.0, Vite 8.4.2, ESLint 10.17.0, Playwright 1.66.0, amCharts 5.25.1, PostCSS 8.5.35, glob 14.0.7, minimatch 11.0.10, the Node 26.14.0 build image and GitHub Actions patch releases. Major upgrades of PHP and Tailwind are no longer proposed weekly; they move with the Laravel 13 and Tailwind 4 migrations.
 - Dependency security releases: `laravel/framework` 12.77.0, Symfony components 7.4.27 (`http-foundation`, `mime`,
